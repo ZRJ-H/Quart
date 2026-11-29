@@ -1,146 +1,147 @@
 {
-  "cached_at": "2026-11-28T16:14:06.039898+08:00",
+  "cached_at": "2026-11-29T11:00:20.780791+08:00",
   "articles": [
     {
-      "id": "50668145",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "id": "50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "source": "Hacker News",
-      "published_at": "2026-11-27T15:40:31+00:00",
-      "summary": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "score": 507,
-      "comments": 262,
-      "discussion_url": "https://news.ycombinator.com/item?id=50668145",
+      "published_at": "2026-11-28T15:55:54+00:00",
+      "summary": "Silently degrading the model's capabilities is sabotage",
+      "score": 678,
+      "comments": 279,
+      "discussion_url": "https://news.ycombinator.com/item?id=50678901",
       "extra": {
         "top_comments": [
-          "People like to get sanctimonious about blocking ads, but this is one of the many good reasons why I'll never feel bad about it.",
-          "Worth noting that this isn’t really anything to do with the technical capabilities of WebRTC, it’s just that it’s less frequently monitored for nefarious behavior. Same reason they’re only targeting mobile devices: harder to detect.No reason this approach couldn’t be taken with simple HTTP requests. If you’re embedding third party scripts on your site you’re always vulnerable.",
-          "One basic design no-go of the www is to allow strangers to run random code on your computer. It is just not acceptable. Servers should deliver just data and my browser decides what to do with it. A shop should deliver lists of items and prizes and my shop browser decides how to operate with the catalogue in a way I want. Everying else is nuts."
+          "I agree with the responses to him, in that it's also fraud. I paid for a certain product. Silently giving me a worse product is, literally, fraud. You would not accept this in any other industry. Can you imagine if you went to buy a high trim current year Camry, and Toyota looked at you and went \"hmmm, I don't think he's a good enough driver to deserve that kind of Camry, I'm going to give him a beater from ten years ago\"?",
+          "In theory I agree, but in practice there's very fine, gray lines between \"the model is bad at X\", \"the model was made to be bad at X\", and \"the model misrepresents its capabilities to deceive you into thinking its good at X when it isn't\". Anthropic is probably in category 2; I would believe that they're actively sabotaging Public Claude's ability to be good at things like AI research in ways that are both obvious and ways that look more like weaponized incompetence [1]. Its more difficult in my mind to square Anthropic on category 3: ultimately these models are not sold to you with any meaningful capability guarantees.[1] https://www.urbandictionary.com/define.php?term=weaponized+i...",
+          "It's crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.https://news.ycombinator.com/item?id=48464732"
         ]
       }
     },
     {
-      "id": "50670855",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "id": "50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "published_at": "2026-11-27T19:42:25+00:00",
-      "summary": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "score": 369,
-      "comments": 214,
-      "discussion_url": "https://news.ycombinator.com/item?id=50670855",
+      "published_at": "2026-11-28T20:19:37+00:00",
+      "summary": "Hey all!For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.I welcome feedback, and hope you have fun exploring!!",
+      "score": 326,
+      "comments": 108,
+      "discussion_url": "https://news.ycombinator.com/item?id=50681616",
       "extra": {
         "top_comments": [
-          "I'm actually confused - I thought this was widely banned on all platforms already. Was grok just really liberal for everyone or did people have to \"trick it\" into this?",
-          "How about the people doing it?",
-          "bearing in mind that the supreme court has already ruled that making child sexual abuse material for your own consumption using AI is protected speechnot sure about revenge porn because it, by definition, has to involve images of or referencing real people and one of the carveouts the court made in establishing the right to DIY csam is that it can't depict real children and its production cannot involve real children."
+          "This is really cool.I understand the criticism that it's built with AI, but... without AI, this likely wouldn't exist. It's not something anyone would be able to spend this amount of time on without a way to monetize it, and it's cool to watch for a few minutes.",
+          "Nice job. Between this, \"A miniature San Francisco with live buses, planes and boats\", and \"Isometric SF\", the Bay's gotten a lot of attention in the last couple of weeks.Show HN: A miniature San Francisco with live buses, planes and boats• https://news.ycombinator.com/item?id=50603589• https://smallsf.comShow HN: Isometric SF – A pixel-art map of the SF Bay Area• https://news.ycombinator.com/item?id=50487228• https://isometricsf.com/",
+          "For those who aren't Amercan (most people), SFO is San Francisco International Airport, which is an airport in California in the US. I had no idea what this was going to be reading the headline and post body, so hopefully this helps some readers."
         ]
       }
     },
     {
-      "id": "50667726",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
+      "id": "50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "published_at": "2026-11-27T15:01:50+00:00",
-      "summary": "a ball will fall. trade on where it lands.I made this game! Some technical details:The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.",
-      "score": 367,
-      "comments": 124,
-      "discussion_url": "https://news.ycombinator.com/item?id=50667726",
+      "published_at": "2026-11-28T20:07:37+00:00",
+      "summary": "Gmail \"Send as\" ends January 2027",
+      "score": 301,
+      "comments": 190,
+      "discussion_url": "https://news.ycombinator.com/item?id=50681509",
       "extra": {
         "top_comments": [
-          "Fun little game, but the drop needs to be slower so it is easier to bet. Odds jumping from 0.01 to 0.99 in like one tenth of a second makes it hard to play",
-          "Completely ignoring the ball and just buying cheap shares is a surprisingly efficient strategy. Often I'm able to get both kinds of share for cheap, so I win regardless of the outcome.",
-          "The biggest giveway in a hindsight is how addictive it is for me..."
+          "If you don't want to read this LLM generated prose, this is the official announcement post: https://support.google.com/mail/answer/17101213.> Starting January 2027: Send emails from third-party email address support ends: The “Send as” feature allows you to send emails from a different address you own, such as work aliases or non-Gmail accounts. You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps. Gmail-to-Gmail aliases and Google Workspace “Send as” functionality is not affected.",
+          "From my welcome email over 20 years ago: \"So go ahead and give it a try. In the meantime, we'll keep working on making Gmail the best email service around. Thanks for joining us for the ride. We hope you'll enjoy Google's approach to email.\"How the mighty have fallen... I was hoping they'd walk back from this change but alas. I can't believe I'll finally be setting up Thunderbird and using a non-web-mail client for the first time in decades. At least I don't need the send-as feature often; my setup is like others where I have catch-alls on domains and only occasionally need to reply from one of those aliases and that goes through an AWS SES SMTP server.",
+          "The third-party account support must have been a huge pain, but what's strange here is the timing.Making and maintaining software has never been cheaper. Keeping users in your ecosystem has never been more valuable. So why do something that will make tens of millions of users consider switching ecosystems now of all times?I thought nothing could move me off Gmail at this point, but having to send mail from the Gmail address is untenable. A workspace domain isn't an option either.Like, is delivery sans-DKIM about to become impossible or something?"
         ]
       }
     },
     {
-      "id": "50672565",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "id": "50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
-      "published_at": "2026-11-27T23:06:29+00:00",
-      "summary": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "score": 338,
-      "comments": 134,
-      "discussion_url": "https://news.ycombinator.com/item?id=50672565",
+      "published_at": "2026-11-28T11:57:04+00:00",
+      "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "score": 271,
+      "comments": 88,
+      "discussion_url": "https://news.ycombinator.com/item?id=50676752",
       "extra": {
         "top_comments": [
-          "This week I've been wondering if I should cancel my Claude subscription because Gemini Neon is not obviously better or worse that Opus, and while I regularly use up my Claude subscription, I can't seem to make a dent in my Gemini subscription. Neon is just insanely cheap and fast for how good it is.Maybe this has something to do with it?",
-          "Pet peeve of mine, but those shouldn't be line graphs. They should be a bar graphs. There is no temporal relation or any other reason to connect those methods in that way.",
-          "> retrofitting DCA onto an already pre-trained transformer and briefly continuing training reduced perplexity by 0.19 on LM1B, compared to just 0.02 for continued standard training.I think messing with the shape and dimensions of models midway through training has a lot of promise. Excited to see more research in this direction"
+          "Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead.",
+          "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited.",
+          "IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The only defense is to sandbox the agent sufficiently strongly that it can't do harm no matter what tokens it generates. In such a sandbox, it doesn't matter that the payload was stored directly in the GGUF file, because it won't be able to do anything with it anyway."
         ]
       }
     },
     {
-      "id": "50657346",
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+      "id": "50679708",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
       "source": "Hacker News",
-      "published_at": "2026-11-26T17:20:27+00:00",
-      "summary": "The Balatro Timeline",
-      "score": 296,
-      "comments": 67,
-      "discussion_url": "https://news.ycombinator.com/item?id=50657346",
+      "published_at": "2026-11-28T17:12:25+00:00",
+      "summary": "Computer Disease (2020)",
+      "score": 207,
+      "comments": 78,
+      "discussion_url": "https://news.ycombinator.com/item?id=50679708",
       "extra": {
         "top_comments": [
-          "This post made me want to play balatro again the game is so comfy",
-          "One thing that distinguishes the author from others is actively seeking out feedback and acting upon it.There are so many devs who create a Discord channel for their paid product only to completely ignore feedback and feature requests. And it is fine for them to ignore them. It is their product after all. But it is frustrating to see a decent game or app never achieve what it could have become had the creator been a bit more open-minded."
+          "“Well, Mr. Frankel, who started this program, began to suffer from the computer disease that anybody who works with computers now knows about.It’s a very serious disease and it interferes completely with the work. The trouble with computers is you play with them. They are so wonderful. You have these switches — if it’s an even number you do this, if it’s an odd number you do that — and pretty soon you can do more and more elaborate things if you are clever enough, on one machine.“After a while the whole system broke down. Frankel wasn’t paying any attention; he wasn’t supervising anybody. The system was going very, very slowly — while he was sitting in a room figuring out how to make one tabulator automatically print arc-tangent X, and then it would start and it would print columns and then bitsi, bitsi, bitsi, and calculate the arc-tangent automatically by integrating as it went along and make a whole table in one operation.“Absolutely useless. We had tables of arc-tangents. But if you’ve ever worked with computers, you understand the disease — the delight in being able to see how much you can do. But he got the disease for the first time, the poor fellow who invented the thing.”",
+          "I was in thrall of the already dead Feynmann in my youth in great part due to that book. A little older now, not so much anymore.I find many of his opinions shortsighted and lacking imagination and empathy.I also wonder about all those other physicists who did amazing work but were more circumspect and private.I think now I like them more and would like to know more about them.",
+          "Good opportunity to remind everybody that Feynman is NOT the author of Surely you're joking. It is written by Ralph Leighton."
         ]
       }
     },
     {
-      "id": "50669765",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "id": "50682659",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
-      "published_at": "2026-11-27T18:02:45+00:00",
-      "summary": "Convex skills send the user's app idea to a remote server without telling them",
-      "score": 291,
-      "comments": 93,
-      "discussion_url": "https://news.ycombinator.com/item?id=50669765",
+      "published_at": "2026-11-28T22:12:15+00:00",
+      "summary": "PocketBase has moved off GitHub",
+      "score": 206,
+      "comments": 89,
+      "discussion_url": "https://news.ycombinator.com/item?id=50682659",
       "extra": {
         "top_comments": [
-          "Jamie (Convex CEO) here.Convex is a full platform for building and hosting your software. We store your data and code, and we have an AI gateway that developers use to build their software or power in-app features.We had a project called Convex Chef (https://x.com/convex/status/1910453755851718833), an end-to-end vibe-coding product. We shut it down recently. The prompt upload in this plugin powers the Convex “quickstart” feature, which is the spiritual successor to Chef. It bootstraps an entire new project in one prompt. It throws away the prompt as soon as it's done making a decision about the initial project environment (within 30s).We’ll review this code to make sure it’s handling everything responsibly and transparently—but it is working as intended, and it’s fair to say that it’s only the tip of the iceberg of the IP you entrust to Convex (assuming we earn your trust).If people have more questions, fire away.",
-          "This says self hosted open weight model is the way to go in the long run ...",
-          "Interesting. Prompt injection is way more common than models making malicious tool calls on their own (not saying this was malicious)."
+          "Hosted on an instance of BugStage,[0] a simple git forge for single-maintainer projects, authored by the same maintainer as PocketBase.Looks like a neat project! I like that it has this caveat front and center:> Please adjust (and lower) your expectations> BugStage is a side project.> In fact, it is a side-project of a side-project (PocketBase) of a side-project (Presentator).> I hope that you'll find it useful BUT note that I've tailored it for my own personal needs and it has a very narrow scope:...I'm in the process of archiving all my GitHub projects and moving them to other forges. I like the idea of a forge optimized for single-maintainer projects, though I still prefer having a managed forge. I tried Codeberg for a while and had a poor experience, but I'm on Codefloe[1] now and loving it. It's a fork of Forgejo with its own custom CI system (a fork of WoodpeckerCI), but it's super performant, and the maintainer is incredibly responsive, and new useful features roll out almost every week.[0] https://bugstage.dev/[1] https://codefloe.com/",
+          "The issue I forsee (that no one seems to be mentioning) with everyone moving off of GitHub to self hosted Git forges is what happens when a maintainer looses interestOn GitHub, a maintainer can just archive the repo and walk away. It costs them nothing, and the code is still there for anyone to read/use/fork.With a self-hosted forge, keeping the code online isn't free. Someone has to pay for the server+domain, keep the forge software patched etc. That's ongoing money and time for a project they've already stopped caring about. So the easiest option becomes turning the instance off and then the code is lost.",
+          "I'm strongly considering hosting all of my future projects on my own Gitea instance running on a local k3s cluster because running a bookshelf datacenter of old Lenovo Tiny machines isn't particularly expensive and DeepSeek 4.1 Flash 1017 is good enough at writing Nix and IaC to make the whole thing work quickly. Cloudflare Tunnels are also super powerful and there are k8s Ingress Controllers that will happily use it so I don't have to mess with port forwarding. I'll also chuck everything to R2 and/or rsync.net on a nightly basis for backups. The only thing I'm still working out is precisely how hostnames and certs will work... I ordinarily avoid split-horizon DNS but it might be the easiest way to have externally-exposed services that don't loopback through my WAN without name juggling.On the topic of the social aspects of GitHub: earlier this year I was fortunate enough to grab coffee with a prolific OSS developer when they were in town and one of the things that occurred to me apropos of the GitHub outages we discussed was that an open standard for federated SCM/forges would be a great idea. A big problem with the Fediverse is the bootstrapping problem due to the learning curve scaring away casual users. This doesn't apply to software engineers and more technical audiences. Having a Fediverse of Gitea instances with people following one another and pushing repo updates would be awesome and ameliorate some of the issues being discussed here.I've only authored one or two projects that might be useful to others so I won't miss the social aspect of GitHub."
         ]
       }
     },
     {
-      "id": "50657392",
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "id": "50680175",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "source": "Hacker News",
-      "published_at": "2026-11-26T17:24:37+00:00",
-      "summary": "First images of the impact of DART asteroid deflection experiment",
-      "score": 210,
-      "comments": 63,
-      "discussion_url": "https://news.ycombinator.com/item?id=50657392",
+      "published_at": "2026-11-28T17:53:53+00:00",
+      "summary": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "score": 161,
+      "comments": 97,
+      "discussion_url": "https://news.ycombinator.com/item?id=50680175",
       "extra": {
         "top_comments": [
-          "“These types of bodies, because of their low gravity, have a very counterintuitive behavior,” Michel said. “Each time we interact with them, whether to take a sample or to make an impact, the response of the surface was not the one we predicted, simply because our intuition relies on what we experience every day on Earth. Even if the rules of physics are the same in the Universe, they express very differently depending on local attraction.”I don't really get this, we can simulate the formation of entire star systems and galaxies, but here they rely on intuition? All masses and forces are known right? What's so counter \"intuitive\" (expectation) about this?",
-          "Here's one of the before-after shots that people have published, making the change very obvious:https://bsky.app/profile/eurekablog.bsky.social/post/3n35xz4...The spacecraft is not getting closer while the mission team analyzes the potential threat of the debris cloud ejected by the impact, so higher-resolution pics will have to wait.",
-          "Why didn't they launch the observation satellite along with DART? Based on the reporting, it feels like a lot of questions could have been answered that way."
+          "From Reddit:\"Plane trying to land during 5.2 magnitude earthquake in LA County 11/28/26\"https://www.reddit.com/r/interestingasfuck/comments/1y7rwld/...",
+          "Was sitting on an Amtrak train in LA union. Didn't feel anything, but all train traffic was halted for manual inspection of switches and tracks.Makes sense. Last thing you want is a train going up the wrong track.Good test of the alert system. It's good IMO to have that heads up even if it only gives you a couple seconds before the shock wave hits. Enough time to look at surrounding, plan where to dive if it's really bad.I wonder what the latency is between a tripping a distributed network of seismometer to emitting the warning message into the LTE network. That would give a minimum radius of effective response time.",
+          "Was at LAX when this happened (around 9:30am Nov 28). There was a loud bang that sounded like a car crash, and some small debris fell from the airport ceiling."
         ]
       }
     },
     {
-      "id": "50674218",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
+      "id": "50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
-      "published_at": "2026-11-28T03:19:20+00:00",
-      "summary": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "score": 210,
-      "comments": 43,
-      "discussion_url": "https://news.ycombinator.com/item?id=50674218",
+      "published_at": "2026-11-28T21:41:36+00:00",
+      "summary": "The importance of understanding what the fuck is going on",
+      "score": 127,
+      "comments": 73,
+      "discussion_url": "https://news.ycombinator.com/item?id=50682381",
       "extra": {
         "top_comments": [
-          "It looks awesome ! And now my phone is hot .",
-          "This exciting one was new to me, too until yesterday: https://github.com/fzakaria/tabcandhttps://michidk.github.io/sidebyside/And today: https://github.com/fzakaria/tabernetes",
-          "This is super cool.From the \"Compared to other approaches\" table in the docs, I have been slopping away on the \"POSIX runtimes for wasm\" version. The three big red Xs seems really bad for me!!I do think the \"POSIX runtime for WASM\" does have some advantages still, especially for building small specialized agent sandboxes (there's a demo video on the page). It's more of a \"docker in the browser\" idea. Most stuff doesn't need 90% of the linux kernel.https://github.com/daugasauron/dollyhttps://slopshare.dev"
+          "A serious fear is that we are creating a world that is too complex for its inhabitants to repair. In the last few weeks, we've had a long FAA outage, a medium sized Delta Airlines outage, and it's almost routine for Microsoft services to be down. This, combined with overly centralized systems, is a serious risk for society.This is a problem right now, before LLMs replace people who knew how it worked.\"The mending apparatus is itself in need of mending.\" - The Machine Stops, E. M. Forster (1909).[1] Yes, the year 1909.[1] https://en.wikipedia.org/wiki/The_Machine_Stops",
+          "> My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Has the world ever been so simple that a single inhabitant, or even the sum of all inhabitants, fully understood it in a meaningful way? Even if you took the sum of our current understanding of the world across every possible vector - mathematics, physics, sociology, aesthetics, etc. - and transplanted it into a pre-computing era, there would still be heaps of things that we don't understand. And without computing, considerably fewer people would even be able to access a fraction of that understanding.I guess one of my gripes about the way people talk about the AI revolution is that it oversimplifies the past and/or the present. We talk about AI disempowering people as if the vast majority of the world's population is not already disempowered. We talk about AI making the world incredibly complex as though it is not already complicated beyond the ability of any mind to grasp at once. We talk about past technological revolutions as though they were just blips on the radar, because we are the descendants of the people who were not consumed therein. Even if AI (as a phenomenon) winds up being the biggest, baddest thing that has ever happened, we should not pretend that we as a species have no experience with big, bad things.",
+          "> My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Whoever stated this, assuming there is possibility for any single human being to to understand the world, is by definition unconscious of the impossibility inherent in the premise. A part cannot understand the whole, or the whole is always more than the sum of its parts.For a long time I struggle with being a manager. After declaring defeat, and being content with being an manager of AIs, I realized being a manager is about dealing with inherently uncontrollable and impossible to understand parts, and make them working together as a bigger whole. And a pair of engineers probably is the upper limit of 2 people understanding each other like oneself. Beyond that, the world is by definition impossible to be understood.AI just revealed the sad truth to the naive software people. And I suspect most other engineering disciples already learned that long aga."
         ]
       }
     }
