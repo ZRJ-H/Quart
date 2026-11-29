@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-11-29T11:00:20.780791+08:00",
+  "cached_at": "2026-11-29T15:48:08.537431+08:00",
   "articles": [
     {
       "id": "https://www.news.cn/politics/20261127/ecaebd9d495944e1a9a2e094c44141a3/c.html",
@@ -62,36 +62,36 @@
       "extra": {}
     },
     {
-      "id": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-      "title": "Why Spain's upcoming election matters to the world",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-      "source": "NPR World",
-      "published_at": "2026-11-28T22:31:17+00:00",
-      "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-      "source": "NPR World",
-      "published_at": "2026-11-28T22:24:42+00:00",
-      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno#0",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#0",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-11-28T18:01:05+00:00",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "published_at": "2026-11-29T07:19:21+00:00",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#0",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-11-29T02:28:05+00:00",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo#0",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-11-29T02:17:31+00:00",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

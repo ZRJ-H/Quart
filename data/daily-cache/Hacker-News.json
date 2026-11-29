@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-11-29T11:00:20.780791+08:00",
+  "cached_at": "2026-11-29T15:48:08.537431+08:00",
   "articles": [
     {
       "id": "50678901",
@@ -8,14 +8,14 @@
       "source": "Hacker News",
       "published_at": "2026-11-28T15:55:54+00:00",
       "summary": "Silently degrading the model's capabilities is sabotage",
-      "score": 678,
-      "comments": 279,
+      "score": 799,
+      "comments": 322,
       "discussion_url": "https://news.ycombinator.com/item?id=50678901",
       "extra": {
         "top_comments": [
           "I agree with the responses to him, in that it's also fraud. I paid for a certain product. Silently giving me a worse product is, literally, fraud. You would not accept this in any other industry. Can you imagine if you went to buy a high trim current year Camry, and Toyota looked at you and went \"hmmm, I don't think he's a good enough driver to deserve that kind of Camry, I'm going to give him a beater from ten years ago\"?",
-          "In theory I agree, but in practice there's very fine, gray lines between \"the model is bad at X\", \"the model was made to be bad at X\", and \"the model misrepresents its capabilities to deceive you into thinking its good at X when it isn't\". Anthropic is probably in category 2; I would believe that they're actively sabotaging Public Claude's ability to be good at things like AI research in ways that are both obvious and ways that look more like weaponized incompetence [1]. Its more difficult in my mind to square Anthropic on category 3: ultimately these models are not sold to you with any meaningful capability guarantees.[1] https://www.urbandictionary.com/define.php?term=weaponized+i...",
-          "It's crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.https://news.ycombinator.com/item?id=48464732"
+          "It's crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.https://news.ycombinator.com/item?id=48464732",
+          "I was not happy with the \"refusal\" but at least I knew the reasons and could do something about it... But sabotage is totally different. I spent hours waiting, thinking it was a hard problem and the model seriously didn't know how to solve it. Then another LLM, a much \"stupider\" one, solved the problem in 5 minutes."
         ]
       }
     },
@@ -26,14 +26,14 @@
       "source": "Hacker News",
       "published_at": "2026-11-28T20:19:37+00:00",
       "summary": "Hey all!For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.I welcome feedback, and hope you have fun exploring!!",
-      "score": 326,
-      "comments": 108,
+      "score": 443,
+      "comments": 128,
       "discussion_url": "https://news.ycombinator.com/item?id=50681616",
       "extra": {
         "top_comments": [
           "This is really cool.I understand the criticism that it's built with AI, but... without AI, this likely wouldn't exist. It's not something anyone would be able to spend this amount of time on without a way to monetize it, and it's cool to watch for a few minutes.",
           "Nice job. Between this, \"A miniature San Francisco with live buses, planes and boats\", and \"Isometric SF\", the Bay's gotten a lot of attention in the last couple of weeks.Show HN: A miniature San Francisco with live buses, planes and boats• https://news.ycombinator.com/item?id=50603589• https://smallsf.comShow HN: Isometric SF – A pixel-art map of the SF Bay Area• https://news.ycombinator.com/item?id=50487228• https://isometricsf.com/",
-          "For those who aren't Amercan (most people), SFO is San Francisco International Airport, which is an airport in California in the US. I had no idea what this was going to be reading the headline and post body, so hopefully this helps some readers."
+          "This project is really cool.But I may have found a discrepancy: United 599 (to Washington Dulles) aircraft type is shown as the A380, but AFAIK American carriers don't use the A380. When I googled, the actual aircraft type seems to be the 787, which makes a lot more sense."
         ]
       }
     },
@@ -44,8 +44,8 @@
       "source": "Hacker News",
       "published_at": "2026-11-28T20:07:37+00:00",
       "summary": "Gmail \"Send as\" ends January 2027",
-      "score": 301,
-      "comments": 190,
+      "score": 391,
+      "comments": 217,
       "discussion_url": "https://news.ycombinator.com/item?id=50681509",
       "extra": {
         "top_comments": [
@@ -56,38 +56,20 @@
       }
     },
     {
-      "id": "50676752",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "id": "50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
-      "published_at": "2026-11-28T11:57:04+00:00",
-      "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "score": 271,
-      "comments": 88,
-      "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+      "published_at": "2026-11-28T21:41:36+00:00",
+      "summary": "The importance of understanding what the fuck is going on",
+      "score": 326,
+      "comments": 195,
+      "discussion_url": "https://news.ycombinator.com/item?id=50682381",
       "extra": {
         "top_comments": [
-          "Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead.",
-          "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited.",
-          "IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The only defense is to sandbox the agent sufficiently strongly that it can't do harm no matter what tokens it generates. In such a sandbox, it doesn't matter that the payload was stored directly in the GGUF file, because it won't be able to do anything with it anyway."
-        ]
-      }
-    },
-    {
-      "id": "50679708",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "published_at": "2026-11-28T17:12:25+00:00",
-      "summary": "Computer Disease (2020)",
-      "score": 207,
-      "comments": 78,
-      "discussion_url": "https://news.ycombinator.com/item?id=50679708",
-      "extra": {
-        "top_comments": [
-          "“Well, Mr. Frankel, who started this program, began to suffer from the computer disease that anybody who works with computers now knows about.It’s a very serious disease and it interferes completely with the work. The trouble with computers is you play with them. They are so wonderful. You have these switches — if it’s an even number you do this, if it’s an odd number you do that — and pretty soon you can do more and more elaborate things if you are clever enough, on one machine.“After a while the whole system broke down. Frankel wasn’t paying any attention; he wasn’t supervising anybody. The system was going very, very slowly — while he was sitting in a room figuring out how to make one tabulator automatically print arc-tangent X, and then it would start and it would print columns and then bitsi, bitsi, bitsi, and calculate the arc-tangent automatically by integrating as it went along and make a whole table in one operation.“Absolutely useless. We had tables of arc-tangents. But if you’ve ever worked with computers, you understand the disease — the delight in being able to see how much you can do. But he got the disease for the first time, the poor fellow who invented the thing.”",
-          "I was in thrall of the already dead Feynmann in my youth in great part due to that book. A little older now, not so much anymore.I find many of his opinions shortsighted and lacking imagination and empathy.I also wonder about all those other physicists who did amazing work but were more circumspect and private.I think now I like them more and would like to know more about them.",
-          "Good opportunity to remind everybody that Feynman is NOT the author of Surely you're joking. It is written by Ralph Leighton."
+          "A serious fear is that we are creating a world that is too complex for its inhabitants to repair. In the last few weeks, we've had a long FAA outage, a medium sized Delta Airlines outage, and it's almost routine for Microsoft services to be down. This, combined with overly centralized systems, is a serious risk for society.This is a problem right now, before LLMs replace people who knew how it worked.\"The mending apparatus is itself in need of mending.\" - The Machine Stops, E. M. Forster (1909).[1] Yes, the year 1909.[1] https://en.wikipedia.org/wiki/The_Machine_Stops",
+          "> My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Has the world ever been so simple that a single inhabitant, or even the sum of all inhabitants, fully understood it in a meaningful way? Even if you took the sum of our current understanding of the world across every possible vector - mathematics, physics, sociology, aesthetics, etc. - and transplanted it into a pre-computing era, there would still be heaps of things that we don't understand. And without computing, considerably fewer people would even be able to access a fraction of that understanding.I guess one of my gripes about the way people talk about the AI revolution is that it oversimplifies the past and/or the present. We talk about AI disempowering people as if the vast majority of the world's population is not already disempowered. We talk about AI making the world incredibly complex as though it is not already complicated beyond the ability of any mind to grasp at once. We talk about past technological revolutions as though they were just blips on the radar, because we are the descendants of the people who were not consumed therein. Even if AI (as a phenomenon) winds up being the biggest, baddest thing that has ever happened, we should not pretend that we as a species have no experience with big, bad things.",
+          "> ‘Give it to Claude’. If I could tell junior engineers anything, it’s to resist that siren call.Personally I think this is terrible advice that traps the junior engineer in the restrictive world view of the senior. It's the new engineers that will see this landscape with fresh eyes, and perhaps focus on evolving the harness the model works in. Having the balls to throw it away when there's a generational leap and rebuild it around the characteristics of the new one. Make the case for swarming agents around something we thought impossible and have our blinders on to, and achieve what we thought was out of reach. Change the game entirely for the business before their competitors do."
         ]
       }
     },
@@ -98,14 +80,50 @@
       "source": "Hacker News",
       "published_at": "2026-11-28T22:12:15+00:00",
       "summary": "PocketBase has moved off GitHub",
-      "score": 206,
-      "comments": 89,
+      "score": 295,
+      "comments": 126,
       "discussion_url": "https://news.ycombinator.com/item?id=50682659",
       "extra": {
         "top_comments": [
           "Hosted on an instance of BugStage,[0] a simple git forge for single-maintainer projects, authored by the same maintainer as PocketBase.Looks like a neat project! I like that it has this caveat front and center:> Please adjust (and lower) your expectations> BugStage is a side project.> In fact, it is a side-project of a side-project (PocketBase) of a side-project (Presentator).> I hope that you'll find it useful BUT note that I've tailored it for my own personal needs and it has a very narrow scope:...I'm in the process of archiving all my GitHub projects and moving them to other forges. I like the idea of a forge optimized for single-maintainer projects, though I still prefer having a managed forge. I tried Codeberg for a while and had a poor experience, but I'm on Codefloe[1] now and loving it. It's a fork of Forgejo with its own custom CI system (a fork of WoodpeckerCI), but it's super performant, and the maintainer is incredibly responsive, and new useful features roll out almost every week.[0] https://bugstage.dev/[1] https://codefloe.com/",
-          "The issue I forsee (that no one seems to be mentioning) with everyone moving off of GitHub to self hosted Git forges is what happens when a maintainer looses interestOn GitHub, a maintainer can just archive the repo and walk away. It costs them nothing, and the code is still there for anyone to read/use/fork.With a self-hosted forge, keeping the code online isn't free. Someone has to pay for the server+domain, keep the forge software patched etc. That's ongoing money and time for a project they've already stopped caring about. So the easiest option becomes turning the instance off and then the code is lost.",
-          "I'm strongly considering hosting all of my future projects on my own Gitea instance running on a local k3s cluster because running a bookshelf datacenter of old Lenovo Tiny machines isn't particularly expensive and DeepSeek 4.1 Flash 1017 is good enough at writing Nix and IaC to make the whole thing work quickly. Cloudflare Tunnels are also super powerful and there are k8s Ingress Controllers that will happily use it so I don't have to mess with port forwarding. I'll also chuck everything to R2 and/or rsync.net on a nightly basis for backups. The only thing I'm still working out is precisely how hostnames and certs will work... I ordinarily avoid split-horizon DNS but it might be the easiest way to have externally-exposed services that don't loopback through my WAN without name juggling.On the topic of the social aspects of GitHub: earlier this year I was fortunate enough to grab coffee with a prolific OSS developer when they were in town and one of the things that occurred to me apropos of the GitHub outages we discussed was that an open standard for federated SCM/forges would be a great idea. A big problem with the Fediverse is the bootstrapping problem due to the learning curve scaring away casual users. This doesn't apply to software engineers and more technical audiences. Having a Fediverse of Gitea instances with people following one another and pushing repo updates would be awesome and ameliorate some of the issues being discussed here.I've only authored one or two projects that might be useful to others so I won't miss the social aspect of GitHub."
+          "I'm strongly considering hosting all of my future projects on my own Gitea instance running on a local k3s cluster because running a bookshelf datacenter of old Lenovo Tiny machines isn't particularly expensive and DeepSeek 4.1 Flash 1017 is good enough at writing Nix and IaC to make the whole thing work quickly. Cloudflare Tunnels are also super powerful and there are k8s Ingress Controllers that will happily use it so I don't have to mess with port forwarding. I'll also chuck everything to R2 and/or rsync.net on a nightly basis for backups. The only thing I'm still working out is precisely how hostnames and certs will work... I ordinarily avoid split-horizon DNS but it might be the easiest way to have externally-exposed services that don't loopback through my WAN without name juggling.On the topic of the social aspects of GitHub: earlier this year I was fortunate enough to grab coffee with a prolific OSS developer when they were in town and one of the things that occurred to me apropos of the GitHub outages we discussed was that an open standard for federated SCM/forges would be a great idea. A big problem with the Fediverse is the bootstrapping problem due to the learning curve scaring away casual users. This doesn't apply to software engineers and more technical audiences. Having a Fediverse of Gitea instances with people following one another and pushing repo updates would be awesome and ameliorate some of the issues being discussed here.I've only authored one or two projects that might be useful to others so I won't miss the social aspect of GitHub.",
+          "The issue I forsee (that no one seems to be mentioning) with everyone moving off of GitHub to self hosted Git forges is what happens when a maintainer looses interestOn GitHub, a maintainer can just archive the repo and walk away. It costs them nothing, and the code is still there for anyone to read/use/fork.With a self-hosted forge, keeping the code online isn't free. Someone has to pay for the server+domain, keep the forge software patched etc. That's ongoing money and time for a project they've already stopped caring about. So the easiest option becomes turning the instance off and then the code is lost."
+        ]
+      }
+    },
+    {
+      "id": "50679708",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T17:12:25+00:00",
+      "summary": "Computer Disease (2020)",
+      "score": 235,
+      "comments": 90,
+      "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+      "extra": {
+        "top_comments": [
+          "“Well, Mr. Frankel, who started this program, began to suffer from the computer disease that anybody who works with computers now knows about.It’s a very serious disease and it interferes completely with the work. The trouble with computers is you play with them. They are so wonderful. You have these switches — if it’s an even number you do this, if it’s an odd number you do that — and pretty soon you can do more and more elaborate things if you are clever enough, on one machine.“After a while the whole system broke down. Frankel wasn’t paying any attention; he wasn’t supervising anybody. The system was going very, very slowly — while he was sitting in a room figuring out how to make one tabulator automatically print arc-tangent X, and then it would start and it would print columns and then bitsi, bitsi, bitsi, and calculate the arc-tangent automatically by integrating as it went along and make a whole table in one operation.“Absolutely useless. We had tables of arc-tangents. But if you’ve ever worked with computers, you understand the disease — the delight in being able to see how much you can do. But he got the disease for the first time, the poor fellow who invented the thing.”",
+          "I was in thrall of the already dead Feynmann in my youth in great part due to that book. A little older now, not so much anymore.I find many of his opinions shortsighted and lacking imagination and empathy.I also wonder about all those other physicists who did amazing work but were more circumspect and private.I think now I like them more and would like to know more about them.",
+          "Good opportunity to remind everybody that Feynman is NOT the author of Surely you're joking. It is written by Ralph Leighton."
+        ]
+      }
+    },
+    {
+      "id": "50684400",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T02:24:23+00:00",
+      "summary": "Attention Kmart shoppers – music played over the store PA",
+      "score": 225,
+      "comments": 62,
+      "discussion_url": "https://news.ycombinator.com/item?id=50684400",
+      "extra": {
+        "top_comments": [
+          "What I like about these is that yes it's easy-listening kind of stuff, but the in-store ads are very calm and relaxing compared with modern-day radio ads, so you can just have this on in the background while you work.This also gave me an interesting idea: have a music stream like this, but instead of having the ads, have your own personal messages and notifications (local weather report, maybe a quick status of an email that arrived recently, etc). I generally don't have notifications turned on and prefer to check email and text messages every once in a while, but having them queued up and played every few songs might be interesting.",
+          "One of the things I find most refreshing about these as a 30 year old is that I've always lived in the age of data science. I am sure that most in-store soundtracks now are backed by studies showing what chime before a commercial gets the most attention (along with the volume and tone of the voice), what bpm and genre of song causes people to be upsold more by deals, etc.In lieu of those data points in the 80s and 90s, these tapes seem to be governed by taste and empathy for what would be a pleasing shopping experience. It is clear to me that an A-B tested world does not make for an optimally pleasing consumer experience, and in fact in many ways to actively works towards maximizing my cognitive load.It makes me nostalgic for a time and attitude towards the consumer that I never got to experience.Favorite track so far: The opening of July 1990",
+          "As a Gen Zer, I love Muzak and 70s slop music like this. I think people objected to it because it was overplayed, but the arrangements and musicianship are really fantastic. It's technically very well-constructed and well arranged music, but without knowing who the arranger, musicians, and conductor is. I think that's the part that people find most unappealing, not being able to put a face or a name to the music. Sure, the arrangements aren't terribly adventurous and the melodies chosen are sometimes cheesy, but I like it."
         ]
       }
     },
@@ -116,32 +134,14 @@
       "source": "Hacker News",
       "published_at": "2026-11-28T17:53:53+00:00",
       "summary": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "score": 161,
-      "comments": 97,
+      "score": 188,
+      "comments": 120,
       "discussion_url": "https://news.ycombinator.com/item?id=50680175",
       "extra": {
         "top_comments": [
           "From Reddit:\"Plane trying to land during 5.2 magnitude earthquake in LA County 11/28/26\"https://www.reddit.com/r/interestingasfuck/comments/1y7rwld/...",
-          "Was sitting on an Amtrak train in LA union. Didn't feel anything, but all train traffic was halted for manual inspection of switches and tracks.Makes sense. Last thing you want is a train going up the wrong track.Good test of the alert system. It's good IMO to have that heads up even if it only gives you a couple seconds before the shock wave hits. Enough time to look at surrounding, plan where to dive if it's really bad.I wonder what the latency is between a tripping a distributed network of seismometer to emitting the warning message into the LTE network. That would give a minimum radius of effective response time.",
-          "Was at LAX when this happened (around 9:30am Nov 28). There was a loud bang that sounded like a car crash, and some small debris fell from the airport ceiling."
-        ]
-      }
-    },
-    {
-      "id": "50682381",
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "source": "Hacker News",
-      "published_at": "2026-11-28T21:41:36+00:00",
-      "summary": "The importance of understanding what the fuck is going on",
-      "score": 127,
-      "comments": 73,
-      "discussion_url": "https://news.ycombinator.com/item?id=50682381",
-      "extra": {
-        "top_comments": [
-          "A serious fear is that we are creating a world that is too complex for its inhabitants to repair. In the last few weeks, we've had a long FAA outage, a medium sized Delta Airlines outage, and it's almost routine for Microsoft services to be down. This, combined with overly centralized systems, is a serious risk for society.This is a problem right now, before LLMs replace people who knew how it worked.\"The mending apparatus is itself in need of mending.\" - The Machine Stops, E. M. Forster (1909).[1] Yes, the year 1909.[1] https://en.wikipedia.org/wiki/The_Machine_Stops",
-          "> My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Has the world ever been so simple that a single inhabitant, or even the sum of all inhabitants, fully understood it in a meaningful way? Even if you took the sum of our current understanding of the world across every possible vector - mathematics, physics, sociology, aesthetics, etc. - and transplanted it into a pre-computing era, there would still be heaps of things that we don't understand. And without computing, considerably fewer people would even be able to access a fraction of that understanding.I guess one of my gripes about the way people talk about the AI revolution is that it oversimplifies the past and/or the present. We talk about AI disempowering people as if the vast majority of the world's population is not already disempowered. We talk about AI making the world incredibly complex as though it is not already complicated beyond the ability of any mind to grasp at once. We talk about past technological revolutions as though they were just blips on the radar, because we are the descendants of the people who were not consumed therein. Even if AI (as a phenomenon) winds up being the biggest, baddest thing that has ever happened, we should not pretend that we as a species have no experience with big, bad things.",
-          "> My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Whoever stated this, assuming there is possibility for any single human being to to understand the world, is by definition unconscious of the impossibility inherent in the premise. A part cannot understand the whole, or the whole is always more than the sum of its parts.For a long time I struggle with being a manager. After declaring defeat, and being content with being an manager of AIs, I realized being a manager is about dealing with inherently uncontrollable and impossible to understand parts, and make them working together as a bigger whole. And a pair of engineers probably is the upper limit of 2 people understanding each other like oneself. Beyond that, the world is by definition impossible to be understood.AI just revealed the sad truth to the naive software people. And I suspect most other engineering disciples already learned that long aga."
+          "I recorded a podcast while it happened, here’s the video https://youtu.be/gkKtVLxc3Rc",
+          "Was sitting on an Amtrak train in LA union. Didn't feel anything, but all train traffic was halted for manual inspection of switches and tracks.Makes sense. Last thing you want is a train going up the wrong track.Good test of the alert system. It's good IMO to have that heads up even if it only gives you a couple seconds before the shock wave hits. Enough time to look at surrounding, plan where to dive if it's really bad.I wonder what the latency is between a tripping a distributed network of seismometer to emitting the warning message into the LTE network. That would give a minimum radius of effective response time."
         ]
       }
     }
