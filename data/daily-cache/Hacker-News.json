@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-11-30T11:00:28.851559+08:00",
+  "cached_at": "2026-11-30T16:49:19.676702+08:00",
   "articles": [
     {
       "id": "50690685",
@@ -8,14 +8,14 @@
       "source": "Hacker News",
       "published_at": "2026-11-29T18:35:02+00:00",
       "summary": "Why I can't sell you a €1 email inbox",
-      "score": 695,
-      "comments": 325,
+      "score": 815,
+      "comments": 350,
       "discussion_url": "https://news.ycombinator.com/item?id=50690685",
       "extra": {
         "top_comments": [
-          "> One of them is \"providers of publicly available electronic communications services\"You need a lawyer. Your interpretation may not be accurate, since email is not your primary service, blog publishing is. Email is your secondary or ancillary feature.Even if it is primary, you still need to understand who is a “providers of publicly available .. services“ or what does “publicly available” means. And even then, you need to understand or contest why law is treating google and you at the same level. Get a lawyer. Legal definition do not always have dictionary definition.",
+          "Try selling electronic hardware, similar requirement to register in all states for electronic waste handling even if you’re just selling a handful of hobby boards. Basically not worth the effort.[1] https://environment.ec.europa.eu/topics/waste-and-recycling/...",
           "In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government including police and security service (TKÜV, “Verordnung über die technische und organisatorische Umsetzung von Maßnahmen zur Überwachung der Telekommunikation”) when reaching 10.000 accounts, below that you have to act on request and manually.",
-          "Try selling electronic hardware, similar requirement to register in all states for electronic waste handling even if you’re just selling a handful of hobby boards. Basically not worth the effort.[1] https://environment.ec.europa.eu/topics/waste-and-recycling/..."
+          "Great and interesting article.> NIS2 is the EU's cybersecurity directive. And it's a good thing... I believe in the EU as a project ... a bit of bureaucracy can be a good thing... nobody actively decided it on purpose. It just...happened.Most modern countries have heavily bureaucratic regulatory states to some degree. The author points out at the end that the EU particular promotes it, but throughout the article the author seems to actively support it as well. As the laws, regulations, and court ruling pile up, only very large companies can track it all, comply with it all, and understand their effects in combination. Even if you're compliant, it can take legal fees, accounting fees, and lots of paperwork to be sure of that.The article feels almost like the author is facing some sort of cognitive dissonance. He's unhappy with the result, yet defends the process.Some \"fix\" to these particular laws might resolve his particular problem. But this sort of thing gets replicated across industries when a nation's prevailing view is that everything should be heavily regulated and subject to bureaucratic processes. Even it it's motivated by trying to stick it to the big guys, it ends up disproportionately hurting the little guys."
         ]
       }
     },
@@ -26,14 +26,14 @@
       "source": "Hacker News",
       "published_at": "2026-11-29T23:02:27+00:00",
       "summary": "Banned from Google?",
-      "score": 306,
-      "comments": 137,
+      "score": 530,
+      "comments": 264,
       "discussion_url": "https://news.ycombinator.com/item?id=50693315",
       "extra": {
         "top_comments": [
           "Earlier this year I was permanently banned from making apps for the google play store. People on reddit love to point out that 'it must have been well deserved if google banned you' to the thousands of people posting about the same issue, but I promise you I was not doing anything that remotely warrants even a temp ban.I made a unique tarot reading app - I was going to have my mother make videos on tiktok reading out peoples questions and answering the tarot live on air - a bit of interactive fun, funnily enough I had assistance with googles AI gemini to make this easier for me - I had fun building it. It was a brand new google play dev account, paid the $25. I was in the middle of finding the compulsory 12 testers (very difficult when you don't know many people), and boom, banned for 'high risk behaviour'?They won't tell me what high risk behaviour I contributed to, and trust me their appeal process is not a process, its a (ai) computer that says no. I can never make an app again, any new accounts will be banned according to google's terms itself. Still don't know why, as a programmer you can imagine not being able to build apps for half the population may be an issue but what can I do lol",
           "Google has a great model, a mediocre harness, and a terrible set of [or enforcement of their] ToS.Gemini's latest X post was swamped with posts stating \"I won't risk having my Gmail account deleted in order to try your model.\"It would be sensible for them to adjust their terms of service to treat those products separately (it's not inconceivable that antitrust regulation pushes large companies in this direction anyway). But Google's long been rumored to have their legal departments make these sorts of decisions over their product people.",
-          "This is a great guide for above average but non professional users of technology. Thank you"
+          "I was banned in 2006 from adsense because somebody took the time to do click fraud on my ads and I've been barred from opening a youtube channel or any blog or gmail accountI don't know how many people there are like me where we are just completely blacklisted from Google and any of its servicesBasically I watch youtube without having logged in and I can't use any of its services theres nobody to talk to and I believe that I've been barred from Google's employment because when I got through someone at Google it would also go silent the moment it exchanges hand from recruiter to Google and recruiters will not speak to me.It's a bit strange knowing all these new Google stuff coming out and I cannot use it because I was framed over adsense and there's no recourse for me to correct it either."
         ]
       }
     },
@@ -44,32 +44,32 @@
       "source": "Hacker News",
       "published_at": "2026-11-29T19:54:02+00:00",
       "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "score": 263,
-      "comments": 198,
+      "score": 422,
+      "comments": 368,
       "discussion_url": "https://news.ycombinator.com/item?id=50691466",
       "extra": {
         "top_comments": [
-          "I worry about people who make such tweets. Assuming, that Ant has actually made some crazy discovery, this kind of hype will only downplay the importance of whatever they do.I guess, what I'm trying to say is that at this point we are all numb from the constant hype cycles and have mostly lost the ability to differentiate between real and not real. I would appreciate some calm, well-considered and thorough reporting of facts. I'm tired of reading doomerist poetry.I don't want to say that the doomers are wrong (because they have been pretty spot-on with the progress curves for example with https://ai-2027.com/). This kind of reporting doesn't really help. I know that this is \"just a tweet\" but, it really isn't, is it?I don't know. My brain feels pretty fried from this constant barrage of news.",
-          "More-or-less separately from this particular incident, rather in preparation for the months/years to come: what's the worst case scenario if it turns out, say, that we end up in Impagliazzo's Pessiland world? [1] Does it just become impossible to do anything security-relevant over the internet? (money, secrets, identification as a reputable entity, anything) How did people authenticate in the times before RSA? How much chaos would this cause for civilisation? How much power would it give to the first codebreaker?[1] See https://ldpreload.com/p/impagliazzo-five-worlds.pdf. Pessiland is the hypothetical world where P ≠ NP, so we get no magical solutions to optimisation problems, but at the same time cryptography turns out to be breakable. I chose it just to focus on the cryptography aspect without everything else the far stronger claim \"P = NP\" would cause.",
-          "I really don't think I understand why this post eventually gets around to suggesting we need to build \"Machine Money\". What does machine money have to do with cryptography breakthroughs? And why does it sound like a bait and switch sales pitch? (I'm not saying it is, but it really took me by surprise and made me question the goal of the entire post)"
+          "I really don't think I understand why this post eventually gets around to suggesting we need to build \"Machine Money\". What does machine money have to do with cryptography breakthroughs? And why does it sound like a bait and switch sales pitch? (I'm not saying it is, but it really took me by surprise and made me question the goal of the entire post)",
+          "How major could the announcement really be? Any major findings on ECC or AES would need to be kept under wraps with at least 12 months lead time for critical systems to be patched. And even then it would leak to the press. Breakage of those systems would be a society scale disruptive event, like Covid, but probably more disruptive economically.",
+          "People are loosing their minds over this over on X. It's likely to be building on, or similar work to, Anthropic's July blog on 'discovering cryptographic weaknesses with Claude'. Useful work, but not the end of the world. https://www.anthropic.com/research/discovering-cryptographic..."
         ]
       }
     },
     {
-      "id": "50690043",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "id": "50689816",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
-      "published_at": "2026-11-29T17:26:09+00:00",
-      "summary": "Nearly 2B credentials exposed in a publicly accessible database",
-      "score": 203,
-      "comments": 99,
-      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "published_at": "2026-11-29T17:02:54+00:00",
+      "summary": "If you want failover to work well, use it often",
+      "score": 399,
+      "comments": 91,
+      "discussion_url": "https://news.ycombinator.com/item?id=50689816",
       "extra": {
         "top_comments": [
-          "Has this dataset been (or can it be) indexed in Have I Been Pwned (HIBP)?",
-          "Syncthing + Keepass =",
-          "I'll echo here what I posted in a different thread, for whoever wants to help out with this idea there https://news.ycombinator.com/item?id=50659869"
+          "[delayed]",
+          "A thousand times, yes. I now do rolling reboots in my clusters, partly because I needed to get a lot better about keeping them patched.Once you trust your HA, you just take the server or service offline, do what you need to do, and then turn it back on. And you have a backup plan of “it’s trivial to just spin up a new server because we made sure to test that regularly, too”.Occasionally we do “pull the power cord” (or more realistically tell the ups/peu to turn it off), and then testing that AMT/iLO/iDRAC/whatever functions to turn it back on. If you have things set up properly this can all happen with almost no effort via an agent harness.The same is true if you’re relying on clustered storage or RAID at all. You’d better periodically just fail over off a drive (and should do this rolling) instead of waiting for a drive to fail.",
+          "A few years ago there was an interesting article about the Nordic bank Nordea. Apparently they hadn't tested failover to their backup datacenter for years (14 years). They were afraid it would fail and didn't want to deal with the fallout of a failed test, so they didn't test. At that point having a backup datacenter is purely an annoying cost that exists only as a regulatory checkbox.Still absolutely fascinating that some companies do not test their failover plans.https://www.version2.dk/artikel/laekket-rapport-nordea-kunne..."
         ]
       }
     },
@@ -80,8 +80,8 @@
       "source": "Hacker News",
       "published_at": "2026-11-29T23:39:37+00:00",
       "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
-      "score": 170,
-      "comments": 81,
+      "score": 337,
+      "comments": 139,
       "discussion_url": "https://news.ycombinator.com/item?id=50693649",
       "extra": {
         "top_comments": [
@@ -92,56 +92,56 @@
       }
     },
     {
-      "id": "50690267",
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "source": "Hacker News",
-      "published_at": "2026-11-29T17:48:42+00:00",
-      "summary": "Microplastics in household dust",
-      "score": 151,
-      "comments": 163,
-      "discussion_url": "https://news.ycombinator.com/item?id=50690267",
-      "extra": {
-        "top_comments": [
-          "We have been trying to reduce plastics in our household for years (mostly due to my partner’s severe OCD). It’s much harder than you’d expect. Everything from clothing to cookware to common household textiles are all made of various plastics. Wool socks? Mostly polyester. Threads in cotton clothing are plastic. Wrinkle free cotton shirts are coated in plastic. Bed sheets, rugs, carpet, shoes, paint, pull strings on blinds, shower pans, wood finishes… chances are everything you wear and almost every surface in your home is plastic.",
-          "Trying to stop this at a consumer level is like reducing lead toys and paint in the house while leaded petrol is still being widely sold.You can have a completely plastic free household but you drink water and breathe air that is contaminated because the EPA is gutted from regulating emissions",
-          "We keep finding microplastics everywhere. And there seems to be consensus that microplastics are harmful. But where is the body of evidence to support that microplastics are harmful?I’m aware of a few limited studies linking it to a bit of harm in specific body parts, but this is far from a broad base of evidence of general harm or confirmed result of any proposed mechanism of action"
-        ]
-      }
-    },
-    {
-      "id": "50690404",
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "source": "Hacker News",
-      "published_at": "2026-11-29T18:03:47+00:00",
-      "summary": "Underrated reasons to be thankful VI",
-      "score": 145,
-      "comments": 49,
-      "discussion_url": "https://news.ycombinator.com/item?id=50690404",
-      "extra": {
-        "top_comments": [
-          ">That in most of the world today, you can walk around freely during the day, even in crowds of thousands of people, with almost zero concern that someone will stab you and take your stuff.That's been the case for most of human history. At least for the parts in which there were crowds of thousands of people.",
-          "Ah, so \"VI\" is a Roman numeral here...I was prepared to read obscure tips and tricks for the vi editor.",
-          "> That your great-great-great-great-great-great-great-great-great-grandma breathed air with 280 ppm of CO₂ and all your grandmas before that got 200 to 280 ppm, going back to before those grandmas were human, while if you go outside today you’ll get 432 ppm (ever-increasing), a situation evolution had no reason to prepare for, and given that stuffy air is bad for thinking you might worry what the extra CO₂ is doing to us, but when tested carefully it’s unclear if CO₂ itself has any effect on cognitive performance even at levels ten times higher, so the impact of that extra 152 ppm is probably essentially zero.I'd not be so sure: https://pubs.rsc.org/va/article/4/9/1364/919578/Carbon-dioxi..."
-        ]
-      }
-    },
-    {
       "id": "50693569",
-      "title": "Post-Quantum Encryption Adoption",
+      "title": "Post-quantum encryption adoption",
       "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News",
       "published_at": "2026-11-29T23:31:48+00:00",
-      "summary": "Post-Quantum Encryption Adoption",
-      "score": 105,
-      "comments": 40,
+      "summary": "Post-quantum encryption adoption",
+      "score": 247,
+      "comments": 115,
       "discussion_url": "https://news.ycombinator.com/item?id=50693569",
       "extra": {
         "top_comments": [
-          "But quantim-resistant does not automatically mean AI-resistant. In other words, it is not guaranteed to resist undiscovered mathematics. Frontier models could discover entirely new mathematical algorithms that human mathematicians have overlooked for decades…",
+          "I disabled non-hybrid schemes on on a site I run that has about 200hits/h. (About 400 recurring daily users).I had no client negotiation issues, except for bots.",
           "Only 28.7% of the origins supporting it is surprisingly low. I'd expected it to be a lot higher given that it's pretty much automatic if you're running any modern web server and OS. Is it a handful of big providers with millions of domains or a long tail of independent websites with outdated operating systems / lack of TLS entirely?",
-          "I have an alert to whether a paper comes out or an emergency forced upgrade."
+          "I made a local patch to openssh to use SLH-DSA identities and McEliece key exchange (layered with x25519 for some assurance against implementation/usage coding errors). It's slow but probably won't fall over unless P=NP."
+        ]
+      }
+    },
+    {
+      "id": "50690043",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T17:26:09+00:00",
+      "summary": "Nearly 2B credentials exposed in a publicly accessible database",
+      "score": 239,
+      "comments": 120,
+      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "extra": {
+        "top_comments": [
+          "Has this dataset been (or can it be) indexed in Have I Been Pwned (HIBP)?",
+          "I'll echo here what I posted in a different thread, for whoever wants to help out with this idea there https://news.ycombinator.com/item?id=50659869",
+          "Syncthing + Keepass ="
+        ]
+      }
+    },
+    {
+      "id": "50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T17:12:02+00:00",
+      "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "score": 228,
+      "comments": 72,
+      "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+      "extra": {
+        "top_comments": [
+          "These ‘backdoors’ do not seem like what we would traditionally recognize as a backdoor. What it does is manipulate the VLM to misprocess some specified input and produce an attacker-chosen result - assuming the VLM is later deployed into some system and relied on for processing some input which will be amenable to attacker manipulation. But since commodity VLMs’ response to attacker-controlled input should never be trusted anyway (you have no idea what a VLM is going to do with arbitrary user input) this seems like a bit of a “you need to be on the other side of the airtight hatchway” attack.",
+          "For all intents and purposes, an AI model should be treated the same as a program binary. If you wouldn't run an untrusted binary on your computer, then you shouldn't run an untrusted model either. Simple as.",
+          "Imagine you're an organization whose job it is to infiltrate other organizations and countries. You've got large LLM budgets, huge compute, and frontier cyber-tuned agent transcripts from all your own work. What better way to further your reach by training and releasing top-of-the-line open cyber models? Would fit the offensive/defensive tradeoff these organizations have made in the past and continue to make: purposefully weaken defenses or not release knowledge of flaws to use in your own offensive ops.Some orca router models have 500k+ downloads. You also need to share details to download them? Perhaps to avoid popping allies? Pure speculation, but likely something such organizations might consider doing."
         ]
       }
     }
