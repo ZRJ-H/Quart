@@ -1,98 +1,43 @@
 {
-  "cached_at": "2026-11-29T15:48:08.537431+08:00",
+  "cached_at": "2026-11-30T11:00:28.851559+08:00",
   "articles": [
     {
-      "id": "2611.34942",
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "url": "https://arxiv.org/abs/2611.34942v1",
+      "id": "2611.35556",
+      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+      "url": "https://arxiv.org/abs/2611.35556v1",
       "source": "arXiv",
-      "published_at": "2026-11-25T18:59:57+00:00",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical front-end impairments. To reduce the time and energy required to adapt to new channel conditions, we propose a low-latency transfer-learning procedure that starts from an AWGN-pretrained system and fine-tunes only a small subset of transmitter and receiver layers while freezing the remainder. We further formulate layer selection as a budget-constrained optimization problem that identifies the most informative parameters to update during adaptation. This preserves the learned signal geometry and the deep decision structure while adapting lightweight front ends to fading- and impairment-induced mixing. For AE communications, we show that partial updates remove the mismatch-induced error floor and approach the BER of fully retrained models. We provide a layer-wise study and quantify resource-performance trade-offs, showing that modest adaptation substantially reduces BER while cutting training time, multiply-accumulate (MAC) operations, energy consumption, and the fraction of updated parameters for resource-efficient implementation.",
+      "published_at": "2026-11-26T05:09:43+00:00",
+      "summary": "Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individuals rely on others more when asocial learning is costly and when others' information is more relevant to their own problem. We tested these predictions in a sandbox with private workspaces but a shared message board. Five instances of one model each fit hidden mathematical functions using a limited number of queried test points. As a measure of ease of asocial learning, we varied the number of queries. As a measure of relevance of social information, we varied the number of functions other agents shared. Frontier agents communicated the most without being told and even communicated when there was no message board, only a note left in a shared folder by a fictitious agent. Argon 4 emerged as the most effective communicator. Consistent with human models, the social learning models posted more as overlap increased and least when they had the largest query budget. We demonstrate voluntary agent communication consistent with theories of human social learning.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Yalin E. Sagduyu",
-          "Tugba Erpek"
+          "Edward Eichhorn",
+          "Mona Schirmer",
+          "Colette Baek",
+          "Michael Muthukrishna"
         ],
         "categories": [
-          "cs.NI",
-          "cs.AI",
-          "eess.SP"
+          "cs.MA",
+          "cs.AI"
         ]
       }
     },
     {
-      "id": "2611.34938",
-      "title": "Tokenisation is not in APX",
-      "url": "https://arxiv.org/abs/2611.34938v1",
+      "id": "2611.35555",
+      "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
+      "url": "https://arxiv.org/abs/2611.35555v1",
       "source": "arXiv",
-      "published_at": "2026-11-25T18:59:38+00:00",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further show that, even over unary alphabets, direct tokenisation is APX-hard, and thus admits no polynomial-time approximation scheme.",
+      "published_at": "2026-11-26T05:03:35+00:00",
+      "summary": "Capability unlearning in large language models faces a fundamental tension: removing a targeted capability deeply enough to resist recovery while preserving unrelated functionality. Existing methods largely treat unlearning as an optimization problem, modifying broad parameter regions without accounting for how capabilities are represented and executed. We instead formulate capability unlearning as a causal-geometric intervention problem, asking where a capability is causally mediated, what representational structure supports it, and how it can be selectively modified while limiting interference. We introduce LOCUS (Localized Orthogonal Capability Unlearning through Subspaces), a three-stage framework combining hierarchical bidirectional causal localization, contrastive capability-subspace estimation, utility-aware geometric projection, and localized utility-orthogonal hardening. We evaluate LOCUS on Qwen3-8B, Gemma-3-4B-IT, and Phi-4-mini-instruct across biological, cybersecurity, and chemical capabilities from WMDP alongside broad retained-utility benchmarks. Across model families, LOCUS achieves competitive forgetting while retaining substantially more general utility than global optimization baselines, with gains growing under stronger forgetting. Mechanistic analyses show that capability effects concentrate in a restricted set of components and are captured by low-dimensional representation structure, while cross-domain evaluations show limited interference with other hazardous capabilities. Recovery experiments further show that LOCUS consistently slows recovery under representation steering, target-domain relearning, and adversarial LoRA fine-tuning, though strong adaptation can partially restore the capability. Overall, exploiting causal support and representational geometry enables more selective, recovery-resistant unlearning than broad parameter optimization.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Violeta Kastreva",
-          "Philip Whittington",
-          "Dennis Komm",
-          "Tiago Pimentel"
-        ],
-        "categories": [
-          "cs.CL",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "2611.34935",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "url": "https://arxiv.org/abs/2611.34935v1",
-      "source": "arXiv",
-      "published_at": "2026-11-25T18:59:31+00:00",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, adding a generated image to the same planning hint lowers accuracy by 10.47 points. Repeated image edits yield different outcomes across tasks. ChartQAPro and MathVista stay below their no-generation baselines, while ERQA gains three points after ten edits.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Xueyang Yu",
-          "Yifan Jing",
-          "Taiming Lu",
-          "Linrong Cai",
-          "Zhipeng Cai",
-          "Yunyang Xiong",
-          "Gabriel Sarch",
-          "Zhuang Liu"
-        ],
-        "categories": [
-          "cs.LG",
-          "cs.CL",
-          "cs.CV"
-        ]
-      }
-    },
-    {
-      "id": "2611.34934",
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "url": "https://arxiv.org/abs/2611.34934v1",
-      "source": "arXiv",
-      "published_at": "2026-11-25T18:59:28+00:00",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method. This rate ranged from 0.5\\% to 20.8\\% across optimisation levels of a single method (reinforcement learning), and from 6.4\\% to 23.0\\% across methods at their best observed optimisation level (optimised prompting vs.\\ transcript editing). Every attack policy was developed against proxy monitors only: all reported results show attacks transferring to the held-out GPT-5.4 target monitor. Our results suggest that monitor evasion evaluations can easily mislead: an evaluation using only basic attack methods may give false confidence that a monitor is strong. The sensitivity to attack-policy choice raises a problem: interpreting any particular result as evidence about deployment performance requires justification. The transcripts produced by attack policies are proxies for the dangerous behaviour a monitor must flag in deployment. These proxies can introduce visible artefacts, such as reasoning about a ``side task'' absent from the instructions shown to the monitor, that affect monitor judgements. Given the sensitivity above, the choice of proxy can change an evaluation's conclusion. Reading these results as evidence about deployment therefore requires a separate legitimacy argument for why the proxies are informative, including any justification of conservativeness. Making convincing arguments remains an open problem.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Charlie Griffin",
-          "Oliver Makins",
-          "Asa Cooper Stickland",
-          "Alessandro Abate",
-          "Yarin Gal",
-          "Abby D'Cruz",
-          "Xander Davies"
+          "Akash Das",
+          "Ishan Roy"
         ],
         "categories": [
           "cs.LG",
@@ -101,23 +46,65 @@
       }
     },
     {
-      "id": "2611.34930",
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "url": "https://arxiv.org/abs/2611.34930v1",
+      "id": "2611.35551",
+      "title": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+      "url": "https://arxiv.org/abs/2611.35551v1",
       "source": "arXiv",
-      "published_at": "2026-11-25T18:59:13+00:00",
-      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embeddings into sparse features, which we cluster into a fixed number of groups. BioScore then measures, for each of 52 cell identities defined by marker genes, how specifically one group follows the identity's expression over the tissue. Because the autoencoder training is fully unsupervised, a match shows that the model represents the cell identity from the image alone. We score 8 pathology foundation models and 3 natural-image models. Every pathology model scores above every natural-image model (0.299--0.371 \\vs 0.214--0.232), and paired tests separate three tiers among the pathology models. Unlike a supervised probe, BioScore needs no labels, builds its reference from the data and scores even from few sections, yet it ranks the encoders as a probe does. Its per-identity breakdown indicates which cell identities each encoder captures or misses.",
+      "published_at": "2026-11-26T04:58:51+00:00",
+      "summary": "To tackle fine-grained visual reasoning, such as the classic \"Where is Waldo?\", recent Vision-Language Models (VLMs) adopt active visual search, which dynamically examines images in a multi-turn paradigm. Existing methods execute the search as a sequential chain of crop-and-zoom actions and reasoning across turns, resulting in an open-ended trajectory that requires costly full-backbone reinforcement learning (RL) and incurs high latency. In fact, modern VLMs can already reason over the global scene and locate regions of interest in a single turn, allowing them to be analyzed independently for fine local details rather than through step-by-step exploration. Building on this insight, we collapse open-ended search into a deterministic three-turn trajectory: the VLM first proposes a search policy and all candidate crops from the global view, next inspects each zoomed-in patch in parallel to produce local findings, and then aggregates them into a final answer. Fully leveraging the VLM's own capabilities, we can steer this search simply by learning as few as four prefix tokens via supervised fine-tuning while keeping the model completely frozen. Across five challenging fine-grained benchmarks, our method consistently outperforms both multi-turn RL methods and frontier proprietary models, surpassing Claude Opus 4.8 by 15.3% on WaldoBench and boosting Gemini 3.1 Pro by up to 50.4% when transferring proposed crops as a plug-and-play visual front-end.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Paul Vilars",
-          "Vincent Quoc-Huy Trinh",
-          "Maria Vakalopoulou",
-          "Dimitris Samaras",
-          "Stergios Christodoulidis",
-          "Mahdi S. Hosseini"
+          "Feng Wang",
+          "Yaojie Liu",
+          "Zeeshan Hayder",
+          "Vu Minh Hieu Phan",
+          "Alan Yuille",
+          "Wen-Sheng Chu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2611.35547",
+      "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+      "url": "https://arxiv.org/abs/2611.35547v1",
+      "source": "arXiv",
+      "published_at": "2026-11-26T04:53:37+00:00",
+      "summary": "Multi-agent systems increasingly rely on societies of language-model agents differing in capability, reasoning behavior, functional role, and social position. While diversity can offer complementary information, interaction can also cause agents to overweight socially influential signals and amplify collective error. We study this through a social-epistemic framework treating collective reasoning as an evolving process shaped by agent diversity, interaction topology, social status, and the alignment between social influence and epistemic competence. Across controlled experiments spanning heterogeneous language models, reasoning benchmarks, and the interactive ALFWorld environment, we systematically vary these factors while separating evidence-driven belief updates from source-driven social influence. Diversity alone does not reliably yield collective intelligence: unstructured heterogeneity produces only modest, inconsistent gains, whereas competence-aligned social influence delivers substantial accuracy improvements. Conversely, when influence concentrates on less competent agents, repeated interaction systematically degrades performance and erases useful epistemic disagreement. This pattern persists in sequential decision making, where competence-aligned interaction boosts task success while adversarial influence compounds errors. Mechanistically, source status alters how identical evidence is weighted, giving high-status sources disproportionate weight even when their evidence is weak or incorrect-a distortion that compounds over repeated interaction and turns local social bias into collective error.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Akash Das",
+          "Ishan Roy"
+        ],
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2611.35545",
+      "title": "EnzDecomp: Disentangling background reactivity from active-site selectivity in enzyme screens",
+      "url": "https://arxiv.org/abs/2611.35545v1",
+      "source": "arXiv",
+      "published_at": "2026-11-26T04:53:10+00:00",
+      "summary": "Ethyl hexanoate and hexyl acetate differ in which side of the ester carries the longer chain. Of 146 esterases, 28 cleaved ethyl hexanoate and 29 cleaved hexyl acetate. Both look similar if any catalyst suffices. Selective linkers instead rely on the ten enzymes specific to ethyl hexanoate and the eleven specific to hexyl acetate. We asked if both sorts of entries could be predicted for enzymes and substrates held out of training. The same issue arises with epimers and enantiomers, where a reversal of enzymatic preference may accompany a change in configuration without any change in connectivity. For each of six enzyme families we had a matrix of compounds against related enzymes, with every entry from the same assay, including inactive pairs. An additive fit to these matrices already ranked substrates nearly as well as the best external model (within-enzyme average precision (AP) 0.468 versus 0.477 over 176 splits). Yet four SMILES-based predictors tied on 70.5-100% of unseen epimer or enantiomer cases. EnzDecomp fits substrate reactivity and then enzyme breadth, freezing each in turn. No docking is needed. We fit the residual using a fixed 3D pocket per enzyme, local 2D chiral bond patterns and quantum-chemical descriptors at candidate reaction sites, then center it on the training matrix. On 4,355 reversals this yielded the best native balanced accuracy (61.6%, rising to 80.1% on esterases). Accuracy on 780 unseen isomer cases was 66.3% (epimers 58.3%, enantiomers 61.6%, no ties). The full score led within-enzyme ranking on 152 non-random and 74 double-holdout splits (0.475 and 0.436 AP) and whole-library ranking on the HAD panel with <40%-identity enzyme clusters (0.302 pooled AP). Downstream training took 10.4 minutes per esterase split, 25-44 times faster than the docking and multimodal Transformer baselines.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Maohua Xu",
+          "Xukun Qin"
         ],
         "categories": [
           "cs.LG"
