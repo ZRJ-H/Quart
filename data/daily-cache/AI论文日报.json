@@ -1,23 +1,48 @@
 {
-  "cached_at": "2026-12-01T11:00:24.234370+08:00",
+  "cached_at": "2026-12-02T00:24:27.138589+08:00",
   "articles": [
     {
-      "id": "2611.38632",
-      "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
-      "url": "https://arxiv.org/abs/2611.38632v1",
+      "id": "2611.41910",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "https://arxiv.org/abs/2611.41910v1",
       "source": "arXiv",
-      "published_at": "2026-11-28T08:18:29+00:00",
-      "summary": "Agentic robot systems can synthesize executable Code-as-Policy programs and revise them from feedback. Their success in simulation depends on accurate state information and inexpensive retries. However, these agents fail in real-world contact-rich manipulation because these advantages are difficult to guarantee. Critical physical states are difficult to observe, and physical trial and error is costly. To address these challenges, we present Code as Tactile Supervisor (CaTS), an agentic framework that grounds robot agents with demonstration priors and tactile supervision. At planning time, CaTS analyzes a single human RGB-D demonstration to recover manipulation stages, motion intent, and key contact relations. Using physics-grounded tactile patterns as priors, the agent synthesizes stage-specific supervisors conditioned on this demonstration-derived task context. CaTS then compiles the robot stage plan and synthesized supervisors into a locally executable program. At execution time, raw tactile observations are encoded into contact patterns, which are evaluated by the synthesized supervisors to monitor contact conditions, drive bounded adjustments, and trigger stage transitions. The program runs locally without further foundation-model calls. Across six real-robot and twenty simulated tasks, CaTS outperforms all evaluated baselines in average success rate. Further evaluations demonstrate cross-sensor transfer and efficient local execution. Together, these results highlight the effectiveness of CaTS in grounding robot agents in real-world contact-rich manipulation.",
+      "published_at": "2026-11-30T18:59:51+00:00",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Zhuoran Li",
-          "Yizhe Wu",
-          "Rui Li",
-          "Hao Ma",
-          "Yi Ma"
+          "Chenchen Jing",
+          "Hongli Guo",
+          "Huarong Jia",
+          "Tianwei Bai",
+          "Che Sun",
+          "Yang Liu",
+          "Chunhua Shen"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2611.41908",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "url": "https://arxiv.org/abs/2611.41908v1",
+      "source": "arXiv",
+      "published_at": "2026-11-30T18:59:48+00:00",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Xueyi Liu",
+          "Haozhe Cui",
+          "Xizhe Feng",
+          "He Wang",
+          "Li Yi"
         ],
         "categories": [
           "cs.RO",
@@ -27,98 +52,81 @@
       }
     },
     {
-      "id": "2611.38629",
-      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
-      "url": "https://arxiv.org/abs/2611.38629v1",
+      "id": "2611.41906",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "https://arxiv.org/abs/2611.41906v1",
       "source": "arXiv",
-      "published_at": "2026-11-28T08:09:25+00:00",
-      "summary": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concurrency. Speculative Decoding (SD) accelerates decoding but may degrade performance under heavy load. Dynamic arrivals and intermittent tool executions cause batch-size fluctuations in online agent serving. Existing Adaptive Speculative Decoding (ASD) approaches rely on reactive feedback, incur overhead when speculation is disabled, and offer limited upper-layer control. Agent-level scheduling mitigates queueing delays but overlooks the load-dependent effectiveness of SD. Our key insight is that prioritizing tasks with fewer remaining LLM requests reduces queueing delays and shortens high-batch periods, creating additional SD opportunities. We present JS$^2$, a bottleneck-aware LLM serving system that jointly optimizes SD and agent-level scheduling. JS$^2$ enables externally controllable, iteration-level switching between native SD and non-SD paths using separate CUDA Graphs, minimizing disabled-SD overhead while preserving ASD compatibility. It estimates remaining steps using explicit plans, prompt-derived execution states, and hierarchical matching of historical trajectories. JS$^2$ coordinates remaining-step-aware scheduling with load-adaptive SD selection based on offline profiling and near-future load estimation. We implement JS$^2$ on vLLM and SGLang and evaluate it across three LLMs, four workloads, three workflows, two GPU platforms, and two real-world serving traces. JS$^2$ achieves up to a 2.10$\\times$ speedup in average JCT over the best baselines, while maintaining comparable tail latency and throughput. Our code is available at https://github.com/Wenz0101/JS2.",
+      "published_at": "2026-11-30T18:59:37+00:00",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $Σ^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$mχ(Σ)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $χ(Σ)=m\\|Σ\\|_F^2/\\|Σ\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $Θ(m)$ under isotropic noise to $Θ(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous theoretical and empirical characterization of when and why Muon outperforms SGD.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Zijian Wen",
-          "Liangkun Chen",
-          "Jiamin Cao",
-          "Ennan Zhai",
-          "Songjun Huang",
-          "Xu Chen",
-          "Xiaoxi Zhang"
-        ],
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "2611.38628",
-      "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
-      "url": "https://arxiv.org/abs/2611.38628v1",
-      "source": "arXiv",
-      "published_at": "2026-11-28T08:09:12+00:00",
-      "summary": "A reasoning model can answer a competition problem correctly and still fail once the problem is reworded or given a contradictory premise. The AIMO Interpretability Challenge asks if such fragility can be predicted from the model itself, with almost no labeled data. In the organizer's labeled split, models labeled on the same problem receive the same label, so robustness behaves as a property of the problem. We therefore propose the difficulty probe. Linear probes trained on 497 unlabeled olympiad problems read how long a reference model would reason about a problem, and each model's threshold follows in closed form from class balances. Trained without any robustness label, the probe improves over per-model constants on both tracks, and an ablation credits the gain to the hidden states. On the 34 labeled small-model rows, it is correct on 28, against 18 for constants and 24 for a length-only baseline. We also show why richer approaches failed: labels are decided mostly by an added contradictory premise that models often fail to notice, offline validation ranked candidate methods in the opposite order to the hidden set, and the difficulty-robustness relation reverses on a second population.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Md Farhan Ishraq",
-          "Didhiti Nahid",
-          "Nakib Saleh",
-          "Md Farhan Ishmam"
-        ],
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "2611.38623",
-      "title": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
-      "url": "https://arxiv.org/abs/2611.38623v1",
-      "source": "arXiv",
-      "published_at": "2026-11-28T07:59:49+00:00",
-      "summary": "When a hierarchical neural network adapts to a new item, which levels change and what interference cost follows? We analyse this in deep linear networks and test selected predictions in nonlinear predictive-coding, convolutional, and residual networks. Onset gradients lie on the contiguous plasticity window reached by both bottom-up activity and top-down error. In balanced networks, pure novelty can be classified into four types relative to learned input and output subspaces. A novel input with a familiar outcome activates only the bottom level, where one-shot or bottom-only updates spare old inputs in the learned subspace; joint all-level gradient flow obeys a conservation law yielding exact single-mode interference, while mode-locality confines output interference to touched modes under arbitrary step sizes. A familiar input with a novel outcome activates only the readout. For doubly novel items in balanced networks with spare hidden capacity and old inputs spanning the learned input subspace, depth $L\\ge3$ yields a saddle where every negative-curvature direction perturbs at least one old output at first order while aligned interference-free flow escapes in time $Θ(\\varepsilon^{-(L-2)})$. We bound upper-level interference, derive a cross-moment condition for safe partial replay, and show that raw-error precision contrasts localise predictive-coding plasticity. Nonlinear experiments support this localisation, cutting median old-digit accuracy loss from 23.8 to 0.45 percentage points on unseen MNIST digits, while pre-learning layer tangent kernels forecast stage-wise interference in CIFAR-10 CNNs ($r=0.79$, $ρ=0.83$) and old-class Kullback-Leibler (KL) divergence across nonlinear ResNet-18 blocks under cross-entropy ($r=0.942$, $ρ=0.90$; optimal stage in 52/60 familiar-output conditions).",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Jasmeet Singh Bindra",
-          "Siddharth Panwar"
+          "Hongyi Tao",
+          "Dingzhi Yu",
+          "Difan Zou",
+          "Lijun Zhang"
         ],
         "categories": [
           "cs.LG",
-          "cs.NE"
+          "cs.AI",
+          "cs.CL",
+          "math.OC",
+          "stat.ML"
         ]
       }
     },
     {
-      "id": "2611.38621",
-      "title": "Auditing Current-Vector Selectivity in Cross-Model Residual Transfer",
-      "url": "https://arxiv.org/abs/2611.38621v1",
+      "id": "2611.41901",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901v1",
       "source": "arXiv",
-      "published_at": "2026-11-28T07:56:24+00:00",
-      "summary": "Cross-model residual interventions can change a receiver's output without showing that the transferred vector is specific to the current instance. We develop matched other-instance substitution, an oracle-oriented receiver-side diagnostic that compares the current vector with an equal-norm donor while keeping answer orientation and the receiver interface fixed. The current-minus-donor contrast measures current-vector selectivity relative to the assigned donor. We test five open-weight checkpoints in two overlapping three-model systems on Moral Stories and XStoryCloze. On Moral Stories, HET-3 current vectors increase gold margin by 1.913 (simultaneous 95% CI [1.370, 2.455]) and accuracy by 8.63 percentage points relative to matcher-nearest same-answer donors. In a prespecified XStoryCloze study, Qwen-aligned current vectors yield a smaller +0.226 margin effect (simultaneous 95% CI [0.082, 0.370]) over position-matched, content-similar donors, without an accuracy gain. The contrast separates decision-level current-vector effects from graded margin shifts at a fixed residual interface.",
+      "published_at": "2026-11-30T18:59:23+00:00",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $τ^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Jiawei Xie",
-          "Gongce Cao",
-          "Enmeng Lu",
-          "Yu Chen",
-          "Yuxuan Peng",
-          "Mingyang Lyu",
-          "Jinyu Fan",
-          "Shuai Yang",
-          "Zhengqi Wang",
-          "Yi Zeng"
+          "Zisu Huang",
+          "Zicong Zhang",
+          "Jingwen Xu",
+          "Rui Wang",
+          "Yifan Yang",
+          "Muzhao Tian",
+          "Xuemei Gao",
+          "Qi Dai",
+          "Bei Liu",
+          "Kai Qiu",
+          "Dongdong Chen",
+          "Xiaoqing Zheng",
+          "Chong Luo"
         ],
         "categories": [
-          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2611.41894",
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "url": "https://arxiv.org/abs/2611.41894v1",
+      "source": "arXiv",
+      "published_at": "2026-11-30T18:55:24+00:00",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower and upper Hodge Rayleigh quotients separately. This decouples spectral concentration from changes in feature magnitude and retains information about the gradient and curl subspaces, allowing us to distinguish three forms of spectral concentration: harmonic-dominant, gradient-dominant, and curl-dominant dynamics. For linear simplicial convolutions with independent, symmetric weights, we first show that the dynamics are a gradient flow of a learnable energy and derive three competing growth rates associated with the harmonic and highest-frequency gradient and curl eigenspaces, then show that these rates determine the asymptotic regime for almost every input. We further bound how far each Rayleigh quotient is from its predicted limit at any finite depth, extend this bound to elementwise nonlinearities such as tanh under certain conditions, and show that the results hold at every simplicial rank. Computed from the learned weights and Hodge frequencies, these rates provide a post-training diagnostic of which eigenspace the normalized features concentrate in. We instantiate our framework with normalized propagation choices, including an adjacency-like form that recovers graph convolution at rank zero. Finally, experiments on synthetic edge classification, ocean-drifter trajectory prediction, and additional real-world datasets with nonlinear flows and other simplicial architectures validate the predictions and illustrate how supervision and the choice of propagation operator select the regime.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Iris Liao",
+          "Maximilian Krahn",
+          "Emre Ulusoy",
+          "Lennart Bastian",
+          "Tolga Birdal"
+        ],
+        "categories": [
           "cs.LG"
         ]
       }

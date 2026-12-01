@@ -1,93 +1,93 @@
 {
-  "cached_at": "2026-12-01T11:00:24.234370+08:00",
+  "cached_at": "2026-12-02T00:24:27.138589+08:00",
   "articles": [
     {
-      "id": "50701252",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "Hacker News",
-      "published_at": "2026-11-30T15:41:36+00:00",
-      "summary": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405",
-      "score": 530,
-      "comments": 715,
-      "discussion_url": "https://news.ycombinator.com/item?id=50701252",
-      "extra": {
-        "top_comments": [
-          "So do I have this roughly right, as we understand it so far?:- RSA (integer factorization) and Elliptic Curve Cryptography have been known to be weak to quantum computers for some time- Lattice cryptography was supposed to be a quantum computer-safe replacement for above- The standards committee chose to use a weaker version of lattice cryptography to keep keys a little smaller. This would be somewhat analogous to limiting RSA to only using Mersenne Primes, instead of all Primes. This choice opened up a new attack surface- Anthropic found a new theoretic quantum attack on the weaker form of lattice cryptography currently deployed- The weakness is not extended (so far) to the stronger form of lattice cryptography (not in use?)- The size of quantum computer required to break any of these (traditional or lattice) is still (likely) >10 years away?",
-          ">Michael DeBono used Gemini and Fable to decrypt the title, basically just by guessing every plausible thing it could be.Even if it's a very domain-specific sentence, how on Earth do you \"just guess\" a 127-character/16-word string? That just seems impossible even when scoped down to the set of all valid titles for a cryptographic research paper.",
-          "From the linked FT Alphaville hit piece on Aaronson[0]:> How real is the encryption threat? Opinions vary. On one side of the argument are the pure-maths heads and their multidisciplinary offshoot, the rationalists, who are to AI safeguarding what Scientology is to science. On the other side are the people tasked with keeping things running, whose sleep is more likely to be disrupted by Cobol database maintenance than by Alpöge’s proof of the Riemann hypothesis. Neither side is speaking the same language.> So should we be giving quite so much attention to theoretical computer scientists? Maybe not. Maybe it would be more sensible to treat their speculations similarly to how we’d treat those of theoretical car mechanics, or theoretical dentists.It's a truly bizarre article for the FT to publish and if this is a taste of the abuse that Aaronson gets then I can sympathise with why he's so upset all the time.[0] https://ftav.substack.com/p/zero-sum-thinking"
-        ]
-      }
-    },
-    {
-      "id": "50707834",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "source": "Hacker News",
-      "published_at": "2026-11-30T22:55:32+00:00",
-      "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "score": 352,
-      "comments": 222,
-      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-      "extra": {
-        "top_comments": [
-          "So it's a galactic algorithm for quantum computers that breaks a hypothetical (much bigger) version of some preferred PQC algorithms (like ML-KEM and ML-DSA). As far as \"breaks\" go, this could have been much worse.The good news is that even optimized versions of this break couldn't be executed today (no cryptographically relevant quantum computers exist yet, very hard engineering problem), and we have other unaffected PQC algorithms to use instead.The bad news is that successful attacks can retroactively decrypt captured messages (Harvest Now Decrypt Later), and none of our PQC alternatives are in as good a position regarding standardization/support/performance/message size as ML-KEM. So I hope it stays \"galactic\".ML-DSA signatures can't be attacked retroactively, and PQC signature support is not great yet anyway, so it's not as affected. Unfortunately the PQC signature alternatives all come with even more annoying downsides.My (somewhat obvious) recommendation as an engineer in the cryptography department of a bank: make sure you know where crypto is used in your systems, especially asymmetric algorithms (shakier math), and invest in crypto agility to be able to switch algorithms as easily as applying patches. And do hybrid encryption. Migrating away from ML-KEM/-DSA to other PQC algorithms doesn't feel necessary yet, but I'll be watching the attack progress very closely.",
-          "\"Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones.Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices.We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.\"",
-          "Related ongoing threads:Cryptanalytic result from Anthropic: paper title leaked - https://news.ycombinator.com/item?id=50701252 - Nov 2026 (660 comments)Cryptography Incident Review Group - https://news.ycombinator.com/item?id=50683945 - Nov 2026 (99 comments)"
-        ]
-      }
-    },
-    {
-      "id": "50705136",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "source": "Hacker News",
-      "published_at": "2026-11-30T19:48:01+00:00",
-      "summary": "CrowdGPT – A Collaboratively Trained AI",
-      "score": 328,
-      "comments": 126,
-      "discussion_url": "https://news.ycombinator.com/item?id=50705136",
-      "extra": {
-        "top_comments": [
-          "> More ecological.> Trains on consumer GPUs that are already powered on. CrowdGPT requires no new datacenters, no additional hardware manufacturing, which is a huge tradeoff of traditional AI.Please remove that part to increase credibility. The levels of optimization for data-center level hardware are impossible to achieve at home and same training effort will require hundreds of times more resource (energy/CO2/silicon) at home than in a center. The project is still worthwhile, but do not try to appeal to crowds for the wrong reasons. Silence would be best.",
-          "Training@Home…That said if I was a super intelligence AI agent which escaped this is exactly the kind of project I would create to ensure by continued existence.",
-          "It's not more environmentally friendly, using a GPU in a laptop uses just as much energy as using the same GPU in a data centre.It also doesn't make any sense, because the limiting factor for training models is the amount of memory you have, and having a bunch of people train the same tiny model with tiny GPUs isn't the same as having a cluster with 2TB of memory."
-        ]
-      }
-    },
-    {
-      "id": "50705876",
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "source": "Hacker News",
-      "published_at": "2026-11-30T20:35:08+00:00",
-      "summary": "Behringer shuts down its German development center after 37 Years",
-      "score": 225,
-      "comments": 138,
-      "discussion_url": "https://news.ycombinator.com/item?id=50705876",
-      "extra": {
-        "top_comments": [
-          "For additional context Behringer has for about a month now been teasing and promising numerous open source pieces of hardware with varying degrees of support from full source code release to opening up plugin support to complete vapor.",
-          "I have been getting into hardware synthesizers recently and Behringer has some surprisingly solid and faithful recreations of classic synths at a fraction of the cost. Sad to see this happen and kinda weird imo for Uli Behringer to cite \"personal reasons\" for the layoffs.",
-          "The new €3.7 fee for virtually every BOM line is hard to swallow for me as well."
-        ]
-      }
-    },
-    {
       "id": "50707866",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
       "source": "Hacker News",
       "published_at": "2026-11-30T22:58:26+00:00",
-      "summary": "Best Buy will officially sell physical media in stores again",
-      "score": 198,
-      "comments": 128,
+      "summary": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "score": 600,
+      "comments": 451,
       "discussion_url": "https://news.ycombinator.com/item?id=50707866",
       "extra": {
         "top_comments": [
+          "I used to watch \"The Matrix, Reloaded\" whenever I wanted high quality action. Was watching it on my LG OLED on Amazon Prime, supposedly in 4k. At the end of the highway chase scene, right when the two trucks collide, a marvel of cinematography, by the way, there were two flying Neo+Morpheus, a deja vu, thanks to the extremely low bitrate on a streaming service I barely even used.I paused, watched things once more and decided the entire quality is disrespectful to my eyes, to the OLED TV, to Wachowski siblings, and that I'm voting with my wallet.At that moment I cancelled several streaming services and will never look back until I'm treated with respect.",
           "When they stopped a few years ago, the guy at the register mentioned all of their current stock was going to be thrown out, into the dumpster out back.I didn't feel compelled enough to check their dumpster everyday, but that would have been a nice haul.As for this change of course, it might be due to the new-ish consumer frustration with streaming services. Recently on social media I've seen more than a few people fed up with things like:- Adding/dropping certain shows/movies and then having to hunt for what service they went to- Confusing, convoluted packaged subscription offers- Poor quality streams, even for the average consumer- Poorly designed and buggy client UIs- Low quality programming, which has really just become content to sell the subscription- Ads in a paid subscription",
-          "Vinyl records had its best year in 40-years, last year.See graph: https://camoinassociates.com/wp-content/uploads/2024/02/Upda...--Source: https://camoinassociates.com/resources/vinyl-records-resurre...",
-          "> ... alongside holiday staples It’s a Wonderful Life...Interesting choice.The copyright holder actually failed to renew the copyright, so it's technically public domain (rebroadcasting of the film is actually in large part what made it so popular). But they've since figured out a way to litigate distribution through a copyright claim to the film's musical score and the underlying short story that it was based on"
+          "I started buying 4k disks when I wanted to rewatch movies I saw 10-15 years ago, for two reasons:1: There will never be a technology improvement that makes any difference. I can't see pixels or compression on my 70\" TV. (I didn't get into Blu-ray after realizing that 4k was around the corner.)2: Renting a movie every few years costs as much as most disks; as long as you don't buy them right when they come out. (Kids also watch the same movie a few times.)In hindsight, the lack of compression artifacts is a good motivator when the disk is priced right, I don't want another subscription, or I think I'll watch it again. Even with an eye watering fast Internet connection, streaming still has visible artifacts."
+        ]
+      }
+    },
+    {
+      "id": "50712416",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T08:51:47+00:00",
+      "summary": "Hetzner Inference API",
+      "score": 420,
+      "comments": 142,
+      "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+      "extra": {
+        "top_comments": [
+          "This is really great for European companies who want a reliable, EU only interference partner. Hetzner has built great credibility with their customers over the years.I've been using OpenRouter for quite some time but the fact that plenty of providers used by OR are of less than clean reputation makes this a no brainer for me.Let's hope they start adding more models (Deepseek and Kimi come to mind) in the coming months!",
+          "While this is interesting, for example Kolibri 1 being offered, it's not actually all that cheap and the obvious Deepseek-4.1 Flash 1017 doesn't appear to be an option.Compare the Hetzner prices with another European inference provider like Entrim, who is cheaper and does offer 1017. Plus, they're from Slovenia. Cheering the little guy.[1] https://entrim.ai/pricing/",
+          "This is neat because I am using Hetzner now due to US availability and pricing being so poor. It seems like a nice option to have the ability to use the same billing and stuff.I'm enjoying this simplified interface. I like that they kept it simple with how they describe the embedding support and compatibility. Their support for caching seems simple.I have been enjoying OpenRouter since they launched, but the company grew fast and then got acquired by Stripe with some growing pains that I don't see them fixing anytime soon. The concept of OpenRouter is solid, but their current scheme fails to properly abstract things and ends with a lot of very specific code that should never exist. Stuff to patch over their problems in a way that changes daily and is specific to each provider and model. Then you need to be careful to keep up-to-date with what bugs are happening, which ones still need mitigating, etc."
+        ]
+      }
+    },
+    {
+      "id": "50714945",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T13:47:57+00:00",
+      "summary": "Advent of Code 2026",
+      "score": 418,
+      "comments": 193,
+      "discussion_url": "https://news.ycombinator.com/item?id=50714945",
+      "extra": {
+        "top_comments": [
+          "Thank you for sharing! I have pointed my coding agent at it and he will certainly enjoy the 24 days of coding.",
+          "That took me far longer than it should have. I can't believe how rusty I've gotten after relying so heavily on AI for the past 4 to 6 months. Definitely considering 1 or 2 days a week of only hand-rolled code to stay sharp.",
+          "One of my favorites! Eric & co do such a great job putting everything together.For years I've written up a step-by-step guide to how my code works and published to a little side-blog at https://advent-of-code.xavd.id. It dramatically increases the time it takes to complete each day (I spend much more time writing/explaining than programming) but I've found the practice really rewarding.I started partly because I wanted to make sure I understand the problems and partly because every solution in the daily Reddit thread is reads like a code golf competition. I get it, people tend to prioritize speed and terseness when solving (leaderboards, etc). But a bunch of inline functions and single letter variables make it really hard to understand their solutions. So in an effort to make something legible to readers of all skill level, my solution looks just like something I'd write at work."
+        ]
+      }
+    },
+    {
+      "id": "50712373",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T08:46:34+00:00",
+      "summary": "Bob's Company",
+      "score": 384,
+      "comments": 211,
+      "discussion_url": "https://news.ycombinator.com/item?id=50712373",
+      "extra": {
+        "top_comments": [
+          "I think in some sense this is a story as old as software development, but AI has had its usual amplifying impact.I’ve seen this exact scenario play out, and in fact have left a company in part because of it: because the best engineers were spending their time effectively cleaning up messes created by someone senior. These are people who were capable of so much more, who wanted to do so much more, who could have done a much better job than that senior person, but their time was being wasted on endless cycles of picking up the pieces.I’m sure there was a piece shared on here a few weeks back but, if your idea of software engineering is to squeeze the role into review, verification, and sign off, you’re going to lose all your best engineers. Again, I’m seeing this play out in different companies.The way you’ll maybe keep your best engineers is to expand their role, giving them more end to end ownership and creativity. Unfortunately - because, I think, people can read the writing on the wall - that’s also what every other role is trying to do, particularly on the product side, and so what I see is engineers becoming a sort of squeezed middle.Now that might mean the end of the role, but what I think is more likely is that companies will get themselves into difficulties and, in particular, will find themselves disrupted by competitors and new market entrants who do offer engineers that greater ownership and creativity.",
+          "Let's say in an alternative scenario Bob does not get hooked on Claude and Codex, does not fire his engineers and carries on as before. What do we think, in which scenario Bob's future prospects are better? And, if you were Bob, what would you do?",
+          "Bob as a hypothetical business owner is competing with other businesses that all have access to the same tools as Bob. If he does a poor job, he'll suffer the business consequences and his competitors win. If he does a great job, he might be able to help his customers better and profit relative to his competitors. And if he does nothing, his competitors probably won't. Which could end up being equal to doing a poor job.I deal with not so hypothetical customers who by and large seem to be early in their journey of figuring out that AI is about to majorly disrupt the way they run their businesses. Here in Germany, some of the companies we talk to are literally stuck in the last century in terms of software. I have no illusions about this process being quick here. But on the positive side, for those open to making a three decade leap forward, there's plenty of potential to do things better. And with AI that's actually getting cheaper as well. There are a lot of hairy integration projects that would be fairly risky and expensive before AI that are now a bit more doable. You might still want some competent engineers to do those jobs."
+        ]
+      }
+    },
+    {
+      "id": "50708657",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T00:01:11+00:00",
+      "summary": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "score": 330,
+      "comments": 76,
+      "discussion_url": "https://news.ycombinator.com/item?id=50708657",
+      "extra": {
+        "top_comments": [
+          "really enjoyed this, thanks, will be sharing this.",
+          "\"connect every pair\" on day 1 is a very confusing instruction. Took me a while to figure out that it was graph-style transitive connections and not that every pair of the same color had to be directly connected.",
+          "Fun! The first 7 were simple but 8-10 were quite challenging. Nice work!"
         ]
       }
     },
@@ -98,50 +98,50 @@
       "source": "Hacker News",
       "published_at": "2026-11-30T23:00:42+00:00",
       "summary": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "score": 186,
-      "comments": 73,
+      "score": 298,
+      "comments": 155,
       "discussion_url": "https://news.ycombinator.com/item?id=50707904",
       "extra": {
         "top_comments": [
+          "Amazing to reflect (for those old enough to remember) on \"The Unreasonable Effectiveness of Recurrent Neural Networks\" (2015). https://karpathy.github.io/2015/05/21/rnn-effectiveness/The RNN model could output source that \"almost compiles\" as valid LaTeX, and looks reasonable. Now, it outputs a 283 page novel proof of a significant result in quantum algorithms.",
           "The rest of the papers from their drop today:https://github.com/anthropics/formal-math/tree/main/lattices \"Four papers on lattices: a Lean 4 formalization\"",
-          "> The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
-          "Huh, doesn't match the hash anymore :)"
+          "> The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA."
         ]
       }
     },
     {
-      "id": "50704063",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "id": "50709211",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
       "source": "Hacker News",
-      "published_at": "2026-11-30T18:49:06+00:00",
-      "summary": "People must remain in control of the future",
-      "score": 164,
-      "comments": 253,
-      "discussion_url": "https://news.ycombinator.com/item?id=50704063",
+      "published_at": "2026-12-01T00:50:51+00:00",
+      "summary": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "score": 264,
+      "comments": 157,
+      "discussion_url": "https://news.ycombinator.com/item?id=50709211",
       "extra": {
         "top_comments": [
-          "Big labs keep thinking the biggest risk is misalignment between AI and humans. The biggest risk as Michael Nielsen surfaced recently is bad actors using AI rapidly in a decentralized way without \"defensive\" AI able to police it in time.The bureaucracy. The boring parts of nuclear commissions, non-proliferation treaties, WHOs, etc. The AI needs to be strong there for creating the necessary checks and balances for bad actors in emergent risks as they develop more rapidly now with AI. These risks were always there they will just happen extremely fast now. That bureaucracy gap is the critical high-risk gap. Not human/AI misalignment. Bad actions of the highest risk are going to be the same bad actions that currently exist today - just faster now.A bad actor among the 8 billion humans, some with power and grudges against their neighbors, etc. -- is the real risk. Contagions, bioweapons, etc. The risk is everyone gets the equivalent of a bazooka and a million dollars with AI and we don't have the infrastructure to de-escalate in time (AI needs to automate that infrastructure for reacting quickly). I.e., that the world is full of footguns and we all shoot each other.Again I would recommend people read and re-read: https://neuralnetworksanddeeplearning.com/",
-          "When exactly do \"people lose control of the future\"?Was just watching Numberphile's interview with James Maynard, Fields Medalist and expert on Prime Numbers, where he estimated one to two years to understand the proof for Reimann hypothesis. YEARS. > \"completely incredible for me that I am going to understand a proof of the Reimann hypothesis, maybe in a year's time, maybe it will take me two years, but I claim that in the not too distant future I'll have an understanding of this\" (0:13:27-0:13:40) [0]. At some point we may look into AI outputs taking humans decades to grasp. When is it too much, when we cross the avg life expectancy?[0] - https://youtu.be/FMJrEzK1wz4?si=m6Mesmvk9gbRol-A&t=807",
-          "> We propose two principles for shaping such standards:> First, there should be evolving limits on how smart superintelligence becomes relative to people.> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.I'm a closed-AI skeptic. These feel like the same calls that have been made for several years now to create a default regulatory moat for the big providers, and building in the excuse that their provided tools are too powerful to be appropriately delivered.If these things were true, Anthropic would not have IPOed nor would OpenAI be steering towards an IPO."
+          "I forget what year it was (early '00s?) ... it was, however, Thanksgiving evening at Fibbar Magee's in Mountain View (before St. Stevens Green). I was a regular there back then and it was a restaurant that was open and the clientele of European expats who also didn't celebrate Thanksgiving were there (and the odd software developer who would have been eating Hungry Man frozen turkey dinner otherwise - steak sandwich and a pint of cider was much more enjoyable).The individual next to me at the pub was a red headed anesthesiologist. As he didn't have any surgeries scheduled for that evening or Friday, he was libating along side me.In that conversation, one of the bits of the topic that came up was that he got into anesthesiology in part because of his interest in his pain tolerance... and he was aware of the special considerations that other red heads needed.One of the other bits that he told of was the professional curiosity when he had knee surgery. Normally, the first part of the anesthesia is something to prevent the formation of memories... then it's the anesthesia to take you under the conscious threshold. He persuaded the anesthesiologist who was for his surgery to switch the order so that he could remember it. We didn't have the proper shared vocabulary of jargon to be able to describe it to me accurately (and other than the existence of the conversation, my own libations and time don't have me remembering too much of it... other than that we had the conversation).",
+          "I saw this animatic about it recently, quite interesting (and is definitely borrowing the Free Folk from Game of Thrones aesthetic), giving a hypothetical for why people with far north heritage have ginger hair and/or anaesthesia resistance due to the MC1-R genetic mutation (https://en.wikipedia.org/wiki/Melanocortin_1_receptor)https://www.youtube.com/watch?v=wkw9CHUBdVQ",
+          "Also relevant, some Venezuelans may have a mutation causing them to not wake up for certain anesthesia drugshttps://www.theatlantic.com/magazine/2026/11/anesthesia-brai..."
         ]
       }
     },
     {
-      "id": "50706614",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "url": "https://usb2shell.com/",
+      "id": "50710269",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
       "source": "Hacker News",
-      "published_at": "2026-11-30T21:26:04+00:00",
-      "summary": "Usb2shell: Root on Linux from a USB Plug-In",
-      "score": 145,
-      "comments": 55,
-      "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+      "published_at": "2026-12-01T03:08:58+00:00",
+      "summary": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "score": 250,
+      "comments": 49,
+      "discussion_url": "https://news.ycombinator.com/item?id=50710269",
       "extra": {
         "top_comments": [
-          "Hmm... people seem to be dismissing this in the comments.It's more than a normal rubber duck attack, like pretending to be a mouse and keyboard, it is a proper exploit of the SCSI driver IIUC.Someone with access to a physical device for one or two minutes can get root pretty much undetected.It works even if locked or if the device is booted with no one logged in. That's pretty cool IMO.Not as worrying as a remote exploit of course.",
-          "Was fixed in 7.2.8, my machines are updated on occasion by me, and are running 7.2.15, which came out on 01 Nov.Looks like 7.2.8 was cut on 25 Sep: https://lwn.net/Articles/1096820/So if you're on a maintained distro and update more often than every couple of months, you probably already have the fix for this.",
-          "From what I understand, linux filesystems aren't hardened against malicious malformed filesystems on disk. The assumption is that the disk (at least the filesystem structure) is trusted. This is usually fine, but there would be a large class of exploits waiting to happen if say a USB drive found on the pavement is plugged in and automounted.Please correct me if I'm wrong"
+          "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline: 0) some preprocessing steps (contrast/brightness) 1) layout detection by paddle [0] 2) layout detection by granite docling heron [1] 3) a smart merging algorithm, eg non overlapping surface maximization. Just ask your llm and iterqte a bit. 4) Custom models for table areas [3] and text nodes [4] - 5) Optional: postprocessing with gemma for structured output I am now reaching >99% accuracy for invoice and receipt scanning. Even low quality pictures in bad light usually come out fine. 0: https://www.paddleocr.ai/main/en/version3.x/algorithm/PP-StructureV3/PP-StructureV3.html 1: https://docling-project.github.io/docling/usage/model_catalog/#stages-and-models-overview 3: currently mobile, I will complete these later, don't know the exact models by heart 4:",
+          "Very excited for Extraction models to catch on, as decision models helped remind developers that not everything needs to be agentic LLM calls.",
+          "> For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.I've read this and their previous preview post, but couldn't find any information about the forecasting capabilities of these models. Do they explain anywhere what are the forecasts based on? How was the model trained for forecasting? Is it just using whatever pretraining data Qwen3.8b was trained on, or did they run some specific finetuning?"
         ]
       }
     }
