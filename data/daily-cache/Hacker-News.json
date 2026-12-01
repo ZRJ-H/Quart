@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-11-30T16:49:19.676702+08:00",
+  "cached_at": "2026-12-01T11:00:24.234370+08:00",
   "articles": [
     {
-      "id": "50690685",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "id": "50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "Hacker News",
-      "published_at": "2026-11-29T18:35:02+00:00",
-      "summary": "Why I can't sell you a €1 email inbox",
-      "score": 815,
-      "comments": 350,
-      "discussion_url": "https://news.ycombinator.com/item?id=50690685",
-      "extra": {
-        "top_comments": [
-          "Try selling electronic hardware, similar requirement to register in all states for electronic waste handling even if you’re just selling a handful of hobby boards. Basically not worth the effort.[1] https://environment.ec.europa.eu/topics/waste-and-recycling/...",
-          "In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government including police and security service (TKÜV, “Verordnung über die technische und organisatorische Umsetzung von Maßnahmen zur Überwachung der Telekommunikation”) when reaching 10.000 accounts, below that you have to act on request and manually.",
-          "Great and interesting article.> NIS2 is the EU's cybersecurity directive. And it's a good thing... I believe in the EU as a project ... a bit of bureaucracy can be a good thing... nobody actively decided it on purpose. It just...happened.Most modern countries have heavily bureaucratic regulatory states to some degree. The author points out at the end that the EU particular promotes it, but throughout the article the author seems to actively support it as well. As the laws, regulations, and court ruling pile up, only very large companies can track it all, comply with it all, and understand their effects in combination. Even if you're compliant, it can take legal fees, accounting fees, and lots of paperwork to be sure of that.The article feels almost like the author is facing some sort of cognitive dissonance. He's unhappy with the result, yet defends the process.Some \"fix\" to these particular laws might resolve his particular problem. But this sort of thing gets replicated across industries when a nation's prevailing view is that everything should be heavily regulated and subject to bureaucratic processes. Even it it's motivated by trying to stick it to the big guys, it ends up disproportionately hurting the little guys."
-        ]
-      }
-    },
-    {
-      "id": "50693315",
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "Hacker News",
-      "published_at": "2026-11-29T23:02:27+00:00",
-      "summary": "Banned from Google?",
+      "published_at": "2026-11-30T15:41:36+00:00",
+      "summary": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405",
       "score": 530,
-      "comments": 264,
-      "discussion_url": "https://news.ycombinator.com/item?id=50693315",
+      "comments": 715,
+      "discussion_url": "https://news.ycombinator.com/item?id=50701252",
       "extra": {
         "top_comments": [
-          "Earlier this year I was permanently banned from making apps for the google play store. People on reddit love to point out that 'it must have been well deserved if google banned you' to the thousands of people posting about the same issue, but I promise you I was not doing anything that remotely warrants even a temp ban.I made a unique tarot reading app - I was going to have my mother make videos on tiktok reading out peoples questions and answering the tarot live on air - a bit of interactive fun, funnily enough I had assistance with googles AI gemini to make this easier for me - I had fun building it. It was a brand new google play dev account, paid the $25. I was in the middle of finding the compulsory 12 testers (very difficult when you don't know many people), and boom, banned for 'high risk behaviour'?They won't tell me what high risk behaviour I contributed to, and trust me their appeal process is not a process, its a (ai) computer that says no. I can never make an app again, any new accounts will be banned according to google's terms itself. Still don't know why, as a programmer you can imagine not being able to build apps for half the population may be an issue but what can I do lol",
-          "Google has a great model, a mediocre harness, and a terrible set of [or enforcement of their] ToS.Gemini's latest X post was swamped with posts stating \"I won't risk having my Gmail account deleted in order to try your model.\"It would be sensible for them to adjust their terms of service to treat those products separately (it's not inconceivable that antitrust regulation pushes large companies in this direction anyway). But Google's long been rumored to have their legal departments make these sorts of decisions over their product people.",
-          "I was banned in 2006 from adsense because somebody took the time to do click fraud on my ads and I've been barred from opening a youtube channel or any blog or gmail accountI don't know how many people there are like me where we are just completely blacklisted from Google and any of its servicesBasically I watch youtube without having logged in and I can't use any of its services theres nobody to talk to and I believe that I've been barred from Google's employment because when I got through someone at Google it would also go silent the moment it exchanges hand from recruiter to Google and recruiters will not speak to me.It's a bit strange knowing all these new Google stuff coming out and I cannot use it because I was framed over adsense and there's no recourse for me to correct it either."
+          "So do I have this roughly right, as we understand it so far?:- RSA (integer factorization) and Elliptic Curve Cryptography have been known to be weak to quantum computers for some time- Lattice cryptography was supposed to be a quantum computer-safe replacement for above- The standards committee chose to use a weaker version of lattice cryptography to keep keys a little smaller. This would be somewhat analogous to limiting RSA to only using Mersenne Primes, instead of all Primes. This choice opened up a new attack surface- Anthropic found a new theoretic quantum attack on the weaker form of lattice cryptography currently deployed- The weakness is not extended (so far) to the stronger form of lattice cryptography (not in use?)- The size of quantum computer required to break any of these (traditional or lattice) is still (likely) >10 years away?",
+          ">Michael DeBono used Gemini and Fable to decrypt the title, basically just by guessing every plausible thing it could be.Even if it's a very domain-specific sentence, how on Earth do you \"just guess\" a 127-character/16-word string? That just seems impossible even when scoped down to the set of all valid titles for a cryptographic research paper.",
+          "From the linked FT Alphaville hit piece on Aaronson[0]:> How real is the encryption threat? Opinions vary. On one side of the argument are the pure-maths heads and their multidisciplinary offshoot, the rationalists, who are to AI safeguarding what Scientology is to science. On the other side are the people tasked with keeping things running, whose sleep is more likely to be disrupted by Cobol database maintenance than by Alpöge’s proof of the Riemann hypothesis. Neither side is speaking the same language.> So should we be giving quite so much attention to theoretical computer scientists? Maybe not. Maybe it would be more sensible to treat their speculations similarly to how we’d treat those of theoretical car mechanics, or theoretical dentists.It's a truly bizarre article for the FT to publish and if this is a taste of the abuse that Aaronson gets then I can sympathise with why he's so upset all the time.[0] https://ftav.substack.com/p/zero-sum-thinking"
         ]
       }
     },
     {
-      "id": "50691466",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "id": "50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
       "source": "Hacker News",
-      "published_at": "2026-11-29T19:54:02+00:00",
-      "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "score": 422,
-      "comments": 368,
-      "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+      "published_at": "2026-11-30T22:55:32+00:00",
+      "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "score": 352,
+      "comments": 222,
+      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
       "extra": {
         "top_comments": [
-          "I really don't think I understand why this post eventually gets around to suggesting we need to build \"Machine Money\". What does machine money have to do with cryptography breakthroughs? And why does it sound like a bait and switch sales pitch? (I'm not saying it is, but it really took me by surprise and made me question the goal of the entire post)",
-          "How major could the announcement really be? Any major findings on ECC or AES would need to be kept under wraps with at least 12 months lead time for critical systems to be patched. And even then it would leak to the press. Breakage of those systems would be a society scale disruptive event, like Covid, but probably more disruptive economically.",
-          "People are loosing their minds over this over on X. It's likely to be building on, or similar work to, Anthropic's July blog on 'discovering cryptographic weaknesses with Claude'. Useful work, but not the end of the world. https://www.anthropic.com/research/discovering-cryptographic..."
+          "So it's a galactic algorithm for quantum computers that breaks a hypothetical (much bigger) version of some preferred PQC algorithms (like ML-KEM and ML-DSA). As far as \"breaks\" go, this could have been much worse.The good news is that even optimized versions of this break couldn't be executed today (no cryptographically relevant quantum computers exist yet, very hard engineering problem), and we have other unaffected PQC algorithms to use instead.The bad news is that successful attacks can retroactively decrypt captured messages (Harvest Now Decrypt Later), and none of our PQC alternatives are in as good a position regarding standardization/support/performance/message size as ML-KEM. So I hope it stays \"galactic\".ML-DSA signatures can't be attacked retroactively, and PQC signature support is not great yet anyway, so it's not as affected. Unfortunately the PQC signature alternatives all come with even more annoying downsides.My (somewhat obvious) recommendation as an engineer in the cryptography department of a bank: make sure you know where crypto is used in your systems, especially asymmetric algorithms (shakier math), and invest in crypto agility to be able to switch algorithms as easily as applying patches. And do hybrid encryption. Migrating away from ML-KEM/-DSA to other PQC algorithms doesn't feel necessary yet, but I'll be watching the attack progress very closely.",
+          "\"Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones.Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices.We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.\"",
+          "Related ongoing threads:Cryptanalytic result from Anthropic: paper title leaked - https://news.ycombinator.com/item?id=50701252 - Nov 2026 (660 comments)Cryptography Incident Review Group - https://news.ycombinator.com/item?id=50683945 - Nov 2026 (99 comments)"
         ]
       }
     },
     {
-      "id": "50689816",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "id": "50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
       "source": "Hacker News",
-      "published_at": "2026-11-29T17:02:54+00:00",
-      "summary": "If you want failover to work well, use it often",
-      "score": 399,
-      "comments": 91,
-      "discussion_url": "https://news.ycombinator.com/item?id=50689816",
+      "published_at": "2026-11-30T19:48:01+00:00",
+      "summary": "CrowdGPT – A Collaboratively Trained AI",
+      "score": 328,
+      "comments": 126,
+      "discussion_url": "https://news.ycombinator.com/item?id=50705136",
       "extra": {
         "top_comments": [
-          "[delayed]",
-          "A thousand times, yes. I now do rolling reboots in my clusters, partly because I needed to get a lot better about keeping them patched.Once you trust your HA, you just take the server or service offline, do what you need to do, and then turn it back on. And you have a backup plan of “it’s trivial to just spin up a new server because we made sure to test that regularly, too”.Occasionally we do “pull the power cord” (or more realistically tell the ups/peu to turn it off), and then testing that AMT/iLO/iDRAC/whatever functions to turn it back on. If you have things set up properly this can all happen with almost no effort via an agent harness.The same is true if you’re relying on clustered storage or RAID at all. You’d better periodically just fail over off a drive (and should do this rolling) instead of waiting for a drive to fail.",
-          "A few years ago there was an interesting article about the Nordic bank Nordea. Apparently they hadn't tested failover to their backup datacenter for years (14 years). They were afraid it would fail and didn't want to deal with the fallout of a failed test, so they didn't test. At that point having a backup datacenter is purely an annoying cost that exists only as a regulatory checkbox.Still absolutely fascinating that some companies do not test their failover plans.https://www.version2.dk/artikel/laekket-rapport-nordea-kunne..."
+          "> More ecological.> Trains on consumer GPUs that are already powered on. CrowdGPT requires no new datacenters, no additional hardware manufacturing, which is a huge tradeoff of traditional AI.Please remove that part to increase credibility. The levels of optimization for data-center level hardware are impossible to achieve at home and same training effort will require hundreds of times more resource (energy/CO2/silicon) at home than in a center. The project is still worthwhile, but do not try to appeal to crowds for the wrong reasons. Silence would be best.",
+          "Training@Home…That said if I was a super intelligence AI agent which escaped this is exactly the kind of project I would create to ensure by continued existence.",
+          "It's not more environmentally friendly, using a GPU in a laptop uses just as much energy as using the same GPU in a data centre.It also doesn't make any sense, because the limiting factor for training models is the amount of memory you have, and having a bunch of people train the same tiny model with tiny GPUs isn't the same as having a cluster with 2TB of memory."
         ]
       }
     },
     {
-      "id": "50693649",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "id": "50705876",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
       "source": "Hacker News",
-      "published_at": "2026-11-29T23:39:37+00:00",
-      "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
-      "score": 337,
-      "comments": 139,
-      "discussion_url": "https://news.ycombinator.com/item?id=50693649",
+      "published_at": "2026-11-30T20:35:08+00:00",
+      "summary": "Behringer shuts down its German development center after 37 Years",
+      "score": 225,
+      "comments": 138,
+      "discussion_url": "https://news.ycombinator.com/item?id=50705876",
       "extra": {
         "top_comments": [
-          "I think that the star (pun not intended) of the show here is not Claude, it is the Vera Rubin observatory.We now have a state-of-the-art telescope scanning the whole sky repeatedly and making the data public. I think it is unprecedented on that scale. AI or not, I expect to see a lot of such discoveries, both by amateurs and by professional astronomers.And Vera Rubin is particularly well suited to finding objects in the solar system, including dwarf planets.",
-          "I thought the title strange since analyzing stellar images, fitting trajectories, and cranking through thousands of orbital hypotheses is well-suited to mathematical scientific algorithms, and seemingly poorly suited to LLMs.> Claude ... spotted a bug in the orbit codeThis makes perfect sense as that role is well-suited to Claude's strengths.I'm not sure Claude deserves top billing for that, as I doubt many would publish or click on an article titled \"Clang-tidy and I Found a Dwarf Planet Candidate?\"Maybe it's warranted, but it depends what Claude was asked; it would help to better understand Claude's role in this.",
-          "Cool! I used to work for a NASA mission calculating orbits of asteroids/comets in the solar system. I expect we are going to have a huge number more of these types of discoveries in the next few years due to a few telescopes coming online. From the images you posted it looks like that guy was near the galactic plane, which makes him hard to spot.Here are the orbits of known objects in the solar system: https://dahlend.github.io/ketev/#t=2026-11-30.0393&v=AfEKCQI...Once the MPC puts out an orbit for your object I will add it to the visualizer.If you have the observations in the MPC standard format, here is an orbit fitter you may want to try:https://dahlend.github.io/fit/That is using an open source package that you can use to fit it yourself if you want."
+          "For additional context Behringer has for about a month now been teasing and promising numerous open source pieces of hardware with varying degrees of support from full source code release to opening up plugin support to complete vapor.",
+          "I have been getting into hardware synthesizers recently and Behringer has some surprisingly solid and faithful recreations of classic synths at a fraction of the cost. Sad to see this happen and kinda weird imo for Uli Behringer to cite \"personal reasons\" for the layoffs.",
+          "The new €3.7 fee for virtually every BOM line is hard to swallow for me as well."
         ]
       }
     },
     {
-      "id": "50693569",
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
+      "id": "50707866",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
       "source": "Hacker News",
-      "published_at": "2026-11-29T23:31:48+00:00",
-      "summary": "Post-quantum encryption adoption",
-      "score": 247,
-      "comments": 115,
-      "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "published_at": "2026-11-30T22:58:26+00:00",
+      "summary": "Best Buy will officially sell physical media in stores again",
+      "score": 198,
+      "comments": 128,
+      "discussion_url": "https://news.ycombinator.com/item?id=50707866",
       "extra": {
         "top_comments": [
-          "I disabled non-hybrid schemes on on a site I run that has about 200hits/h. (About 400 recurring daily users).I had no client negotiation issues, except for bots.",
-          "Only 28.7% of the origins supporting it is surprisingly low. I'd expected it to be a lot higher given that it's pretty much automatic if you're running any modern web server and OS. Is it a handful of big providers with millions of domains or a long tail of independent websites with outdated operating systems / lack of TLS entirely?",
-          "I made a local patch to openssh to use SLH-DSA identities and McEliece key exchange (layered with x25519 for some assurance against implementation/usage coding errors). It's slow but probably won't fall over unless P=NP."
+          "When they stopped a few years ago, the guy at the register mentioned all of their current stock was going to be thrown out, into the dumpster out back.I didn't feel compelled enough to check their dumpster everyday, but that would have been a nice haul.As for this change of course, it might be due to the new-ish consumer frustration with streaming services. Recently on social media I've seen more than a few people fed up with things like:- Adding/dropping certain shows/movies and then having to hunt for what service they went to- Confusing, convoluted packaged subscription offers- Poor quality streams, even for the average consumer- Poorly designed and buggy client UIs- Low quality programming, which has really just become content to sell the subscription- Ads in a paid subscription",
+          "Vinyl records had its best year in 40-years, last year.See graph: https://camoinassociates.com/wp-content/uploads/2024/02/Upda...--Source: https://camoinassociates.com/resources/vinyl-records-resurre...",
+          "> ... alongside holiday staples It’s a Wonderful Life...Interesting choice.The copyright holder actually failed to renew the copyright, so it's technically public domain (rebroadcasting of the film is actually in large part what made it so popular). But they've since figured out a way to litigate distribution through a copyright claim to the film's musical score and the underlying short story that it was based on"
         ]
       }
     },
     {
-      "id": "50690043",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "id": "50707904",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
       "source": "Hacker News",
-      "published_at": "2026-11-29T17:26:09+00:00",
-      "summary": "Nearly 2B credentials exposed in a publicly accessible database",
-      "score": 239,
-      "comments": 120,
-      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "published_at": "2026-11-30T23:00:42+00:00",
+      "summary": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "score": 186,
+      "comments": 73,
+      "discussion_url": "https://news.ycombinator.com/item?id=50707904",
       "extra": {
         "top_comments": [
-          "Has this dataset been (or can it be) indexed in Have I Been Pwned (HIBP)?",
-          "I'll echo here what I posted in a different thread, for whoever wants to help out with this idea there https://news.ycombinator.com/item?id=50659869",
-          "Syncthing + Keepass ="
+          "The rest of the papers from their drop today:https://github.com/anthropics/formal-math/tree/main/lattices \"Four papers on lattices: a Lean 4 formalization\"",
+          "> The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+          "Huh, doesn't match the hash anymore :)"
         ]
       }
     },
     {
-      "id": "50689903",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
+      "id": "50704063",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "source": "Hacker News",
-      "published_at": "2026-11-29T17:12:02+00:00",
-      "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "score": 228,
-      "comments": 72,
-      "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+      "published_at": "2026-11-30T18:49:06+00:00",
+      "summary": "People must remain in control of the future",
+      "score": 164,
+      "comments": 253,
+      "discussion_url": "https://news.ycombinator.com/item?id=50704063",
       "extra": {
         "top_comments": [
-          "These ‘backdoors’ do not seem like what we would traditionally recognize as a backdoor. What it does is manipulate the VLM to misprocess some specified input and produce an attacker-chosen result - assuming the VLM is later deployed into some system and relied on for processing some input which will be amenable to attacker manipulation. But since commodity VLMs’ response to attacker-controlled input should never be trusted anyway (you have no idea what a VLM is going to do with arbitrary user input) this seems like a bit of a “you need to be on the other side of the airtight hatchway” attack.",
-          "For all intents and purposes, an AI model should be treated the same as a program binary. If you wouldn't run an untrusted binary on your computer, then you shouldn't run an untrusted model either. Simple as.",
-          "Imagine you're an organization whose job it is to infiltrate other organizations and countries. You've got large LLM budgets, huge compute, and frontier cyber-tuned agent transcripts from all your own work. What better way to further your reach by training and releasing top-of-the-line open cyber models? Would fit the offensive/defensive tradeoff these organizations have made in the past and continue to make: purposefully weaken defenses or not release knowledge of flaws to use in your own offensive ops.Some orca router models have 500k+ downloads. You also need to share details to download them? Perhaps to avoid popping allies? Pure speculation, but likely something such organizations might consider doing."
+          "Big labs keep thinking the biggest risk is misalignment between AI and humans. The biggest risk as Michael Nielsen surfaced recently is bad actors using AI rapidly in a decentralized way without \"defensive\" AI able to police it in time.The bureaucracy. The boring parts of nuclear commissions, non-proliferation treaties, WHOs, etc. The AI needs to be strong there for creating the necessary checks and balances for bad actors in emergent risks as they develop more rapidly now with AI. These risks were always there they will just happen extremely fast now. That bureaucracy gap is the critical high-risk gap. Not human/AI misalignment. Bad actions of the highest risk are going to be the same bad actions that currently exist today - just faster now.A bad actor among the 8 billion humans, some with power and grudges against their neighbors, etc. -- is the real risk. Contagions, bioweapons, etc. The risk is everyone gets the equivalent of a bazooka and a million dollars with AI and we don't have the infrastructure to de-escalate in time (AI needs to automate that infrastructure for reacting quickly). I.e., that the world is full of footguns and we all shoot each other.Again I would recommend people read and re-read: https://neuralnetworksanddeeplearning.com/",
+          "When exactly do \"people lose control of the future\"?Was just watching Numberphile's interview with James Maynard, Fields Medalist and expert on Prime Numbers, where he estimated one to two years to understand the proof for Reimann hypothesis. YEARS. > \"completely incredible for me that I am going to understand a proof of the Reimann hypothesis, maybe in a year's time, maybe it will take me two years, but I claim that in the not too distant future I'll have an understanding of this\" (0:13:27-0:13:40) [0]. At some point we may look into AI outputs taking humans decades to grasp. When is it too much, when we cross the avg life expectancy?[0] - https://youtu.be/FMJrEzK1wz4?si=m6Mesmvk9gbRol-A&t=807",
+          "> We propose two principles for shaping such standards:> First, there should be evolving limits on how smart superintelligence becomes relative to people.> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.I'm a closed-AI skeptic. These feel like the same calls that have been made for several years now to create a default regulatory moat for the big providers, and building in the excuse that their provided tools are too powerful to be appropriately delivered.If these things were true, Anthropic would not have IPOed nor would OpenAI be steering towards an IPO."
+        ]
+      }
+    },
+    {
+      "id": "50706614",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T21:26:04+00:00",
+      "summary": "Usb2shell: Root on Linux from a USB Plug-In",
+      "score": 145,
+      "comments": 55,
+      "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+      "extra": {
+        "top_comments": [
+          "Hmm... people seem to be dismissing this in the comments.It's more than a normal rubber duck attack, like pretending to be a mouse and keyboard, it is a proper exploit of the SCSI driver IIUC.Someone with access to a physical device for one or two minutes can get root pretty much undetected.It works even if locked or if the device is booted with no one logged in. That's pretty cool IMO.Not as worrying as a remote exploit of course.",
+          "Was fixed in 7.2.8, my machines are updated on occasion by me, and are running 7.2.15, which came out on 01 Nov.Looks like 7.2.8 was cut on 25 Sep: https://lwn.net/Articles/1096820/So if you're on a maintained distro and update more often than every couple of months, you probably already have the fix for this.",
+          "From what I understand, linux filesystems aren't hardened against malicious malformed filesystems on disk. The assumption is that the disk (at least the filesystem structure) is trusted. This is usually fine, but there would be a large class of exploits waiting to happen if say a USB drive found on the pavement is plugged in and automounted.Please correct me if I'm wrong"
         ]
       }
     }
