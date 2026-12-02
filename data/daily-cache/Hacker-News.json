@@ -1,147 +1,146 @@
 {
-  "cached_at": "2026-12-02T00:24:27.138589+08:00",
+  "cached_at": "2026-12-03T05:50:33.555211+08:00",
   "articles": [
     {
-      "id": "50707866",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "id": "50734452",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
       "source": "Hacker News",
-      "published_at": "2026-11-30T22:58:26+00:00",
-      "summary": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "score": 600,
-      "comments": 451,
-      "discussion_url": "https://news.ycombinator.com/item?id=50707866",
+      "published_at": "2026-12-02T19:24:41+00:00",
+      "summary": "What to Make of the NSA Advisory",
+      "score": 262,
+      "comments": 87,
+      "discussion_url": "https://news.ycombinator.com/item?id=50734452",
       "extra": {
         "top_comments": [
-          "I used to watch \"The Matrix, Reloaded\" whenever I wanted high quality action. Was watching it on my LG OLED on Amazon Prime, supposedly in 4k. At the end of the highway chase scene, right when the two trucks collide, a marvel of cinematography, by the way, there were two flying Neo+Morpheus, a deja vu, thanks to the extremely low bitrate on a streaming service I barely even used.I paused, watched things once more and decided the entire quality is disrespectful to my eyes, to the OLED TV, to Wachowski siblings, and that I'm voting with my wallet.At that moment I cancelled several streaming services and will never look back until I'm treated with respect.",
-          "When they stopped a few years ago, the guy at the register mentioned all of their current stock was going to be thrown out, into the dumpster out back.I didn't feel compelled enough to check their dumpster everyday, but that would have been a nice haul.As for this change of course, it might be due to the new-ish consumer frustration with streaming services. Recently on social media I've seen more than a few people fed up with things like:- Adding/dropping certain shows/movies and then having to hunt for what service they went to- Confusing, convoluted packaged subscription offers- Poor quality streams, even for the average consumer- Poorly designed and buggy client UIs- Low quality programming, which has really just become content to sell the subscription- Ads in a paid subscription",
-          "I started buying 4k disks when I wanted to rewatch movies I saw 10-15 years ago, for two reasons:1: There will never be a technology improvement that makes any difference. I can't see pixels or compression on my 70\" TV. (I didn't get into Blu-ray after realizing that 4k was around the corner.)2: Renting a movie every few years costs as much as most disks; as long as you don't buy them right when they come out. (Kids also watch the same movie a few times.)In hindsight, the lack of compression artifacts is a good motivator when the disk is priced right, I don't want another subscription, or I think I'll watch it again. Even with an eye watering fast Internet connection, streaming still has visible artifacts."
+          "It's worth noting that the NSA has been recommending 384 bits as the baseline for Elliptic curves since 2015 https://en.wikipedia.org/wiki/Commercial_National_Security_A...",
+          "But for normal ops engineers there's little we can do right now. We touch crypto every day in two places:1. TLS 2. Hardware ssh keysTLS -> we can configure X25519MLKEM768 for key exchange, but Let's Encrypt doesn't offer PQ auth yet. Should we switch to RSA 4096?SSH -> there aren't any commercially available hardware keys that support ML-DSA or a hybridSeems kind of like shouting fire in a crowded room with no fire escapes, fire alarm pulls, or sprinklers. We just have to wait for the firefighters to come?",
+          "> They are not calling out RSA.This is not true. RSA is still allowed temporarily, but only with a size of at least 3072-bit.Moreover, \"starting in 2027, no new product for NSS should have a burned-in root of trust relying on a non-quantum-resistant primitive\".Also: \"by the end of 2030, all available devices should fully support quantum-resistant algorithms\".Therefore, after the New Year new products should not use RSA in root certificates, and by the end of 2030 the use of RSA and elliptic curves in non-hybrid algorithms should be discontinued.Among the non-public-key algorithms, only 3 are permitted: AES-256, SHA-384 and SHA-512. Older or weaker algorithms are deprecated.There is an exception for the digital signatures specified in NIST SP 800-208, inside which SHA-256 and SHA-192 are allowed, but these smaller hashes are not permitted for general usage.It is notable that SHA3 is not among the algorithms permitted by the \"Commercial National Security Algorithm Suite 2\" promoted by NSA, despite being significantly stronger than SHA-512 and SHA-384.Unlike with many other algorithms that are mentioned and about which it is said that there are no plans to include them among the algorithms that are allowed for owners and operators of \"National Security Systems\", for SHA3 it is said that even if NSA currently has no plans to allow the use of SHA3, \"it would be prudent from a cryptographic agility perspective for NSS customers to have larger versions of SHA-3/SHAKE available in FIPS 140 validated products\", which appears to imply that they might reconsider this decision in the future."
         ]
       }
     },
     {
-      "id": "50712416",
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
+      "id": "50732263",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "url": "https://www.apple.com",
       "source": "Hacker News",
-      "published_at": "2026-12-01T08:51:47+00:00",
-      "summary": "Hetzner Inference API",
-      "score": 420,
-      "comments": 142,
-      "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+      "published_at": "2026-12-02T17:21:17+00:00",
+      "summary": "Apple honors Warren Buffett on their homepage",
+      "score": 245,
+      "comments": 77,
+      "discussion_url": "https://news.ycombinator.com/item?id=50732263",
       "extra": {
         "top_comments": [
-          "This is really great for European companies who want a reliable, EU only interference partner. Hetzner has built great credibility with their customers over the years.I've been using OpenRouter for quite some time but the fact that plenty of providers used by OR are of less than clean reputation makes this a no brainer for me.Let's hope they start adding more models (Deepseek and Kimi come to mind) in the coming months!",
-          "While this is interesting, for example Kolibri 1 being offered, it's not actually all that cheap and the obvious Deepseek-4.1 Flash 1017 doesn't appear to be an option.Compare the Hetzner prices with another European inference provider like Entrim, who is cheaper and does offer 1017. Plus, they're from Slovenia. Cheering the little guy.[1] https://entrim.ai/pricing/",
-          "This is neat because I am using Hetzner now due to US availability and pricing being so poor. It seems like a nice option to have the ability to use the same billing and stuff.I'm enjoying this simplified interface. I like that they kept it simple with how they describe the embedding support and compatibility. Their support for caching seems simple.I have been enjoying OpenRouter since they launched, but the company grew fast and then got acquired by Stripe with some growing pains that I don't see them fixing anytime soon. The concept of OpenRouter is solid, but their current scheme fails to properly abstract things and ends with a lot of very specific code that should never exist. Stuff to patch over their problems in a way that changes daily and is specific to each provider and model. Then you need to be careful to keep up-to-date with what bugs are happening, which ones still need mitigating, etc."
+          "Buffet, speaking at the 2025 Berkshire Hathaway shareholder convention, following a 9-year, 680% increase in Berkshire's Apple investment:\"I'm somewhat embarrassed to say that Tim Cook has made Berkshire a lot more money than I've ever made Berkshire Hathaway.\"",
+          "I'll say I found it interesting. Not something Apple typically does, and it speaks to the impact that WB (and his investment) must have had on Apple.",
+          "\"Kindness is costless but also priceless\"Beautiful quote"
         ]
       }
     },
     {
-      "id": "50714945",
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/2026",
+      "id": "50732864",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "source": "Hacker News",
-      "published_at": "2026-12-01T13:47:57+00:00",
-      "summary": "Advent of Code 2026",
-      "score": 418,
-      "comments": 193,
-      "discussion_url": "https://news.ycombinator.com/item?id=50714945",
+      "published_at": "2026-12-02T18:00:41+00:00",
+      "summary": "The end of freelance web development",
+      "score": 219,
+      "comments": 203,
+      "discussion_url": "https://news.ycombinator.com/item?id=50732864",
       "extra": {
         "top_comments": [
-          "Thank you for sharing! I have pointed my coding agent at it and he will certainly enjoy the 24 days of coding.",
-          "That took me far longer than it should have. I can't believe how rusty I've gotten after relying so heavily on AI for the past 4 to 6 months. Definitely considering 1 or 2 days a week of only hand-rolled code to stay sharp.",
-          "One of my favorites! Eric & co do such a great job putting everything together.For years I've written up a step-by-step guide to how my code works and published to a little side-blog at https://advent-of-code.xavd.id. It dramatically increases the time it takes to complete each day (I spend much more time writing/explaining than programming) but I've found the practice really rewarding.I started partly because I wanted to make sure I understand the problems and partly because every solution in the daily Reddit thread is reads like a code golf competition. I get it, people tend to prioritize speed and terseness when solving (leaderboards, etc). But a bunch of inline functions and single letter variables make it really hard to understand their solutions. So in an effort to make something legible to readers of all skill level, my solution looks just like something I'd write at work."
+          "It's interesting, because I don't know how much AI really changes things here. Obviously the author's lived experience is that it's displacing their work, but I feel like most of this work was displaced years ago. For years now, it's been pretty easy for most people to just use a site builder or flexible WordPress template and get results they're happy with.Freelance web work, in my experience, has mostly been for totally non-technical clients who still don't want to touch that stuff, or clients who have more complex use cases that basic site builders can't cover. I think AI maybe displaces some of the latter (arguable, though), but I don't know if it displaces much of the former. It changes the nature of the work, but I don't think the clients who want to offload the job of standing up and maintaining a website to someone else will ever totally stop existing.",
+          "If people were paying you just to write some TypeScript and CSS, then yeah, you're probably obsolete. If people are paying you to build and maintain something, I disagree.So many people see a technology and say \"X is dead, who would pay for it\" without understanding that businesses and people pay for service.X exists but companies still pay lots of money for Y to get guaranteed support that they can reach out to when problems are there. The companies don't want to have to care about the details. They don't even want to have to ask an AI to fix. They want to outsource that level of thinking entirely.Y: [Windows / Adobe Creative Suite / AutoCAD / AWS / etc ]X: [Linux / GIMP / etc / etc ]",
+          "If anything, I would say a good prompt engineer is the same as 2002 teenager slinging Dreamwaver/Frontpage websites. There is still money in the banana stand.I was there, I did that, it made me hate webdesign wtih a passion, but I also learned all the wrong ways of doing webdesign. Do you remember static images divided in photoshop mapped to clickable grids on a website viewable in 1024x768? Or \"Click here to Enter?\"\"The job now is managing coding agents. But anyone who has ever been in a management position knows that this is actually micromanagement rather than management. You need to read absolutely everything LLMs produce to avoid mistakes.\"Author called it exactly, and I agree, it's a new floor for tech.This really is the WYSIWYG era of computing programming, or maybe it's What you prompt is what you get? WYPIWYG?But I feel web design has been dead since 2010, and seeing how the author said for past 17 years freelancing... thats about the time CMS like wordpress became word of the street and ecomm really took off. Sure it existed back then, but running your own joomla or wordpress was much more annoying and you really learned by having open port 80 and broadcasting apache or iis to the world. :')"
         ]
       }
     },
     {
-      "id": "50712373",
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "id": "50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "source": "Hacker News",
-      "published_at": "2026-12-01T08:46:34+00:00",
-      "summary": "Bob's Company",
-      "score": 384,
-      "comments": 211,
-      "discussion_url": "https://news.ycombinator.com/item?id=50712373",
+      "published_at": "2026-12-02T20:28:54+00:00",
+      "summary": "Anthropic and OpenAI should release their secret internal models",
+      "score": 196,
+      "comments": 63,
+      "discussion_url": "https://news.ycombinator.com/item?id=50735572",
       "extra": {
         "top_comments": [
-          "I think in some sense this is a story as old as software development, but AI has had its usual amplifying impact.I’ve seen this exact scenario play out, and in fact have left a company in part because of it: because the best engineers were spending their time effectively cleaning up messes created by someone senior. These are people who were capable of so much more, who wanted to do so much more, who could have done a much better job than that senior person, but their time was being wasted on endless cycles of picking up the pieces.I’m sure there was a piece shared on here a few weeks back but, if your idea of software engineering is to squeeze the role into review, verification, and sign off, you’re going to lose all your best engineers. Again, I’m seeing this play out in different companies.The way you’ll maybe keep your best engineers is to expand their role, giving them more end to end ownership and creativity. Unfortunately - because, I think, people can read the writing on the wall - that’s also what every other role is trying to do, particularly on the product side, and so what I see is engineers becoming a sort of squeezed middle.Now that might mean the end of the role, but what I think is more likely is that companies will get themselves into difficulties and, in particular, will find themselves disrupted by competitors and new market entrants who do offer engineers that greater ownership and creativity.",
-          "Let's say in an alternative scenario Bob does not get hooked on Claude and Codex, does not fire his engineers and carries on as before. What do we think, in which scenario Bob's future prospects are better? And, if you were Bob, what would you do?",
-          "Bob as a hypothetical business owner is competing with other businesses that all have access to the same tools as Bob. If he does a poor job, he'll suffer the business consequences and his competitors win. If he does a great job, he might be able to help his customers better and profit relative to his competitors. And if he does nothing, his competitors probably won't. Which could end up being equal to doing a poor job.I deal with not so hypothetical customers who by and large seem to be early in their journey of figuring out that AI is about to majorly disrupt the way they run their businesses. Here in Germany, some of the companies we talk to are literally stuck in the last century in terms of software. I have no illusions about this process being quick here. But on the positive side, for those open to making a three decade leap forward, there's plenty of potential to do things better. And with AI that's actually getting cheaper as well. There are a lot of hairy integration projects that would be fairly risky and expensive before AI that are now a bit more doable. You might still want some competent engineers to do those jobs."
+          "“So you should really think of these companies as RSI companies that happen to be serving users on the way. And there will come a time when the benefits of serving users are no longer necessary to continue doing RSI.”Incredibly well phrased. Of all the risks about AI I think this is most underdiscussed - massive power asymmetry between model builders and the rest of society. The dynamics here have heavy heavy feedback loops- by the time it’s a clear problem it’s far too late to prevent.",
+          "Let's go all the way and force all commercialized models to be open weights.This would drive down the market value of model weights by giving competitors and inference providers immediate access to them.Nothing would do more to \"pace the frontier of AI\" while helping to distribute power, level the playing field, and avoid regulatory capture.",
+          "I'd rather that they release the details of the architecture, like what the companies releasing Open Weight models do, and what happened with the original \"Attention is All You Need\" paper from Google. That way others can learn from it and build on top of it.It would also help when comparing/evaluating models."
         ]
       }
     },
     {
-      "id": "50708657",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "url": "https://adventofpuzzles.io/",
+      "id": "50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
       "source": "Hacker News",
-      "published_at": "2026-12-01T00:01:11+00:00",
-      "summary": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "score": 330,
-      "comments": 76,
-      "discussion_url": "https://news.ycombinator.com/item?id=50708657",
+      "published_at": "2026-12-02T18:38:35+00:00",
+      "summary": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "score": 122,
+      "comments": 63,
+      "discussion_url": "https://news.ycombinator.com/item?id=50733552",
       "extra": {
         "top_comments": [
-          "really enjoyed this, thanks, will be sharing this.",
-          "\"connect every pair\" on day 1 is a very confusing instruction. Took me a while to figure out that it was graph-style transitive connections and not that every pair of the same color had to be directly connected.",
-          "Fun! The first 7 were simple but 8-10 were quite challenging. Nice work!"
+          "A lot to take in here. One interesting random observation: The model rates Searing Blow as the worst card. The key with Searing Blow is that each upgrade gives it a larger marginal improvement than the last one. So the best strategy is generally to path towards upgrades and put them all on Searing Blow, avoiding too many dangerous elite encounters while scaling it up, and ending up with a card that can kill nearly everything short of the heart in 1 or 2 hits. Without maxing it out, Searing Blow might soak up several precious upgrades and still remain a mediocre attack (it notoriously needs _4_ upgrades to be better than Carnage+). I reckon that the winning strategy around Searing Blow is a small, steeply-sloped optimum, so a neural network is very unlikely to find it by working up a gradient. Rather, it seems to have converged on a reliably forceable strategy (exhaust, which _is_ Ironclad's most reliably good archetype) which more or less linearly gets stronger the more you invest in it. As I recall, the player with the best Watcher win streak (at least for some time) basically did this by forcing the red-blue strategy and refusing to draft anything unrelated to it.",
+          "the model aims to learn to play “ideal Spire”, an abstract version of the game where random outcomes are drawn truly at random, instead of from a seeded RNG. This is the version that players generally agree is more interesting (optimally solving “real Spire” would involve reverse engineering the seed) Is this different from how the real game works? I thought cards games had some thumbs on the scale: instead of truly random, you might get a random sort of N items, which gets shuffled after you have seen all entries. So, randomized, but you can only every encounter so much good/bad luck.Edit: reading a little further, there are indeed some weaknesses in the standard gameplay randomness, so this version is slightly different.",
+          "Slay the Spire and Slay the Spire 2 are such cool games because the .NET code is just sitting there. I play the early access beta branch of StS2 and have over 400 hours played and wanted it on the go, it took Codex Astra about one hour to get a rough port then 1.5 hours of me QA testing to get it totally playable on iPhone Duo"
         ]
       }
     },
     {
-      "id": "50707904",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "id": "50733624",
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
       "source": "Hacker News",
-      "published_at": "2026-11-30T23:00:42+00:00",
-      "summary": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "score": 298,
-      "comments": 155,
-      "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+      "published_at": "2026-12-02T18:42:21+00:00",
+      "summary": "Zig gets improved float parser/formatter",
+      "score": 114,
+      "comments": 23,
+      "discussion_url": "https://news.ycombinator.com/item?id=50733624",
       "extra": {
         "top_comments": [
-          "Amazing to reflect (for those old enough to remember) on \"The Unreasonable Effectiveness of Recurrent Neural Networks\" (2015). https://karpathy.github.io/2015/05/21/rnn-effectiveness/The RNN model could output source that \"almost compiles\" as valid LaTeX, and looks reasonable. Now, it outputs a 283 page novel proof of a significant result in quantum algorithms.",
-          "The rest of the papers from their drop today:https://github.com/anthropics/formal-math/tree/main/lattices \"Four papers on lattices: a Lean 4 formalization\"",
-          "> The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA."
+          "Based on Russ Cox's work. I take every opportunity I get to implore people who care about computer science and/or software engineering to read everything Russ Cox writes anywhere and everywhere, but starting on his blog is good: https://research.swtch.com/",
+          "Call software development dead however you want. It just peaces my mind knowing there’re still people hand-crafting serious software engineering",
+          "Russ Cox inspired me 10+ years ago to get into programming (and Go). I'm glad he's still making breakthroughs. If you haven't already, check out his tour of the Acme editor:https://www.youtube.com/watch?v=dP1xVpMPn8M"
         ]
       }
     },
     {
-      "id": "50709211",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "id": "50732761",
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
       "source": "Hacker News",
-      "published_at": "2026-12-01T00:50:51+00:00",
-      "summary": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "score": 264,
-      "comments": 157,
-      "discussion_url": "https://news.ycombinator.com/item?id=50709211",
+      "published_at": "2026-12-02T17:54:06+00:00",
+      "summary": "Subminute CI",
+      "score": 105,
+      "comments": 41,
+      "discussion_url": "https://news.ycombinator.com/item?id=50732761",
       "extra": {
         "top_comments": [
-          "I forget what year it was (early '00s?) ... it was, however, Thanksgiving evening at Fibbar Magee's in Mountain View (before St. Stevens Green). I was a regular there back then and it was a restaurant that was open and the clientele of European expats who also didn't celebrate Thanksgiving were there (and the odd software developer who would have been eating Hungry Man frozen turkey dinner otherwise - steak sandwich and a pint of cider was much more enjoyable).The individual next to me at the pub was a red headed anesthesiologist. As he didn't have any surgeries scheduled for that evening or Friday, he was libating along side me.In that conversation, one of the bits of the topic that came up was that he got into anesthesiology in part because of his interest in his pain tolerance... and he was aware of the special considerations that other red heads needed.One of the other bits that he told of was the professional curiosity when he had knee surgery. Normally, the first part of the anesthesia is something to prevent the formation of memories... then it's the anesthesia to take you under the conscious threshold. He persuaded the anesthesiologist who was for his surgery to switch the order so that he could remember it. We didn't have the proper shared vocabulary of jargon to be able to describe it to me accurately (and other than the existence of the conversation, my own libations and time don't have me remembering too much of it... other than that we had the conversation).",
-          "I saw this animatic about it recently, quite interesting (and is definitely borrowing the Free Folk from Game of Thrones aesthetic), giving a hypothetical for why people with far north heritage have ginger hair and/or anaesthesia resistance due to the MC1-R genetic mutation (https://en.wikipedia.org/wiki/Melanocortin_1_receptor)https://www.youtube.com/watch?v=wkw9CHUBdVQ",
-          "Also relevant, some Venezuelans may have a mutation causing them to not wake up for certain anesthesia drugshttps://www.theatlantic.com/magazine/2026/11/anesthesia-brai..."
+          "Quick shameful plug because it fits the topic very well. I'm currently building pipescan, a tool to gather insight about your CI pipelines and visualize the data. The goal is to easily identify the jobs/step that yield the most potential for improvements.It's currently in beta and only supports Github Actions, but I'm actively working on supporting other CI systems such as Gitlab CI, Jenkins, etc.Have a look at the demo and feel free to give a try with your repo.Site: https://pipescan.shipit.dev/ Demo: https://pipescan.shipit.dev/demo",
+          "I'm surprised they measure the median time. It would be a very bad CI setup if 60% of runs were taking one second and 40% were taking one hour.",
+          "One other approach I’ll throw in the mix too: Using git trailers to avoid repeated work. https://jonathannen.com/abusing-git-trailers/"
         ]
       }
     },
     {
-      "id": "50710269",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "id": "50731215",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "source": "Hacker News",
-      "published_at": "2026-12-01T03:08:58+00:00",
-      "summary": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "score": 250,
-      "comments": 49,
-      "discussion_url": "https://news.ycombinator.com/item?id=50710269",
+      "published_at": "2026-12-02T16:20:23+00:00",
+      "summary": "Finding faster quantum algorithms with agents and formal verification",
+      "score": 78,
+      "comments": 18,
+      "discussion_url": "https://news.ycombinator.com/item?id=50731215",
       "extra": {
         "top_comments": [
-          "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline: 0) some preprocessing steps (contrast/brightness) 1) layout detection by paddle [0] 2) layout detection by granite docling heron [1] 3) a smart merging algorithm, eg non overlapping surface maximization. Just ask your llm and iterqte a bit. 4) Custom models for table areas [3] and text nodes [4] - 5) Optional: postprocessing with gemma for structured output I am now reaching >99% accuracy for invoice and receipt scanning. Even low quality pictures in bad light usually come out fine. 0: https://www.paddleocr.ai/main/en/version3.x/algorithm/PP-StructureV3/PP-StructureV3.html 1: https://docling-project.github.io/docling/usage/model_catalog/#stages-and-models-overview 3: currently mobile, I will complete these later, don't know the exact models by heart 4:",
-          "Very excited for Extraction models to catch on, as decision models helped remind developers that not everything needs to be agentic LLM calls.",
-          "> For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.I've read this and their previous preview post, but couldn't find any information about the forecasting capabilities of these models. Do they explain anywhere what are the forecasts based on? How was the model trained for forecasting? Is it just using whatever pretraining data Qwen3.8b was trained on, or did they run some specific finetuning?"
+          "Love quantum computing being used for what Feynman intended.",
+          "How important will quantum computers be if we get to superintelligence on conventional computers before quantum computers are large and reliable enough? People always tout fusion and drug discovery as possible applications of quantum computing, but based on the trajectory of AI progress vs physical quantum computer progress, it seems like AI might just run away with it."
         ]
       }
     }
