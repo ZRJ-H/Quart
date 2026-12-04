@@ -1,146 +1,147 @@
 {
-  "cached_at": "2026-12-03T05:50:33.555211+08:00",
+  "cached_at": "2026-12-04T09:18:55.600186+08:00",
   "articles": [
     {
-      "id": "50734452",
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "id": "50749376",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "Hacker News",
-      "published_at": "2026-12-02T19:24:41+00:00",
-      "summary": "What to Make of the NSA Advisory",
-      "score": 262,
-      "comments": 87,
-      "discussion_url": "https://news.ycombinator.com/item?id=50734452",
+      "published_at": "2026-12-03T17:32:51+00:00",
+      "summary": "Prelude 9B open European model",
+      "score": 803,
+      "comments": 197,
+      "discussion_url": "https://news.ycombinator.com/item?id=50749376",
       "extra": {
         "top_comments": [
-          "It's worth noting that the NSA has been recommending 384 bits as the baseline for Elliptic curves since 2015 https://en.wikipedia.org/wiki/Commercial_National_Security_A...",
-          "But for normal ops engineers there's little we can do right now. We touch crypto every day in two places:1. TLS 2. Hardware ssh keysTLS -> we can configure X25519MLKEM768 for key exchange, but Let's Encrypt doesn't offer PQ auth yet. Should we switch to RSA 4096?SSH -> there aren't any commercially available hardware keys that support ML-DSA or a hybridSeems kind of like shouting fire in a crowded room with no fire escapes, fire alarm pulls, or sprinklers. We just have to wait for the firefighters to come?",
-          "> They are not calling out RSA.This is not true. RSA is still allowed temporarily, but only with a size of at least 3072-bit.Moreover, \"starting in 2027, no new product for NSS should have a burned-in root of trust relying on a non-quantum-resistant primitive\".Also: \"by the end of 2030, all available devices should fully support quantum-resistant algorithms\".Therefore, after the New Year new products should not use RSA in root certificates, and by the end of 2030 the use of RSA and elliptic curves in non-hybrid algorithms should be discontinued.Among the non-public-key algorithms, only 3 are permitted: AES-256, SHA-384 and SHA-512. Older or weaker algorithms are deprecated.There is an exception for the digital signatures specified in NIST SP 800-208, inside which SHA-256 and SHA-192 are allowed, but these smaller hashes are not permitted for general usage.It is notable that SHA3 is not among the algorithms permitted by the \"Commercial National Security Algorithm Suite 2\" promoted by NSA, despite being significantly stronger than SHA-512 and SHA-384.Unlike with many other algorithms that are mentioned and about which it is said that there are no plans to include them among the algorithms that are allowed for owners and operators of \"National Security Systems\", for SHA3 it is said that even if NSA currently has no plans to allow the use of SHA3, \"it would be prudent from a cryptographic agility perspective for NSS customers to have larger versions of SHA-3/SHAKE available in FIPS 140 validated products\", which appears to imply that they might reconsider this decision in the future."
+          "Always glad to see another fully open source LLM.> This release includes the base model, pre-anneal and post-anneal checkpoints (instruct pending), intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results — all under Apache 2.0.",
+          "Looks like 32B is next and we can monitor its training progress:https://huggingface.co/spaces/openeurollm/oellm_progress",
+          "Obviously, this is a commendable effort, even though the overall impact of such initiatives is unfortunately always quite limited. Regrettably, there is always a lingering suspicion that the underlying motive behind these projects is simply to gain access to European funding. In any case, I hope I am wrong and that this initiative will have a real impact; after all, there is a great need for \"technological sovereignty\" in Europe."
         ]
       }
     },
     {
-      "id": "50732263",
-      "title": "Apple honors Warren Buffett on their homepage",
-      "url": "https://www.apple.com",
+      "id": "50749139",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
-      "published_at": "2026-12-02T17:21:17+00:00",
-      "summary": "Apple honors Warren Buffett on their homepage",
-      "score": 245,
-      "comments": 77,
-      "discussion_url": "https://news.ycombinator.com/item?id=50732263",
+      "published_at": "2026-12-03T17:20:53+00:00",
+      "summary": "Rex is now available to everyone",
+      "score": 616,
+      "comments": 229,
+      "discussion_url": "https://news.ycombinator.com/item?id=50749139",
       "extra": {
         "top_comments": [
-          "Buffet, speaking at the 2025 Berkshire Hathaway shareholder convention, following a 9-year, 680% increase in Berkshire's Apple investment:\"I'm somewhat embarrassed to say that Tim Cook has made Berkshire a lot more money than I've ever made Berkshire Hathaway.\"",
-          "I'll say I found it interesting. Not something Apple typically does, and it speaks to the impact that WB (and his investment) must have had on Apple.",
-          "\"Kindness is costless but also priceless\"Beautiful quote"
+          "Hello! I'm a co-founder of Superlogical. I'm going to round up some FAQs and answer them here, since there are multiple comments below asking the same things.First I will say thanks for joining us HN on our launch day. I'm an old hat now so I can't count what number this is, but I've had a number of launches on HN and I'm always happy to participate in the community and provide my input wherever I can.> Android, Windows (client), Linux (client)Note the Windows and Linux servers are 1.0 publicly available.The Windows client is actively in testing by ~5,000 users at the time of posting this. It very much exists. The Android client exists but isn't open to testing outside of employees at the moment.And Linux exists in some form but is a lot bigger problem because there are so many way to do things there (and everyone thinks their way is the right way), so we have to work extra hard in what we build and how we talk about it to get something out. I've been building Linux desktop software nearly full time for the past 3 years so I'm painfully aware of the opinions there. We're working on it!> Long-term plans, aren't terminals dead?Rex is the \"multiplexer for all work.\" We're shipping terminals first because terminals are very much not dead (today), they've actually never been more popular! So Rex as a terminal multiplexer solves a very real problem today and brings along a large ecosystem that is more easily adaptable to our model.That being said, what I like to say is: the Rex Server has no concept of a terminal. There's nothing directly in the Rex Server that has ANY awareness of terminals, ptys, vt streams, etc. Terminals are just an application (we call it a \"block\") in our platform. It's a completely generalized... um... window server? Maybe? :)We'll talk more about what's coming next, later. But I suspect in less than 12 months we're going to see Rex screenshots with zero terminals.> Is this just Tmux?Bearing in mind the note previously about Rex not even being aware of terminals... the architecture of Rex is fundamentally different from tmux, though it enables some of the same functionality (and then more).I posted about this yesterday actually, pick your platform:https://x.com/mitchellh/status/2128264539456278960https://hachyderm.io/@mitchellh/117723569815720031> How will they make money?First, Rex the client and server are free and self-hosted. We don't send any data back except what naturally comes us from update checks and so on. We document all data collection (or the lack thereof) here: https://www.superlogical.com/rex/docs/reference/privacyWe're not ready to talk about our business model, but it doesn't involve selling clients or servers.Just to hint at a few directions we can go or might already be going:At large scale, being able to do access control (e.g. traditional PAM) to remote machines is a massive industry. My prior company actually produced a 9-figure revenue product in that category, so I'm intimately aware of it. So, if your whole company is using Rex servers, for example, you probably at some point want to have better control over who can access what and where and when and have full visibility into that. For example.Or, imagine our whole \"make every machine feel like localhost\" tag line on our homepage. Not everyone has \"every machine.\" What if you need a Windows machine to do Windows tests for an hour or two? You could imagine opening a split (from macOS or Linux) into Windows, automatically, magically, in your Rex window. Where does this machine come from? Who pays for it? You see.These are just a couple examples. There are much more, and like I said I'm not ready to talk about it. I just wanted to share some ways you can do this without selling the clients or servers.And consider all of the above in the prior context I also shared that Rex itself will be able to host more than just terminals.",
+          "This reminds me of what arc browser was aiming to achieve but this seems much more modular and starting with the terminal rather than the browser for now",
+          "Can somebody explain Rex in terms of problems it solves? What are the people here who are saying it’s great using it for that is better than what they were previously doing?I’ve installed Rex, had a poke around, but still don’t “get it”.Maybe I’m not the target user. I use ghostty everyday for Claude code, codex, omp. I ssh into servers. I use desktop apps. I use a browser with playwright mcp for llms to control.Where does Rex fit in? Sorry for the dumb question but I’ve read through several of these threads and I’m still feeling a bit “emporers new clothes” vibes."
         ]
       }
     },
     {
-      "id": "50732864",
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "id": "50748168",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
-      "published_at": "2026-12-02T18:00:41+00:00",
-      "summary": "The end of freelance web development",
-      "score": 219,
-      "comments": 203,
-      "discussion_url": "https://news.ycombinator.com/item?id=50732864",
+      "published_at": "2026-12-03T16:22:57+00:00",
+      "summary": "How Far Behind Are Open-Weight Models?",
+      "score": 501,
+      "comments": 415,
+      "discussion_url": "https://news.ycombinator.com/item?id=50748168",
       "extra": {
         "top_comments": [
-          "It's interesting, because I don't know how much AI really changes things here. Obviously the author's lived experience is that it's displacing their work, but I feel like most of this work was displaced years ago. For years now, it's been pretty easy for most people to just use a site builder or flexible WordPress template and get results they're happy with.Freelance web work, in my experience, has mostly been for totally non-technical clients who still don't want to touch that stuff, or clients who have more complex use cases that basic site builders can't cover. I think AI maybe displaces some of the latter (arguable, though), but I don't know if it displaces much of the former. It changes the nature of the work, but I don't think the clients who want to offload the job of standing up and maintaining a website to someone else will ever totally stop existing.",
-          "If people were paying you just to write some TypeScript and CSS, then yeah, you're probably obsolete. If people are paying you to build and maintain something, I disagree.So many people see a technology and say \"X is dead, who would pay for it\" without understanding that businesses and people pay for service.X exists but companies still pay lots of money for Y to get guaranteed support that they can reach out to when problems are there. The companies don't want to have to care about the details. They don't even want to have to ask an AI to fix. They want to outsource that level of thinking entirely.Y: [Windows / Adobe Creative Suite / AutoCAD / AWS / etc ]X: [Linux / GIMP / etc / etc ]",
-          "If anything, I would say a good prompt engineer is the same as 2002 teenager slinging Dreamwaver/Frontpage websites. There is still money in the banana stand.I was there, I did that, it made me hate webdesign wtih a passion, but I also learned all the wrong ways of doing webdesign. Do you remember static images divided in photoshop mapped to clickable grids on a website viewable in 1024x768? Or \"Click here to Enter?\"\"The job now is managing coding agents. But anyone who has ever been in a management position knows that this is actually micromanagement rather than management. You need to read absolutely everything LLMs produce to avoid mistakes.\"Author called it exactly, and I agree, it's a new floor for tech.This really is the WYSIWYG era of computing programming, or maybe it's What you prompt is what you get? WYPIWYG?But I feel web design has been dead since 2010, and seeing how the author said for past 17 years freelancing... thats about the time CMS like wordpress became word of the street and ecomm really took off. Sure it existed back then, but running your own joomla or wordpress was much more annoying and you really learned by having open port 80 and broadcasting apache or iis to the world. :')"
+          "This \"race\" mindset seems deeply embedded in the human psyche and leads smart people to have engage in fairly stupid discussions about benchmark score comparisons.In reality 2 year old models are perfectly adequate for certain tasks given the right guardrails. 1 year old models are better in that they are faster, more accurate, etc. If you are trying to solve a problem, you've got tools.Tracking speed-to-AGI is interesting (to some) but distinct from practical uses.But what everyone seems to want is a benchmark score that says the model can be trusted to operate fully unattended on actual use cases without eval scaffolding. I don't think that's going to happen soon.",
+          "Claude Mythos was previewed on April 7. Fable 5 was the guard-railed version of it.The top Chinese model on the chart is almost at the same level as Fable 5. So I would consider a more correct estimate to be 6-7 months behind.There is another problem that isn’t discussed in the article which is that western AI labs have gone super exponential in performance since September (e.g. METR curve is no longer linear on a log scale chart). We don’t yet see that curve change on the Chinese models. This makes it harder to estimate how far behind they are, because it’s hard to predict when they’ll hit that change.",
+          "It's amazing that open models keep up this closely despite the asymmetrical information dynamics working against openness (let alone the vast disparity in hardware resources).Everyone likes to talk about distillation, but rarely do people point out that closed labs have been disproportionately benefiting from (or stealing, in their own lingo) the innovations of open models. An early example is GRPO proposed in the Deepseek R1 paper that drastically reduced memory requirements and is a standard now (also the cause of a market panic back then), among many many other smaller and bigger innovations published by open labs and academic papers."
         ]
       }
     },
     {
-      "id": "50735572",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "id": "50748433",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
       "source": "Hacker News",
-      "published_at": "2026-12-02T20:28:54+00:00",
-      "summary": "Anthropic and OpenAI should release their secret internal models",
-      "score": 196,
-      "comments": 63,
-      "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+      "published_at": "2026-12-03T16:37:44+00:00",
+      "summary": "Laravel for COBOL",
+      "score": 372,
+      "comments": 118,
+      "discussion_url": "https://news.ycombinator.com/item?id=50748433",
       "extra": {
         "top_comments": [
-          "“So you should really think of these companies as RSI companies that happen to be serving users on the way. And there will come a time when the benefits of serving users are no longer necessary to continue doing RSI.”Incredibly well phrased. Of all the risks about AI I think this is most underdiscussed - massive power asymmetry between model builders and the rest of society. The dynamics here have heavy heavy feedback loops- by the time it’s a clear problem it’s far too late to prevent.",
-          "Let's go all the way and force all commercialized models to be open weights.This would drive down the market value of model weights by giving competitors and inference providers immediate access to them.Nothing would do more to \"pace the frontier of AI\" while helping to distribute power, level the playing field, and avoid regulatory capture.",
-          "I'd rather that they release the details of the architecture, like what the companies releasing Open Weight models do, and what happened with the original \"Attention is All You Need\" paper from Google. That way others can learn from it and build on top of it.It would also help when comparing/evaluating models."
+          "I can't remember ever particularly laughing about anything on HN, especially simply reading a headline, but this got me.",
+          "I started off in IT maintaining a legacy cobol system and had to modernize it. This is traumatizing but really funny too",
+          "Let’s not forget we already have COBOL on Wheelchairhttps://github.com/azac/cobol-on-wheelchair"
         ]
       }
     },
     {
-      "id": "50733552",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
+      "id": "50751083",
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "source": "Hacker News",
-      "published_at": "2026-12-02T18:38:35+00:00",
-      "summary": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "score": 122,
-      "comments": 63,
-      "discussion_url": "https://news.ycombinator.com/item?id=50733552",
+      "published_at": "2026-12-03T19:24:34+00:00",
+      "summary": "NixOS 26.11",
+      "score": 361,
+      "comments": 151,
+      "discussion_url": "https://news.ycombinator.com/item?id=50751083",
       "extra": {
         "top_comments": [
-          "A lot to take in here. One interesting random observation: The model rates Searing Blow as the worst card. The key with Searing Blow is that each upgrade gives it a larger marginal improvement than the last one. So the best strategy is generally to path towards upgrades and put them all on Searing Blow, avoiding too many dangerous elite encounters while scaling it up, and ending up with a card that can kill nearly everything short of the heart in 1 or 2 hits. Without maxing it out, Searing Blow might soak up several precious upgrades and still remain a mediocre attack (it notoriously needs _4_ upgrades to be better than Carnage+). I reckon that the winning strategy around Searing Blow is a small, steeply-sloped optimum, so a neural network is very unlikely to find it by working up a gradient. Rather, it seems to have converged on a reliably forceable strategy (exhaust, which _is_ Ironclad's most reliably good archetype) which more or less linearly gets stronger the more you invest in it. As I recall, the player with the best Watcher win streak (at least for some time) basically did this by forcing the red-blue strategy and refusing to draft anything unrelated to it.",
-          "the model aims to learn to play “ideal Spire”, an abstract version of the game where random outcomes are drawn truly at random, instead of from a seeded RNG. This is the version that players generally agree is more interesting (optimally solving “real Spire” would involve reverse engineering the seed) Is this different from how the real game works? I thought cards games had some thumbs on the scale: instead of truly random, you might get a random sort of N items, which gets shuffled after you have seen all entries. So, randomized, but you can only every encounter so much good/bad luck.Edit: reading a little further, there are indeed some weaknesses in the standard gameplay randomness, so this version is slightly different.",
-          "Slay the Spire and Slay the Spire 2 are such cool games because the .NET code is just sitting there. I play the early access beta branch of StS2 and have over 400 hours played and wanted it on the go, it took Codex Astra about one hour to get a rough port then 1.5 hours of me QA testing to get it totally playable on iPhone Duo"
+          "NixOS is, in my opinion, the most AI-ready operating system. It eliminates the fear of letting AI's wreak havoc on your system and render it unbootable, as rollbacks are built-in. Combine it with a good personal file backup system like borg and you're golden. My days of tinkering to get things to work in Linux are over, and that makes me happy.In the future I can see something like NixOS going mainstream by hiding all the scripting behind \"Advanced\" settings, and letting users control their OS using AI. I'm actually surprised I haven't seen that implemented yet, as I think it has a lot of potential.",
+          "I am genuinely sad to share this, but a life-time ago I was a Ubuntu Core Dev, on the Release Team, the SRU team, the engineering leader responsible for Cloud and Server and Debian Maintainer... I've had dozens of personal machines (both server and desktop), and supported tens of thousands servers/cloud machines and even spent time at the founders home.... Ubuntu made me the person I am today... but I'm now a Nixos User.Linux to me created a super experience, with everything feeling \"clean\" compared to Windows, without the need to reinstall every year just to have a workable machine. Somehow Ubuntu lost this in me, but Nixos has given it back. Really sad about this.",
+          "Thanks NixOS maintainers for everything you do! 9 years of NixOS for me and I can't ever see myself going back."
         ]
       }
     },
     {
-      "id": "50733624",
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "id": "50750276",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
-      "published_at": "2026-12-02T18:42:21+00:00",
-      "summary": "Zig gets improved float parser/formatter",
-      "score": 114,
-      "comments": 23,
-      "discussion_url": "https://news.ycombinator.com/item?id=50733624",
+      "published_at": "2026-12-03T18:29:02+00:00",
+      "summary": "Post-quantum key exchange in Tailscale v1.106",
+      "score": 290,
+      "comments": 48,
+      "discussion_url": "https://news.ycombinator.com/item?id=50750276",
       "extra": {
         "top_comments": [
-          "Based on Russ Cox's work. I take every opportunity I get to implore people who care about computer science and/or software engineering to read everything Russ Cox writes anywhere and everywhere, but starting on his blog is good: https://research.swtch.com/",
-          "Call software development dead however you want. It just peaces my mind knowing there’re still people hand-crafting serious software engineering",
-          "Russ Cox inspired me 10+ years ago to get into programming (and Go). I'm glad he's still making breakthroughs. If you haven't already, check out his tour of the Acme editor:https://www.youtube.com/watch?v=dP1xVpMPn8M"
+          "Interesting, I was wondering how people would handle this in protocols like WireGuard. So you're not getting quantum resistance across all the security properties provided by WireGuard's Noise handshake, but you are getting a quantum-resistant ephemeral key exchange; that exchange is theoretically MITM-vulnerable, but MITM is outside the scope of HNDL attacks.",
+          "This really feels like Y2K",
+          "for those not in enterprise and similar situations, the importance is beyond ts itself. use ts to tunnel a non-pqc ready app across non-pqc ready infra...and get protection against 'harvest now, decrypt later' while in the tunnel.still need to take care of the segments outside of the tunnel and data at rest, but above is important mitigation.(or use OpenZiti or NetBird if you need fully self-hostable or full open source)"
         ]
       }
     },
     {
-      "id": "50732761",
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "id": "50752861",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
       "source": "Hacker News",
-      "published_at": "2026-12-02T17:54:06+00:00",
-      "summary": "Subminute CI",
-      "score": 105,
-      "comments": 41,
-      "discussion_url": "https://news.ycombinator.com/item?id=50732761",
+      "published_at": "2026-12-03T21:41:18+00:00",
+      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "score": 207,
+      "comments": 137,
+      "discussion_url": "https://news.ycombinator.com/item?id=50752861",
       "extra": {
         "top_comments": [
-          "Quick shameful plug because it fits the topic very well. I'm currently building pipescan, a tool to gather insight about your CI pipelines and visualize the data. The goal is to easily identify the jobs/step that yield the most potential for improvements.It's currently in beta and only supports Github Actions, but I'm actively working on supporting other CI systems such as Gitlab CI, Jenkins, etc.Have a look at the demo and feel free to give a try with your repo.Site: https://pipescan.shipit.dev/ Demo: https://pipescan.shipit.dev/demo",
-          "I'm surprised they measure the median time. It would be a very bad CI setup if 60% of runs were taking one second and 40% were taking one hour.",
-          "One other approach I’ll throw in the mix too: Using git trailers to avoid repeated work. https://jonathannen.com/abusing-git-trailers/"
+          "What class of user is this dialog a problem for? People who already know how the Mac security model works can click past it. But people who don't already know the power that is granted to apps with full disk access or screen control, who may be used to the iPhone security model, definitely need to understand what trust they are putting in an app if they grant these permissions. Users should have this information so they can weigh the risk themselves. I don't think it's at all obvious to a typical Mac user that giving full filesystem access will give access to their Messages, for example.There have been plenty of mobile apps that advertise a certain functionality and then abuse their permissions to track users or worse. Mac has historically been way better off than Windows in terms of malware for the platform, but that may not always be true. Agent coding is wonderful, but it also lowers the barrier for creating deceptive apps and malware for systems that aren't as popular as Windows.",
+          "I've seen so much discourse online about these warning/scare screens. I really don't understand what the big deal is with these. They accurately depict what an app can do. After some close calls with Muse doing stuff it really shouldn't even with access to just my calendar (like almost cancelling flights somehow), I think people that aren't tech savvy should be informed about the actual risks programs asking for these permissions pose. It's not like they make you take a test and wait 24 hours before enabling these permissions; if you want to give access, you are still free to do so.",
+          "> Take a look at the last point. It says that “Full Disk Access” allows the app to take actions on websites you’re signed in to. What?!Is this wrong? It seems correct to me.> If that was the intention, they should clearly state that this is a potential risk, not something that the user grants by giving the permission.But it is, implicitly.This permission dialog exists because of AI agents (like Muse) scaring the shit out of people by referring to the contents of their messages in chat. Apple fielded massively more extra support requests from users about this.It's fully justified. Agent apps taking full disk control are terrifying."
         ]
       }
     },
     {
-      "id": "50731215",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "id": "50751970",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "source": "Hacker News",
-      "published_at": "2026-12-02T16:20:23+00:00",
-      "summary": "Finding faster quantum algorithms with agents and formal verification",
-      "score": 78,
-      "comments": 18,
-      "discussion_url": "https://news.ycombinator.com/item?id=50731215",
+      "published_at": "2026-12-03T20:30:54+00:00",
+      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "score": 171,
+      "comments": 38,
+      "discussion_url": "https://news.ycombinator.com/item?id=50751970",
       "extra": {
         "top_comments": [
-          "Love quantum computing being used for what Feynman intended.",
-          "How important will quantum computers be if we get to superintelligence on conventional computers before quantum computers are large and reliable enough? People always tout fusion and drug discovery as possible applications of quantum computing, but based on the trajectory of AI progress vs physical quantum computer progress, it seems like AI might just run away with it."
+          "RAM offloading pushed to the max via a 500G of ram? It's cool sure, but would be cool to see some serious optimizations to NVMe offloading. It is much more likely scenario IMO.A more traditional setup i am running since a few weeks ago deepseek 4.1 at around 300 tok/s with this. Exceptional stuff for medium sized teams. https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rt...",
+          "A full 748B model running unmodified on a single 4090 is a genuinely impressive result",
+          "I have a 32-core Epyc and 512GB DDR4 RAM, with two 3090's and two 4090's using a quantized deepseek 4.1 flash with project mayaI'm only getting 40 Tok/s decodevery interested in trying their inference engine"
         ]
       }
     }
