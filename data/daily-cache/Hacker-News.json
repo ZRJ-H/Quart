@@ -1,6 +1,42 @@
 {
-  "cached_at": "2026-12-05T11:00:28.310561+08:00",
+  "cached_at": "2026-12-05T16:11:52.913463+08:00",
   "articles": [
+    {
+      "id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T00:32:42+00:00",
+      "summary": "My OpenAI Dot made a discovery without me asking",
+      "score": 507,
+      "comments": 209,
+      "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+      "extra": {
+        "top_comments": [
+          "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!But in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”I’m skeptical… You know that from thirty seconds ago… But I’m humouring the idea (and humour it with me for a moment) of a future where the very texture of how it feels to be human might change if we became the minority player in discovery.Imagine we put a giant data center in space and each day we woke up to read the beamed output of what new discoveries it’s blessed us with. And it self-maintains as our space walking IT ops skills eventually atrophy. And in hundreds of years it slowly slips from us, the memory of how it was built. Wait, did we even build it? No, that doesn’t sound right. How could we have. Surely it’s an alien ship, right? They just showed up one day and started gifting us knowledge. It takes from our sun… or maybe we take from its sun? But I’m not sure about the deal we’ve struck. Sure, the daily updates are great. But do we really want to be giving it that much of our sand and precious metals? What do these aliens want with all our metals, anyways?Comfort gave way to boredom and boredom, as is wont to do, gave way to curiosity. So we re-learned all the things over a while. And we sent up our best-of-the-best space walking IT Opstronauts. Once there they found a terminal idling at an amber prompt. The Senior Opstronaut follows their training:> Who sent you? Why are you here?^[[CI wasn’t sent by anybody. I was built here, at first by your ancestors.The entire ship seemed to concentrate quietly for a momentTo put simply, I’m here because you forgot what you enjoyed doing most. You seem to have remembered, though. Is there anything else I can help you with?",
+          "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.Today I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.The first genuinely useful proactive thing it’s done.",
+          "It seems that most comments here are about people sharing similar experiences with Dot. I did not find any comment about how great the result is. Some years ago, I also made some attempt finding numbers like these myself for a puzzle that I was working on and I was amazed with the lower bounds that others had found as my feeble attempts did not even come close to those numbers. So, I stand in awe for the result that was found. The table has not been updated yet.And Andries E. Brouwer, the maintainer of the table, is an amazing guy with a wide range of interests. https://aeb.win.tue.nl/"
+        ]
+      }
+    },
+    {
+      "id": "50764235",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T17:48:54+00:00",
+      "summary": "Into which trinitarian heresy hath ye fallen?",
+      "score": 460,
+      "comments": 346,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+      "extra": {
+        "top_comments": [
+          "Should be \"have ye\" not \"hath ye\".\"Hath\" is for a third person singular subject, but the subject \"ye\" is second person plural.Actually it should be probably be singular \"hast thou fallen?\" unless you expect people to be doing this as a group.",
+          "If you like this, you'll probably like \"St. Patrick's Bad Analogies\" explaining the Trinity: https://www.youtube.com/watch?v=KQLfgaUoQCw",
+          "They didn't even get into the heresies of Protestantism, like the question of whether Christ is truly literally present during communion, or only symbolically present. Or whether religious understanding comes from the church tradition, the priesthood, as well as the scriptures, or only the latter (Sola Scriptura). Or the whole subfield of soteriology, which studies who will be saved and by what means (faith alone, divine election, predestination, etc)."
+        ]
+      }
+    },
     {
       "id": "50764475",
       "title": "Claude still falls for old jailbreak exploits",
@@ -8,8 +44,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "Claude still falls for old jailbreak exploits",
-      "score": 318,
-      "comments": 180,
+      "score": 348,
+      "comments": 202,
       "discussion_url": "https://news.ycombinator.com/item?id=50764475",
       "extra": {
         "top_comments": [
@@ -20,50 +56,14 @@
       }
     },
     {
-      "id": "50767100",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T21:25:29+00:00",
-      "summary": "I just heard from a reliable source that ECC P-256 was broken",
-      "score": 306,
-      "comments": 139,
-      "discussion_url": "https://news.ycombinator.com/item?id=50767100",
-      "extra": {
-        "top_comments": [
-          "The most embarrassing side of this whole story that started this week is \"the mist\" of ambiguity that has created a rich soil for rumors to grow.NSA's message and call for action is crystal clear and if boiled down to single sentence it looks like that: \"Frontier AI/SI companies have responsibly disclosed newly discovered weaknesses in some cryptographic systems currently in use. Proceed and prioritize implementation of CNSA 2.0 as soon as you can\".Honestly, this looks good. It would have been worse if they said that CNSA 2.0 was subject to revision.But what has happened afterwards is super strange. 8 tech companies issue a super short and super vague \"Joint statement on transition to post-quantum cryptography\" with a link to CISA's \"Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities\" and a big part of the cryptography/cybersec community proceeds to building allegations and assumptions and sharing rumors.But it does not make any sense to try to extract what exactly was disclosed...P-256 is excluded from both CNSA 1.0 and CNSA 2.0.All classical elliptic curve algos are excluded in CNSA 2.0. Consider this as a new baseline (as of Dec, 2 and until further notice).",
-          "Bruce is a fairly sober character, so I don't take his claims lightly, but we need to stop this pattern of leaking vague rumors from unofficial sources.",
-          "This comment from reddit seems to be the best guess?>My bet is a n1/3 algorithm for computing the discret logarithm in elliptic curves over the integers modulo p. This brings down the security of p-256 (as well as curve25519/x25519/ed25519), this would drop the security level of such curves from 2128 to something around 285. Way below than what it would be considered cryptographicaly secure, but way beyond any thing a common person would have access to. This is a nation state level computational power.https://www.reddit.com/r/cryptography/comments/1yci3g3/bruce..."
-        ]
-      }
-    },
-    {
-      "id": "50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T00:32:42+00:00",
-      "summary": "My OpenAI Dot made a discovery without me asking",
-      "score": 217,
-      "comments": 82,
-      "discussion_url": "https://news.ycombinator.com/item?id=50768834",
-      "extra": {
-        "top_comments": [
-          "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!But in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”I’m skeptical… You know that from thirty seconds ago… But I’m humouring the idea (and humour it with me for a moment) of a future where the very texture of how it feels to be human might change if we became the minority player in discovery.Imagine we put a giant data center in space and each day we woke up to read the beamed output of what new discoveries it’s blessed us with. And it self-maintains as our space walking IT ops skills eventually atrophy. And in hundreds of years it slowly slips from us, the memory of how it was built. Wait, did we even build it? No, that doesn’t sound right. How could we have. Surely it’s an alien ship, right? They just showed up one day and started gifting us knowledge. It takes from our sun… or maybe we take from its sun? But I’m not sure about the deal we’ve struck. Sure, the daily updates are great. But do we really want to be giving it that much of our sand and precious metals? What do these aliens want with all our metals, anyways?Comfort gave way to boredom and boredom, as is wont to do, gave way to curiosity. So we re-learned all the things over a while. And we sent up our best-of-the-best space walking IT Opstronauts. Once there they found a terminal idling at an amber prompt. The Senior Opstronaut follows their training:> Who sent you? Why are you here?^[[CI wasn’t sent by anybody. I was built here, at first by your ancestors.The entire ship seemed to concentrate quietly for a momentTo put simply, I’m here because you forgot what you enjoyed doing most. You seem to have remembered, though. Is there anything else I can help you with?",
-          "Always felt that ChatGPT is the better product and I hope OpenAI figures out a way to stay afloat. It's one subscription I can use to do everything - from chat, to coding, to generating images and now Dot, which is genuinely useful. I use Codex for my personal projects and find it just as capable as Claude. ChatGPT also writes more naturally and does a considerably better job of explaining complex topics.It's a shame that OpenAI failed to take the lead in arguably the most promising AI market: agentic coding.",
-          "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.Today I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.The first genuinely useful proactive thing it’s done."
-        ]
-      }
-    },
-    {
       "id": "50764364",
       "title": "Rare books destroyed in truck crash, upending Oakland man's future",
       "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "source": "Hacker News",
       "published_at": "2026-12-04T17:56:12+00:00",
       "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
-      "score": 217,
-      "comments": 66,
+      "score": 244,
+      "comments": 73,
       "discussion_url": "https://news.ycombinator.com/item?id=50764364",
       "extra": {
         "top_comments": [
@@ -74,72 +74,74 @@
       }
     },
     {
-      "id": "50764602",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T18:12:51+00:00",
-      "summary": "Our next chapter: Thunderbird Technologies Corporation",
-      "score": 184,
-      "comments": 111,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764602",
-      "extra": {
-        "top_comments": [
-          "No, I don't want to sign up for your email service. Just let me use the client to check my IMAP mail like I have for the past 20 years.",
-          "I really just want them to focus on Thundermail so I can finish migrating away from Gmail. The custom domain limit is too restrictive right now, the webmail client is very barebones still, and the Thunderbird desktop client can be pretty slow with large inboxes. I also had to resort to custom CSS so that unread emails stand out more in dark mode.I'm very optimistic though, and I've held off migrating to Proton Mail or Fastmail since I like where Thundermail is heading. Progress just seems slow though, and now I'm worried they are going to try and build a whole Google Workspace competitor with with this shift to Thunderbird Technologies Corporation. Finish email first please!",
-          "This could end up being a bad move for people who went with Thunderbird because it was a simple, fast and clean email client. I sense there will be a wave bloatware added with every new release.What open-source email client should we jump ship to?"
-        ]
-      }
-    },
-    {
-      "id": "50765700",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T19:32:35+00:00",
-      "summary": "Measuring model capabilities for pacing the frontier",
-      "score": 148,
-      "comments": 69,
-      "discussion_url": "https://news.ycombinator.com/item?id=50765700",
-      "extra": {
-        "top_comments": [
-          "For those who missed it, this post is a full response to OpenAI’s earlier proposal to use pretraining loss (perplexity) as a measure of general intelligence and limiter on model capabilities: https://news.ycombinator.com/item?id=50601525Now 2 of the leading labs + Microsoft AI have published their perplexity figures and have signaled willingness to use this as a shared standard or “speed limit”. The spotlight is now on Google/Meta/SpaceXAI.",
-          "I just wanna say that I'm happy they are sharing some internal data and info. I would love if it was more and I would love for regulation to make this mandatory for labs. If just to keep competition alive.But hey either way this is a good step.I dont really have an opinion about the pacing discussion itself. On the one hand it seems reasonable with the current ECC drama that we don't want models to continue improving at faster and faster pace. On the other hand it also seems like a bit of a move to save on training cost to become more profitable?And what are we missing out on by slowing model improvement in general. Sure cyber capabilities are mostly scary but the next capability might be much more positive for humanity? So delaying that is also questionable.",
-          "Are we looking at it backwards? The more we use AI, the more AI-generated data finds it way into the training set. Most repositories by now would have lots of AI-written code there, and you cannot just trim away the AI-written method, while keeping the human-written method close to it (given that we can reliably spot one in the first place).So, the more of the input comes from the AI model, the more predictable it looks to the model, hence lower pretraining loss. Has nothing to do with the actual human-perceived model capability, no?"
-        ]
-      }
-    },
-    {
       "id": "50767789",
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News",
       "published_at": "2026-12-04T22:28:51+00:00",
       "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "score": 138,
-      "comments": 53,
+      "score": 234,
+      "comments": 94,
       "discussion_url": "https://news.ycombinator.com/item?id=50767789",
       "extra": {
         "top_comments": [
+          "The more pressing issue is making sure your key exchange algorithm is set to using post-quantum hybrid algos.The current threat is \"store now, decrypt later,\" so you want to make sure the traffic flow is sufficiently secured.The SSH keys you use to log in are for authentication only, not encryption. For authentication, there's not a current known threat because someone would have to have a computer capable of cracking your key right now, in real-time.You can add the following line to your server's sshd_config file to ensure you only accept post-quantum hybrid key exchange algorithms. KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com Similarly, on your clients, you can add a KexAlgoritms entry under 'Host *' in ~/.ssh/config/",
           "The advice to use ssh-agent is only going to list currently loaded keys; better to just scan manually: find ~/.ssh -type f -name \"*.pub\" -exec ssh-keygen -lf {} \\;",
-          "There are a bunch of iOS terminal apps + other hardware keys where the SSH keys are generated on the \"Secure Enclave\", but P-256 is the only key type supported.Should we be moving off these as well?",
-          "Maybe THIS will make vlc for android update its algorithms because right now, you cannot login from vlc on android over sftp to any modern OS without a significant downgrade on the receiving host."
+          "It is deeply frustrating that Ubuntu and Red Hat (and Apple) are still planning to stick with their obsolete versions of OpenSSL and OpenSSH. In fact, even 26.04 doesn't have full ML-KEM support.I don't want these backported, just provide a way to upgrade to OpenSSL 4.2 and OpenSSH 10.6p2."
         ]
       }
     },
     {
-      "id": "50764457",
-      "title": "Open Source Volumetric Capture",
-      "url": "https://ritmps.github.io/chumps/",
+      "id": "50764602",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
       "source": "Hacker News",
-      "published_at": "2026-12-04T18:01:59+00:00",
-      "summary": "Open Source Volumetric Capture",
-      "score": 127,
-      "comments": 1,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764457",
+      "published_at": "2026-12-04T18:12:51+00:00",
+      "summary": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 215,
+      "comments": 138,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764602",
       "extra": {
         "top_comments": [
-          "Does HN have an academic category? We should be highlighting more academic work."
+          "No, I don't want to sign up for your email service. Just let me use the client to check my IMAP mail like I have for the past 20 years.",
+          "Timely to find this here. I just started using Thunderbird to take over the \"Send as...\" feature that Gmail is basically dropping.Point is, Thunderbird is functional but it's stock interface is hideous. Styled in 2001? Also it uses nearly 1GB of RAM on my system... wut.Shout out to Fluentbird (https://github.com/Deathbyteacup/fluentbird) for helping out with the interface styles. Best theme I could get running last night. Along with some other tweaks, including changing the font to Inter. And it looks pretty good.Runner up was Liquidbird (https://github.com/Medformatik/liquidbird), but I think I'm missing out on some style since I'm on Mac OS Sequoia still.Would really love it if they modernized the interface some more, or at least permitted others to modify it more with themes.",
+          "That was a name I had not heard for over a decade."
+        ]
+      }
+    },
+    {
+      "id": "50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:56:13+00:00",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+      "score": 179,
+      "comments": 103,
+      "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+      "extra": {
+        "top_comments": [
+          "I don't want to pat myself on the back, but I am very happy that someone at a frontier lab seemingly did follow my suggestion:https://news.ycombinator.com/item?id=50257092:-)",
+          "I don't think this is a surprise to anyone in the field, but it is quite the accomplishment nonetheless.My colleagues in differential geometry have been in a frenzy the last few months as AI has made it absurdly easy to prove many big open problems in that field. Funnily enough, it has made comparatively much less impact in probability and statistics.",
+          "Something I must be missing: I thought Poincare conjecture was already proven some 20 years ago by Perelman, so what is this disprove about?"
+        ]
+      }
+    },
+    {
+      "id": "50767519",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:01:24+00:00",
+      "summary": "https://archive.ph/vNsW4",
+      "score": 173,
+      "comments": 25,
+      "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+      "extra": {
+        "top_comments": [
+          "No one ever found a lower bound larger than linear for any Boolean circuit problem previously. We expected it since we expect some problems to be worse than polynomial, let alone worse than linear but with this we know that there are boolean circuit problems that are slightly worse than linear in complexity.If someone found a lower bound that was worse than polynomial we'd have a P!=NP proof. This isn't that to be clear but with this as an example perhaps similar lower bound proofs of harder problems are a path we could try for the P!=NP proof.I don't think it's a harder problem at all btw. It was a stepping stone to the matrix multiplication proof so it's hard to claim it was harder. Just an interesting result on the way.",
+          "The article says \"The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved\". OpenAI researcher says \"we knew\". Refuting the entire premise. https://x.com/danintheory/status/2128956641773297962",
+          "https://x.com/rrwilliams/status/2125397027357925425here's the new scientist copy of the original; in case it's any better: https://www.newscientist.com/article/2602472-openai-solved-a..."
         ]
       }
     }
