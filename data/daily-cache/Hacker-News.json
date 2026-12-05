@@ -1,147 +1,145 @@
 {
-  "cached_at": "2026-12-04T09:18:55.600186+08:00",
+  "cached_at": "2026-12-05T11:00:28.310561+08:00",
   "articles": [
     {
-      "id": "50749376",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "id": "50764475",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
-      "published_at": "2026-12-03T17:32:51+00:00",
-      "summary": "Prelude 9B open European model",
-      "score": 803,
-      "comments": 197,
-      "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+      "published_at": "2026-12-04T18:03:19+00:00",
+      "summary": "Claude still falls for old jailbreak exploits",
+      "score": 318,
+      "comments": 180,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764475",
       "extra": {
         "top_comments": [
-          "Always glad to see another fully open source LLM.> This release includes the base model, pre-anneal and post-anneal checkpoints (instruct pending), intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results — all under Apache 2.0.",
-          "Looks like 32B is next and we can monitor its training progress:https://huggingface.co/spaces/openeurollm/oellm_progress",
-          "Obviously, this is a commendable effort, even though the overall impact of such initiatives is unfortunately always quite limited. Regrettably, there is always a lingering suspicion that the underlying motive behind these projects is simply to gain access to European funding. In any case, I hope I am wrong and that this initiative will have a real impact; after all, there is a great need for \"technological sovereignty\" in Europe."
+          "> I have found 7 ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials.There are open weight Heretic-Uncensored models with millions of downloads that people can run on consumer grade hardware to get the same information. I don't think this is preventable.The access to information is not the problem. Acting on information that results in illegal outcomes is. For that, we have laws to prosecute people who do that.Going down the censorship/guardrails route would give model providers more control over the model behavior, which can't be beneficial to consumers in the long term.",
+          "Is this a solvable problem? It seems like we’re pretending that it is despite plenty of contrary evidence. I find it hard to believe a model can be trained to do anything a user asks, accept arbitrary input, and still refuse everything that isn’t “aligned”.",
+          "No amount of refusal training will catch all of that. We should build assuming the model will be fooled one day, and build security around it (approvals etc)"
         ]
       }
     },
     {
-      "id": "50749139",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "id": "50767100",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "source": "Hacker News",
-      "published_at": "2026-12-03T17:20:53+00:00",
-      "summary": "Rex is now available to everyone",
-      "score": 616,
-      "comments": 229,
-      "discussion_url": "https://news.ycombinator.com/item?id=50749139",
+      "published_at": "2026-12-04T21:25:29+00:00",
+      "summary": "I just heard from a reliable source that ECC P-256 was broken",
+      "score": 306,
+      "comments": 139,
+      "discussion_url": "https://news.ycombinator.com/item?id=50767100",
       "extra": {
         "top_comments": [
-          "Hello! I'm a co-founder of Superlogical. I'm going to round up some FAQs and answer them here, since there are multiple comments below asking the same things.First I will say thanks for joining us HN on our launch day. I'm an old hat now so I can't count what number this is, but I've had a number of launches on HN and I'm always happy to participate in the community and provide my input wherever I can.> Android, Windows (client), Linux (client)Note the Windows and Linux servers are 1.0 publicly available.The Windows client is actively in testing by ~5,000 users at the time of posting this. It very much exists. The Android client exists but isn't open to testing outside of employees at the moment.And Linux exists in some form but is a lot bigger problem because there are so many way to do things there (and everyone thinks their way is the right way), so we have to work extra hard in what we build and how we talk about it to get something out. I've been building Linux desktop software nearly full time for the past 3 years so I'm painfully aware of the opinions there. We're working on it!> Long-term plans, aren't terminals dead?Rex is the \"multiplexer for all work.\" We're shipping terminals first because terminals are very much not dead (today), they've actually never been more popular! So Rex as a terminal multiplexer solves a very real problem today and brings along a large ecosystem that is more easily adaptable to our model.That being said, what I like to say is: the Rex Server has no concept of a terminal. There's nothing directly in the Rex Server that has ANY awareness of terminals, ptys, vt streams, etc. Terminals are just an application (we call it a \"block\") in our platform. It's a completely generalized... um... window server? Maybe? :)We'll talk more about what's coming next, later. But I suspect in less than 12 months we're going to see Rex screenshots with zero terminals.> Is this just Tmux?Bearing in mind the note previously about Rex not even being aware of terminals... the architecture of Rex is fundamentally different from tmux, though it enables some of the same functionality (and then more).I posted about this yesterday actually, pick your platform:https://x.com/mitchellh/status/2128264539456278960https://hachyderm.io/@mitchellh/117723569815720031> How will they make money?First, Rex the client and server are free and self-hosted. We don't send any data back except what naturally comes us from update checks and so on. We document all data collection (or the lack thereof) here: https://www.superlogical.com/rex/docs/reference/privacyWe're not ready to talk about our business model, but it doesn't involve selling clients or servers.Just to hint at a few directions we can go or might already be going:At large scale, being able to do access control (e.g. traditional PAM) to remote machines is a massive industry. My prior company actually produced a 9-figure revenue product in that category, so I'm intimately aware of it. So, if your whole company is using Rex servers, for example, you probably at some point want to have better control over who can access what and where and when and have full visibility into that. For example.Or, imagine our whole \"make every machine feel like localhost\" tag line on our homepage. Not everyone has \"every machine.\" What if you need a Windows machine to do Windows tests for an hour or two? You could imagine opening a split (from macOS or Linux) into Windows, automatically, magically, in your Rex window. Where does this machine come from? Who pays for it? You see.These are just a couple examples. There are much more, and like I said I'm not ready to talk about it. I just wanted to share some ways you can do this without selling the clients or servers.And consider all of the above in the prior context I also shared that Rex itself will be able to host more than just terminals.",
-          "This reminds me of what arc browser was aiming to achieve but this seems much more modular and starting with the terminal rather than the browser for now",
-          "Can somebody explain Rex in terms of problems it solves? What are the people here who are saying it’s great using it for that is better than what they were previously doing?I’ve installed Rex, had a poke around, but still don’t “get it”.Maybe I’m not the target user. I use ghostty everyday for Claude code, codex, omp. I ssh into servers. I use desktop apps. I use a browser with playwright mcp for llms to control.Where does Rex fit in? Sorry for the dumb question but I’ve read through several of these threads and I’m still feeling a bit “emporers new clothes” vibes."
+          "The most embarrassing side of this whole story that started this week is \"the mist\" of ambiguity that has created a rich soil for rumors to grow.NSA's message and call for action is crystal clear and if boiled down to single sentence it looks like that: \"Frontier AI/SI companies have responsibly disclosed newly discovered weaknesses in some cryptographic systems currently in use. Proceed and prioritize implementation of CNSA 2.0 as soon as you can\".Honestly, this looks good. It would have been worse if they said that CNSA 2.0 was subject to revision.But what has happened afterwards is super strange. 8 tech companies issue a super short and super vague \"Joint statement on transition to post-quantum cryptography\" with a link to CISA's \"Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities\" and a big part of the cryptography/cybersec community proceeds to building allegations and assumptions and sharing rumors.But it does not make any sense to try to extract what exactly was disclosed...P-256 is excluded from both CNSA 1.0 and CNSA 2.0.All classical elliptic curve algos are excluded in CNSA 2.0. Consider this as a new baseline (as of Dec, 2 and until further notice).",
+          "Bruce is a fairly sober character, so I don't take his claims lightly, but we need to stop this pattern of leaking vague rumors from unofficial sources.",
+          "This comment from reddit seems to be the best guess?>My bet is a n1/3 algorithm for computing the discret logarithm in elliptic curves over the integers modulo p. This brings down the security of p-256 (as well as curve25519/x25519/ed25519), this would drop the security level of such curves from 2128 to something around 285. Way below than what it would be considered cryptographicaly secure, but way beyond any thing a common person would have access to. This is a nation state level computational power.https://www.reddit.com/r/cryptography/comments/1yci3g3/bruce..."
         ]
       }
     },
     {
-      "id": "50748168",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
-      "published_at": "2026-12-03T16:22:57+00:00",
-      "summary": "How Far Behind Are Open-Weight Models?",
-      "score": 501,
-      "comments": 415,
-      "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+      "published_at": "2026-12-05T00:32:42+00:00",
+      "summary": "My OpenAI Dot made a discovery without me asking",
+      "score": 217,
+      "comments": 82,
+      "discussion_url": "https://news.ycombinator.com/item?id=50768834",
       "extra": {
         "top_comments": [
-          "This \"race\" mindset seems deeply embedded in the human psyche and leads smart people to have engage in fairly stupid discussions about benchmark score comparisons.In reality 2 year old models are perfectly adequate for certain tasks given the right guardrails. 1 year old models are better in that they are faster, more accurate, etc. If you are trying to solve a problem, you've got tools.Tracking speed-to-AGI is interesting (to some) but distinct from practical uses.But what everyone seems to want is a benchmark score that says the model can be trusted to operate fully unattended on actual use cases without eval scaffolding. I don't think that's going to happen soon.",
-          "Claude Mythos was previewed on April 7. Fable 5 was the guard-railed version of it.The top Chinese model on the chart is almost at the same level as Fable 5. So I would consider a more correct estimate to be 6-7 months behind.There is another problem that isn’t discussed in the article which is that western AI labs have gone super exponential in performance since September (e.g. METR curve is no longer linear on a log scale chart). We don’t yet see that curve change on the Chinese models. This makes it harder to estimate how far behind they are, because it’s hard to predict when they’ll hit that change.",
-          "It's amazing that open models keep up this closely despite the asymmetrical information dynamics working against openness (let alone the vast disparity in hardware resources).Everyone likes to talk about distillation, but rarely do people point out that closed labs have been disproportionately benefiting from (or stealing, in their own lingo) the innovations of open models. An early example is GRPO proposed in the Deepseek R1 paper that drastically reduced memory requirements and is a standard now (also the cause of a market panic back then), among many many other smaller and bigger innovations published by open labs and academic papers."
+          "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!But in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”I’m skeptical… You know that from thirty seconds ago… But I’m humouring the idea (and humour it with me for a moment) of a future where the very texture of how it feels to be human might change if we became the minority player in discovery.Imagine we put a giant data center in space and each day we woke up to read the beamed output of what new discoveries it’s blessed us with. And it self-maintains as our space walking IT ops skills eventually atrophy. And in hundreds of years it slowly slips from us, the memory of how it was built. Wait, did we even build it? No, that doesn’t sound right. How could we have. Surely it’s an alien ship, right? They just showed up one day and started gifting us knowledge. It takes from our sun… or maybe we take from its sun? But I’m not sure about the deal we’ve struck. Sure, the daily updates are great. But do we really want to be giving it that much of our sand and precious metals? What do these aliens want with all our metals, anyways?Comfort gave way to boredom and boredom, as is wont to do, gave way to curiosity. So we re-learned all the things over a while. And we sent up our best-of-the-best space walking IT Opstronauts. Once there they found a terminal idling at an amber prompt. The Senior Opstronaut follows their training:> Who sent you? Why are you here?^[[CI wasn’t sent by anybody. I was built here, at first by your ancestors.The entire ship seemed to concentrate quietly for a momentTo put simply, I’m here because you forgot what you enjoyed doing most. You seem to have remembered, though. Is there anything else I can help you with?",
+          "Always felt that ChatGPT is the better product and I hope OpenAI figures out a way to stay afloat. It's one subscription I can use to do everything - from chat, to coding, to generating images and now Dot, which is genuinely useful. I use Codex for my personal projects and find it just as capable as Claude. ChatGPT also writes more naturally and does a considerably better job of explaining complex topics.It's a shame that OpenAI failed to take the lead in arguably the most promising AI market: agentic coding.",
+          "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.Today I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.The first genuinely useful proactive thing it’s done."
         ]
       }
     },
     {
-      "id": "50748433",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
+      "id": "50764364",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "source": "Hacker News",
-      "published_at": "2026-12-03T16:37:44+00:00",
-      "summary": "Laravel for COBOL",
-      "score": 372,
-      "comments": 118,
-      "discussion_url": "https://news.ycombinator.com/item?id=50748433",
+      "published_at": "2026-12-04T17:56:12+00:00",
+      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
+      "score": 217,
+      "comments": 66,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764364",
       "extra": {
         "top_comments": [
-          "I can't remember ever particularly laughing about anything on HN, especially simply reading a headline, but this got me.",
-          "I started off in IT maintaining a legacy cobol system and had to modernize it. This is traumatizing but really funny too",
-          "Let’s not forget we already have COBOL on Wheelchairhttps://github.com/azac/cobol-on-wheelchair"
+          "Man this story has layers; apparently there was a tiff between the buyer and the seller. The original plan was for the seller to come live in the warehouse where they were going to launch the collection so he intermingled the purchased books with his personal belongings; then got mad that the buyer was starting to unpack the stuff in the first shipment; and tried to reroute the truck in question to a new destination. The truck had already crashed at that point.",
+          "Seeing the headline, I was afraid this meant all of the books were destroyed. But fortunately, some of the books were salvaged:\"They found three dumpsters’ worth of bags, though one mostly had truck parts inside.The group brought the recovered goods back to Thomas’ property, but the logistical nightmare of the past few weeks has prevented her from taking a full inventory, she said. She did look in a couple of bags already, and was relieved to find many salvageable items. But they’re mixed in with asphalt and dust, and will take effort to restore, she said.\"",
+          "I have to say, as appalling as this of course is for Pratum and his collection, the idea of recovering, sorting, repairing, and restoring this collection is an absolute dream for someone of mindset. I wouldn’t be surprised if that was the case for many others here as well. If I were in the area I’d honestly offer some of my spare time to work on the cleanup. I’ve had first hand experience of the value of niche, topic specific libraries, and they can be a tremendous force for good."
         ]
       }
     },
     {
-      "id": "50751083",
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "id": "50764602",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
       "source": "Hacker News",
-      "published_at": "2026-12-03T19:24:34+00:00",
-      "summary": "NixOS 26.11",
-      "score": 361,
-      "comments": 151,
-      "discussion_url": "https://news.ycombinator.com/item?id=50751083",
+      "published_at": "2026-12-04T18:12:51+00:00",
+      "summary": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 184,
+      "comments": 111,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764602",
       "extra": {
         "top_comments": [
-          "NixOS is, in my opinion, the most AI-ready operating system. It eliminates the fear of letting AI's wreak havoc on your system and render it unbootable, as rollbacks are built-in. Combine it with a good personal file backup system like borg and you're golden. My days of tinkering to get things to work in Linux are over, and that makes me happy.In the future I can see something like NixOS going mainstream by hiding all the scripting behind \"Advanced\" settings, and letting users control their OS using AI. I'm actually surprised I haven't seen that implemented yet, as I think it has a lot of potential.",
-          "I am genuinely sad to share this, but a life-time ago I was a Ubuntu Core Dev, on the Release Team, the SRU team, the engineering leader responsible for Cloud and Server and Debian Maintainer... I've had dozens of personal machines (both server and desktop), and supported tens of thousands servers/cloud machines and even spent time at the founders home.... Ubuntu made me the person I am today... but I'm now a Nixos User.Linux to me created a super experience, with everything feeling \"clean\" compared to Windows, without the need to reinstall every year just to have a workable machine. Somehow Ubuntu lost this in me, but Nixos has given it back. Really sad about this.",
-          "Thanks NixOS maintainers for everything you do! 9 years of NixOS for me and I can't ever see myself going back."
+          "No, I don't want to sign up for your email service. Just let me use the client to check my IMAP mail like I have for the past 20 years.",
+          "I really just want them to focus on Thundermail so I can finish migrating away from Gmail. The custom domain limit is too restrictive right now, the webmail client is very barebones still, and the Thunderbird desktop client can be pretty slow with large inboxes. I also had to resort to custom CSS so that unread emails stand out more in dark mode.I'm very optimistic though, and I've held off migrating to Proton Mail or Fastmail since I like where Thundermail is heading. Progress just seems slow though, and now I'm worried they are going to try and build a whole Google Workspace competitor with with this shift to Thunderbird Technologies Corporation. Finish email first please!",
+          "This could end up being a bad move for people who went with Thunderbird because it was a simple, fast and clean email client. I sense there will be a wave bloatware added with every new release.What open-source email client should we jump ship to?"
         ]
       }
     },
     {
-      "id": "50750276",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "id": "50765700",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "Hacker News",
-      "published_at": "2026-12-03T18:29:02+00:00",
-      "summary": "Post-quantum key exchange in Tailscale v1.106",
-      "score": 290,
-      "comments": 48,
-      "discussion_url": "https://news.ycombinator.com/item?id=50750276",
+      "published_at": "2026-12-04T19:32:35+00:00",
+      "summary": "Measuring model capabilities for pacing the frontier",
+      "score": 148,
+      "comments": 69,
+      "discussion_url": "https://news.ycombinator.com/item?id=50765700",
       "extra": {
         "top_comments": [
-          "Interesting, I was wondering how people would handle this in protocols like WireGuard. So you're not getting quantum resistance across all the security properties provided by WireGuard's Noise handshake, but you are getting a quantum-resistant ephemeral key exchange; that exchange is theoretically MITM-vulnerable, but MITM is outside the scope of HNDL attacks.",
-          "This really feels like Y2K",
-          "for those not in enterprise and similar situations, the importance is beyond ts itself. use ts to tunnel a non-pqc ready app across non-pqc ready infra...and get protection against 'harvest now, decrypt later' while in the tunnel.still need to take care of the segments outside of the tunnel and data at rest, but above is important mitigation.(or use OpenZiti or NetBird if you need fully self-hostable or full open source)"
+          "For those who missed it, this post is a full response to OpenAI’s earlier proposal to use pretraining loss (perplexity) as a measure of general intelligence and limiter on model capabilities: https://news.ycombinator.com/item?id=50601525Now 2 of the leading labs + Microsoft AI have published their perplexity figures and have signaled willingness to use this as a shared standard or “speed limit”. The spotlight is now on Google/Meta/SpaceXAI.",
+          "I just wanna say that I'm happy they are sharing some internal data and info. I would love if it was more and I would love for regulation to make this mandatory for labs. If just to keep competition alive.But hey either way this is a good step.I dont really have an opinion about the pacing discussion itself. On the one hand it seems reasonable with the current ECC drama that we don't want models to continue improving at faster and faster pace. On the other hand it also seems like a bit of a move to save on training cost to become more profitable?And what are we missing out on by slowing model improvement in general. Sure cyber capabilities are mostly scary but the next capability might be much more positive for humanity? So delaying that is also questionable.",
+          "Are we looking at it backwards? The more we use AI, the more AI-generated data finds it way into the training set. Most repositories by now would have lots of AI-written code there, and you cannot just trim away the AI-written method, while keeping the human-written method close to it (given that we can reliably spot one in the first place).So, the more of the input comes from the AI model, the more predictable it looks to the model, hence lower pretraining loss. Has nothing to do with the actual human-perceived model capability, no?"
         ]
       }
     },
     {
-      "id": "50752861",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "id": "50767789",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News",
-      "published_at": "2026-12-03T21:41:18+00:00",
-      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "score": 207,
-      "comments": 137,
-      "discussion_url": "https://news.ycombinator.com/item?id=50752861",
+      "published_at": "2026-12-04T22:28:51+00:00",
+      "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "score": 138,
+      "comments": 53,
+      "discussion_url": "https://news.ycombinator.com/item?id=50767789",
       "extra": {
         "top_comments": [
-          "What class of user is this dialog a problem for? People who already know how the Mac security model works can click past it. But people who don't already know the power that is granted to apps with full disk access or screen control, who may be used to the iPhone security model, definitely need to understand what trust they are putting in an app if they grant these permissions. Users should have this information so they can weigh the risk themselves. I don't think it's at all obvious to a typical Mac user that giving full filesystem access will give access to their Messages, for example.There have been plenty of mobile apps that advertise a certain functionality and then abuse their permissions to track users or worse. Mac has historically been way better off than Windows in terms of malware for the platform, but that may not always be true. Agent coding is wonderful, but it also lowers the barrier for creating deceptive apps and malware for systems that aren't as popular as Windows.",
-          "I've seen so much discourse online about these warning/scare screens. I really don't understand what the big deal is with these. They accurately depict what an app can do. After some close calls with Muse doing stuff it really shouldn't even with access to just my calendar (like almost cancelling flights somehow), I think people that aren't tech savvy should be informed about the actual risks programs asking for these permissions pose. It's not like they make you take a test and wait 24 hours before enabling these permissions; if you want to give access, you are still free to do so.",
-          "> Take a look at the last point. It says that “Full Disk Access” allows the app to take actions on websites you’re signed in to. What?!Is this wrong? It seems correct to me.> If that was the intention, they should clearly state that this is a potential risk, not something that the user grants by giving the permission.But it is, implicitly.This permission dialog exists because of AI agents (like Muse) scaring the shit out of people by referring to the contents of their messages in chat. Apple fielded massively more extra support requests from users about this.It's fully justified. Agent apps taking full disk control are terrifying."
+          "The advice to use ssh-agent is only going to list currently loaded keys; better to just scan manually: find ~/.ssh -type f -name \"*.pub\" -exec ssh-keygen -lf {} \\;",
+          "There are a bunch of iOS terminal apps + other hardware keys where the SSH keys are generated on the \"Secure Enclave\", but P-256 is the only key type supported.Should we be moving off these as well?",
+          "Maybe THIS will make vlc for android update its algorithms because right now, you cannot login from vlc on android over sftp to any modern OS without a significant downgrade on the receiving host."
         ]
       }
     },
     {
-      "id": "50751970",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "id": "50764457",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
       "source": "Hacker News",
-      "published_at": "2026-12-03T20:30:54+00:00",
-      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "score": 171,
-      "comments": 38,
-      "discussion_url": "https://news.ycombinator.com/item?id=50751970",
+      "published_at": "2026-12-04T18:01:59+00:00",
+      "summary": "Open Source Volumetric Capture",
+      "score": 127,
+      "comments": 1,
+      "discussion_url": "https://news.ycombinator.com/item?id=50764457",
       "extra": {
         "top_comments": [
-          "RAM offloading pushed to the max via a 500G of ram? It's cool sure, but would be cool to see some serious optimizations to NVMe offloading. It is much more likely scenario IMO.A more traditional setup i am running since a few weeks ago deepseek 4.1 at around 300 tok/s with this. Exceptional stuff for medium sized teams. https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rt...",
-          "A full 748B model running unmodified on a single 4090 is a genuinely impressive result",
-          "I have a 32-core Epyc and 512GB DDR4 RAM, with two 3090's and two 4090's using a quantized deepseek 4.1 flash with project mayaI'm only getting 40 Tok/s decodevery interested in trying their inference engine"
+          "Does HN have an academic category? We should be highlighting more academic work."
         ]
       }
     }
