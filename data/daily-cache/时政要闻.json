@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-06T11:00:23.362654+08:00",
+  "cached_at": "2026-12-06T15:57:10.589189+08:00",
   "articles": [
     {
       "id": "http://www.news.cn/politics/20261204/767f9ad24c184cb7a5bfe14a7a057d01/c.html",
@@ -62,11 +62,23 @@
       "extra": {}
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#0",
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-06T07:26:23+00:00",
+      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-05T23:09:51+00:00",
+      "published_at": "2026-12-06T03:21:21+00:00",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "score": 0,
       "comments": 0,
@@ -74,24 +86,12 @@
       "extra": {}
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o#2",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#0",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-05T22:59:01+00:00",
-      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "title": "Young Nigerians going off campus and getting online as social media industry booms",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "source": "NPR World",
-      "published_at": "2026-12-05T22:48:43+00:00",
-      "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "published_at": "2026-12-06T03:04:45+00:00",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
