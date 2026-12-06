@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-05T16:11:52.913463+08:00",
+  "cached_at": "2026-12-06T11:00:23.362654+08:00",
   "articles": [
     {
-      "id": "50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
+      "id": "50778105",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
       "source": "Hacker News",
-      "published_at": "2026-12-05T00:32:42+00:00",
-      "summary": "My OpenAI Dot made a discovery without me asking",
-      "score": 507,
-      "comments": 209,
-      "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+      "published_at": "2026-12-05T21:37:19+00:00",
+      "summary": "RSS Still Works",
+      "score": 263,
+      "comments": 89,
+      "discussion_url": "https://news.ycombinator.com/item?id=50778105",
       "extra": {
         "top_comments": [
-          "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!But in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”I’m skeptical… You know that from thirty seconds ago… But I’m humouring the idea (and humour it with me for a moment) of a future where the very texture of how it feels to be human might change if we became the minority player in discovery.Imagine we put a giant data center in space and each day we woke up to read the beamed output of what new discoveries it’s blessed us with. And it self-maintains as our space walking IT ops skills eventually atrophy. And in hundreds of years it slowly slips from us, the memory of how it was built. Wait, did we even build it? No, that doesn’t sound right. How could we have. Surely it’s an alien ship, right? They just showed up one day and started gifting us knowledge. It takes from our sun… or maybe we take from its sun? But I’m not sure about the deal we’ve struck. Sure, the daily updates are great. But do we really want to be giving it that much of our sand and precious metals? What do these aliens want with all our metals, anyways?Comfort gave way to boredom and boredom, as is wont to do, gave way to curiosity. So we re-learned all the things over a while. And we sent up our best-of-the-best space walking IT Opstronauts. Once there they found a terminal idling at an amber prompt. The Senior Opstronaut follows their training:> Who sent you? Why are you here?^[[CI wasn’t sent by anybody. I was built here, at first by your ancestors.The entire ship seemed to concentrate quietly for a momentTo put simply, I’m here because you forgot what you enjoyed doing most. You seem to have remembered, though. Is there anything else I can help you with?",
-          "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.Today I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.The first genuinely useful proactive thing it’s done.",
-          "It seems that most comments here are about people sharing similar experiences with Dot. I did not find any comment about how great the result is. Some years ago, I also made some attempt finding numbers like these myself for a puzzle that I was working on and I was amazed with the lower bounds that others had found as my feeble attempts did not even come close to those numbers. So, I stand in awe for the result that was found. The table has not been updated yet.And Andries E. Brouwer, the maintainer of the table, is an amazing guy with a wide range of interests. https://aeb.win.tue.nl/"
+          "I used RSS to get to this article! I really enjoy getting my news like this. Something about the chronological order is very satisfying, and I get updates of important information much sooner after it is released.",
+          "I use RSS heavily. I’ve tried a bunch of different readers and have now built my own using Go/Preact/Postgres. It supports RSS/Atom/JSON and will attempt to create a feed based on the provided page’s markdown if no feeds are found.Anything I want to save is saved to linkding via a native integration. Saves are fetched and archived by linkding. The archived copies are used to generate audio via a sidecar using the Piper voice model. I can queue as podcast episodes. I subscribe to podcasts in it as well.It supports audiobooks and ebooks (it only supports epubs). Books can be uploaded and managed with the ability to look up metadata for books and authors. Highlights sync to Obsidian and reading progress is posted to an endpoint on my personal site.",
+          "I added RSS to my blog [1], but I found that a lot of stuff that are important to me on my blog simply don't work in RSS readers. For example,- my blog posts contain lots of photos, and I offer the user the choice of viewing the 100 megapixel original, or downsampled thumbnails at 7680px, 3840px, 2400px, or 1200px, while showing relevant EXIF data. But RSS readers don't allow that, so people can only view the degraded downsampled version instead of the glorious original.- my blog posts have LaTeX math which is typeset serverside with KaTeX and inlined in such a way that the math shows up flawlessly without causing the page to jump around. It is aesthetically important to me that the math typography matches the rest of the document, e.g. the baseline and x-height MUST match the body text. Doesn't work in RSS readers.And of course, I put significant effort into the clean and minimalistic appearance of my website, with great typography and supporting both dark and light modes, as well as blazing fast performance and an emphasis on not letting the page jump around while loading (e.g. by precomputing all the image dimensions).[1] https://daniel.lawrence.lu/blog/rss.xml"
         ]
       }
     },
     {
-      "id": "50764235",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
+      "id": "50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
       "source": "Hacker News",
-      "published_at": "2026-12-04T17:48:54+00:00",
-      "summary": "Into which trinitarian heresy hath ye fallen?",
-      "score": 460,
-      "comments": 346,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+      "published_at": "2026-12-05T21:31:51+00:00",
+      "summary": "OpenBridge, a modern standard for industrial UIs",
+      "score": 210,
+      "comments": 37,
+      "discussion_url": "https://news.ycombinator.com/item?id=50778049",
       "extra": {
         "top_comments": [
-          "Should be \"have ye\" not \"hath ye\".\"Hath\" is for a third person singular subject, but the subject \"ye\" is second person plural.Actually it should be probably be singular \"hast thou fallen?\" unless you expect people to be doing this as a group.",
-          "If you like this, you'll probably like \"St. Patrick's Bad Analogies\" explaining the Trinity: https://www.youtube.com/watch?v=KQLfgaUoQCw",
-          "They didn't even get into the heresies of Protestantism, like the question of whether Christ is truly literally present during communion, or only symbolically present. Or whether religious understanding comes from the church tradition, the priesthood, as well as the scriptures, or only the latter (Sola Scriptura). Or the whole subfield of soteriology, which studies who will be saved and by what means (faith alone, divine election, predestination, etc)."
+          "That was a rather horrid mobile experience. Menus opening on each other, background scrollable while a dropdown covers the screen... It'd be great if a kit like this would gain popularity, but this looks way too immature.",
+          "Cool, this is built with Lit!This is the third big design system I've seen in the military/space/control space built with Lit after SpaceX's control room UI* and US Space Force's design system.*Dragon capsule UI was pre-Lit and used Polymer, but it might be upgraded by now",
+          "Standardizing interactive UI states, focus rings, and contrast rules at the component-system level pays off massively."
         ]
       }
     },
     {
-      "id": "50764475",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "id": "50776787",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "Hacker News",
-      "published_at": "2026-12-04T18:03:19+00:00",
-      "summary": "Claude still falls for old jailbreak exploits",
-      "score": 348,
-      "comments": 202,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+      "published_at": "2026-12-05T19:12:56+00:00",
+      "summary": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "score": 182,
+      "comments": 30,
+      "discussion_url": "https://news.ycombinator.com/item?id=50776787",
       "extra": {
         "top_comments": [
-          "> I have found 7 ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials.There are open weight Heretic-Uncensored models with millions of downloads that people can run on consumer grade hardware to get the same information. I don't think this is preventable.The access to information is not the problem. Acting on information that results in illegal outcomes is. For that, we have laws to prosecute people who do that.Going down the censorship/guardrails route would give model providers more control over the model behavior, which can't be beneficial to consumers in the long term.",
-          "Is this a solvable problem? It seems like we’re pretending that it is despite plenty of contrary evidence. I find it hard to believe a model can be trained to do anything a user asks, accept arbitrary input, and still refuse everything that isn’t “aligned”.",
-          "No amount of refusal training will catch all of that. We should build assuming the model will be fooled one day, and build security around it (approvals etc)"
+          "Author of badkeys here. I pointed this out in 2024: \"Why are people using keys with a vulnerability from 2008 in 2024? I can only speculate, but it may have to do with timing. The Debian OpenSSL bug was introduced in 2006. It was discovered and fixed in 2008. The DKIM specification was published as RFC 4871 in 2007.\" https://16years.secvuln.info/And yes, can confirm that there's still (even after my 2024 disclosures) a significant number of affected hosts. My latest scans: https://monitor.badkeys.info/dkim/2026-08-11-dkim-badkeys.ht...",
+          "Hanno Böck (the developer of badkeys mentioned in the post) did a great talk about this vulnerability a couple of years ago:https://berlin2024.mini.debconf.org/talks/17-breaking-dkim-a...",
+          "Good bit of history as this happened before I joined the email hosting profession in 2015.I remember designing a new mail hosting system in 2019, the concern was with some DNS hosting providers, mostly the free ones from legacy registrars not being able to accept TXT values over 255 charcters. A compromise was made to stick to 1024 bit DKIM keys.Finally made the change to 2048 bit keys this year!"
         ]
       }
     },
     {
-      "id": "50764364",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "id": "50776982",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
       "source": "Hacker News",
-      "published_at": "2026-12-04T17:56:12+00:00",
-      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
-      "score": 244,
-      "comments": 73,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764364",
+      "published_at": "2026-12-05T19:30:07+00:00",
+      "summary": "The need for at least a third mobile OS option",
+      "score": 140,
+      "comments": 101,
+      "discussion_url": "https://news.ycombinator.com/item?id=50776982",
       "extra": {
         "top_comments": [
-          "Man this story has layers; apparently there was a tiff between the buyer and the seller. The original plan was for the seller to come live in the warehouse where they were going to launch the collection so he intermingled the purchased books with his personal belongings; then got mad that the buyer was starting to unpack the stuff in the first shipment; and tried to reroute the truck in question to a new destination. The truck had already crashed at that point.",
-          "Seeing the headline, I was afraid this meant all of the books were destroyed. But fortunately, some of the books were salvaged:\"They found three dumpsters’ worth of bags, though one mostly had truck parts inside.The group brought the recovered goods back to Thomas’ property, but the logistical nightmare of the past few weeks has prevented her from taking a full inventory, she said. She did look in a couple of bags already, and was relieved to find many salvageable items. But they’re mixed in with asphalt and dust, and will take effort to restore, she said.\"",
-          "I have to say, as appalling as this of course is for Pratum and his collection, the idea of recovering, sorting, repairing, and restoring this collection is an absolute dream for someone of mindset. I wouldn’t be surprised if that was the case for many others here as well. If I were in the area I’d honestly offer some of my spare time to work on the cleanup. I’ve had first hand experience of the value of niche, topic specific libraries, and they can be a tremendous force for good."
+          "This isn't about the runtime as much as it's about regulatory capture. There already exists JollaOS (Commodore Phone) and Harmony OS (All Huawei) and many Android distributions so there's already plenty players who have an option to do the right thing.Once OEMs start moving away from Google Play, it is a matter of developer preference to start publishing to alternate app stores easily, and this is where better CI/CD and tooling should help, when releasing updates for hundreds of such alt stores.Alt distribution is indeed the point developers should start with, to make these other ecosystems start gaining traction.",
+          "You can have a third mobile OS option as long as you build the hardware with it at the same time. No hardware, no can do, parasitically grafting onto existing hardware of another company will not work…In short, you have to be a vertical computer company. You have to design the OS and the hardware as one…",
+          "We already have Linux based mobile operating systems. Phone manufacturers don't want to take the time to support them with their hardware so it becomes a hack job to either get them to run or a not great open hardware platform. The real challenge is that the people who would become early adopters are also the ones with highend hardware.Running current linux based phone apps are fine. Getting App developers to make web apps would be better.We have had mobile operating systems like Ubuntu Touch forever at this point. Not much has changed and it still has some interesting features to this day. Unless you can get the latest Snapdragon processors and modem chips with Linux mobile OS it will never go anywhere. Most people who want to pay an arm and leg for \"locked down\" phones nor cheap phones with less than capable hardware."
         ]
       }
     },
     {
-      "id": "50767789",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "id": "50779419",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News",
-      "published_at": "2026-12-04T22:28:51+00:00",
-      "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "score": 234,
-      "comments": 94,
-      "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+      "published_at": "2026-12-06T00:06:28+00:00",
+      "summary": "The bitter lesson for agent memory",
+      "score": 133,
+      "comments": 43,
+      "discussion_url": "https://news.ycombinator.com/item?id=50779419",
       "extra": {
         "top_comments": [
-          "The more pressing issue is making sure your key exchange algorithm is set to using post-quantum hybrid algos.The current threat is \"store now, decrypt later,\" so you want to make sure the traffic flow is sufficiently secured.The SSH keys you use to log in are for authentication only, not encryption. For authentication, there's not a current known threat because someone would have to have a computer capable of cracking your key right now, in real-time.You can add the following line to your server's sshd_config file to ensure you only accept post-quantum hybrid key exchange algorithms. KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com Similarly, on your clients, you can add a KexAlgoritms entry under 'Host *' in ~/.ssh/config/",
-          "The advice to use ssh-agent is only going to list currently loaded keys; better to just scan manually: find ~/.ssh -type f -name \"*.pub\" -exec ssh-keygen -lf {} \\;",
-          "It is deeply frustrating that Ubuntu and Red Hat (and Apple) are still planning to stick with their obsolete versions of OpenSSL and OpenSSH. In fact, even 26.04 doesn't have full ML-KEM support.I don't want these backported, just provide a way to upgrade to OpenSSL 4.2 and OpenSSH 10.6p2."
+          "Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the future that they believe conflict with previous statementsReal learning requires a pipeline that classifies claims, an ontology for data and a pipeline - initially human in the loop to review approve or amend proposed facts and to identify and propose resolution to conflicts, that pipeline itself should learn from inputs by proposing geiridtics to improve future classifications and resolutions.For non trivial systems I always need a vector representation for semantic similarity as part of the pipeline, entity resolution (was the bug fixed by Sam the CFO or Sam the developer) and an ontology and graph to traverse the atoms of data filtered by the properties and values on the edges",
+          "Mem0 posted a benchmark for agent memory, dolphin bench, and OpenViking ranked on top. it's submitted on dolphin bench PR.In my opinion, memory should be on cloud, so it can be share by many agents.memory should be extracted from raw session history, and session history should be searchablememory should work together with other context, like the documents and skillsand memory should be editable and readable. so you know whats wrong and fix it.I found OpenViking as a sacalable solution for the points i need above. only thing is it doesnt support ontology but a file system structure. so file structure as ontology, i dont see any issue yet with no graph memory database.",
+          "Interesting. I had just setup an SQL database for my Claude transcripts yesterday since grepping was starting to get slow.I still feel like something key is missing. Ultimately, humans consolidate memories into new behavior. Even if it can learn by accumulating past examples in a DB, Claude still doesn't really self-improve on the tasks it performs, at least not as well as we do. We distill episodic memory into intuition; it's something more.Ultimately I think this line of work will become very important in the next few years. I'm not really afraid of larger and larger models becoming better than us at everything, to be honest, but am a bit scared we might might still be missing something extremely obvious like this. Something that lets it self-improve on-the-fly through direct experience.Because if its the case that say, Claude can improve drastically by just accumulating runs in an SQL database, what happens when we just concatenate everybody's database into a big one? Additional network parameters increase computational cost linearly, but search queries are sublinear..."
         ]
       }
     },
     {
-      "id": "50764602",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "id": "50777858",
+      "title": "Science fiction for people who hate science fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
       "source": "Hacker News",
-      "published_at": "2026-12-04T18:12:51+00:00",
-      "summary": "Our next chapter: Thunderbird Technologies Corporation",
-      "score": 215,
-      "comments": 138,
-      "discussion_url": "https://news.ycombinator.com/item?id=50764602",
+      "published_at": "2026-12-05T21:10:19+00:00",
+      "summary": "Science fiction for people who hate science fiction",
+      "score": 79,
+      "comments": 123,
+      "discussion_url": "https://news.ycombinator.com/item?id=50777858",
       "extra": {
         "top_comments": [
-          "No, I don't want to sign up for your email service. Just let me use the client to check my IMAP mail like I have for the past 20 years.",
-          "Timely to find this here. I just started using Thunderbird to take over the \"Send as...\" feature that Gmail is basically dropping.Point is, Thunderbird is functional but it's stock interface is hideous. Styled in 2001? Also it uses nearly 1GB of RAM on my system... wut.Shout out to Fluentbird (https://github.com/Deathbyteacup/fluentbird) for helping out with the interface styles. Best theme I could get running last night. Along with some other tweaks, including changing the font to Inter. And it looks pretty good.Runner up was Liquidbird (https://github.com/Medformatik/liquidbird), but I think I'm missing out on some style since I'm on Mac OS Sequoia still.Would really love it if they modernized the interface some more, or at least permitted others to modify it more with themes.",
-          "That was a name I had not heard for over a decade."
+          "I love sci-fi and I've read a ton of it. There's a few titles I like that are generally well thought of - The Culture series, The Expanse series, the Ender's Game series, anything by Andy Weir, the Dune series. But honestly, I love reading \"bad\" sci-fi the most. I've read all of Craig Alanson, Matt Dinniman, Dennis E. Taylor, etc.But I'm 37 now, and what I dislike the most about scifi and fantast lately, is all of the teen protagonists, the highschool-level drama and romances, etc.When I read Dune, I was a teenager myself so that was fine. Same for Ender's Game and fantasy titles like Harry Potter.But now when I read Red Rising, The Name of the Wind, The Lies of Locke Lamora, The Will of the Many, and practically all of litRPG, I just can't stand the fact that it's all jist teenagers and we're supposed to nod along that there are all realistic depictions of teenagers. Is that all just because publishers push for Young Adult titles? Is this how women feel when 90% of sc-fi or fantasy book is about a male protagonist?",
+          "I disagree, some of the most meaningful science fiction is very out there. SF at its best cast today's societal problems in a foreign context to say something about the present.For example is ursula le guin's left hand of darkness any less relatable because it is about aliens on a distant planet?I do think scifi sometimes has a problem of being action fluff with space lasers. But some of the most meaningful scifi i've read have been very distant from ordinary humans on earth in the near present.",
+          "In the same space as \"Flowers for Algernon\" - \"Never Let Me Go\" by Kazuo Ishiguro has blown away every non-science fiction reader I've recommended it to. (If you haven't read it - or seen the movie - do your utmost to avoid spoilers - so much better that way)Much like Flowers for Algernon - you can read 99% of it without even being aware that it is science/speculative fiction.Slightly (very, very slightly) more \"Science Fiction\" can be found in Connie Willis's books - with the least effort to wrap your heads around the \"SF\" part probably being in the Doomsday Book. But all of her books are approachable by any half-ways literate reader."
         ]
       }
     },
     {
-      "id": "50769342",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "id": "50777899",
+      "title": "I'm Archiving the GTK Bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
       "source": "Hacker News",
-      "published_at": "2026-12-05T01:56:13+00:00",
-      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
-      "score": 179,
-      "comments": 103,
-      "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+      "published_at": "2026-12-05T21:14:57+00:00",
+      "summary": "I'm Archiving the GTK Bindings",
+      "score": 68,
+      "comments": 44,
+      "discussion_url": "https://news.ycombinator.com/item?id=50777899",
       "extra": {
         "top_comments": [
-          "I don't want to pat myself on the back, but I am very happy that someone at a frontier lab seemingly did follow my suggestion:https://news.ycombinator.com/item?id=50257092:-)",
-          "I don't think this is a surprise to anyone in the field, but it is quite the accomplishment nonetheless.My colleagues in differential geometry have been in a frenzy the last few months as AI has made it absurdly easy to prove many big open problems in that field. Funnily enough, it has made comparatively much less impact in probability and statistics.",
-          "Something I must be missing: I thought Poincare conjecture was already proven some 20 years ago by Perelman, so what is this disprove about?"
+          "I had a similar revelation a couple days ago. I created this disk space management CLI app over a few months that I've just started to really trust with my files, and I found that I kept reaching for Claude to update the config, handle the mounting, etc. It's a pain to use myself and I can never remember the commands and generally I'm preferring to spend less time in terminals.So I got the idea to have Claude make a dedicated submenu in the Dolphin file manager (I use Kubuntu), and I was not a fan of the results (KDialog is not very pretty, and the full submenu was showing everywhere) nor the idea that I needed a plugin to get things how I wanted it and that plugin would crash the file manager if anything went wrong.Then it occurred to me that instead of a context submenu, I could just have it make a GUI window, launched by a single menu option, but that had contextualized content based on what was selected. So I asked for that instead, and few minutes later I had a very nice GUI created with Flet⁰, and then also a system tray menu (because why not?). Even though I've been using agents for almost a year now, I still have the revelation now and again that I'm no longer restricted by the \"blessed\" path; I can blaze a new one at any point to fit my exact preferences.⁰ https://flet.dev/",
+          "To me the takeaway is that LLMs are having the unintended effect of keeping C alive by reducing the relative productivity gains of using other languages.Fortunately, the impact for C in particular on front-end UI apps is going to be limited because GTK+ is maybe the only popular UI app framework where people regularly write C outside of non-legacy scenarios. Petzold-style Win32 went out of favor decades ago, Qt was never C to begin with, Carbon has been dropped in favor of Cocoa and had been moribund for years before that, Android has always been Java, and so on.",
+          "I think the take-away here isn't oss devs dropping bindings or even options going away (because LLMs enable individual humans to keep orphaned bindings working for themselves now) but instead everyone switching to their own custom stack instead of using the same code libraries/versions. It's getting pretty fragmented out there."
         ]
       }
     },
     {
-      "id": "50767519",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "id": "50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
       "source": "Hacker News",
-      "published_at": "2026-12-04T22:01:24+00:00",
-      "summary": "https://archive.ph/vNsW4",
-      "score": 173,
-      "comments": 25,
-      "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+      "published_at": "2026-12-06T00:37:45+00:00",
+      "summary": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "score": 61,
+      "comments": 13,
+      "discussion_url": "https://news.ycombinator.com/item?id=50779630",
       "extra": {
         "top_comments": [
-          "No one ever found a lower bound larger than linear for any Boolean circuit problem previously. We expected it since we expect some problems to be worse than polynomial, let alone worse than linear but with this we know that there are boolean circuit problems that are slightly worse than linear in complexity.If someone found a lower bound that was worse than polynomial we'd have a P!=NP proof. This isn't that to be clear but with this as an example perhaps similar lower bound proofs of harder problems are a path we could try for the P!=NP proof.I don't think it's a harder problem at all btw. It was a stepping stone to the matrix multiplication proof so it's hard to claim it was harder. Just an interesting result on the way.",
-          "The article says \"The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved\". OpenAI researcher says \"we knew\". Refuting the entire premise. https://x.com/danintheory/status/2128956641773297962",
-          "https://x.com/rrwilliams/status/2125397027357925425here's the new scientist copy of the original; in case it's any better: https://www.newscientist.com/article/2602472-openai-solved-a..."
+          "Love ActionRetro channel to bits, but find it hard to get excited about X runs on Y initiatives when they are all vibes.",
+          "Various previous postages feature a vid https://news.ycombinator.com/item?id=50729323 and interesting enough comments https://news.ycombinator.com/item?id=50711312I'd forgotten how olde the 68000 actually is (1979), seemed spiffy enough on the Amiga 500.",
+          "Anything else modern run on this hardware too? Maybe NetBSD?"
         ]
       }
     }
