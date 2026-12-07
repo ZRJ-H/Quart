@@ -1,147 +1,146 @@
 {
-  "cached_at": "2026-12-06T15:57:10.589189+08:00",
+  "cached_at": "2026-12-07T11:00:27.246937+08:00",
   "articles": [
     {
-      "id": "50778049",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
+      "id": "50784883",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
-      "published_at": "2026-12-05T21:31:51+00:00",
-      "summary": "OpenBridge, a modern standard for industrial UIs",
-      "score": 278,
-      "comments": 55,
-      "discussion_url": "https://news.ycombinator.com/item?id=50778049",
+      "published_at": "2026-12-06T16:04:41+00:00",
+      "summary": "Making open-source models reliable research assistants for mathematicians",
+      "score": 803,
+      "comments": 295,
+      "discussion_url": "https://news.ycombinator.com/item?id=50784883",
       "extra": {
         "top_comments": [
-          "This is horrible and is going to get people killed. All I see is a giant blur of white. There are no visual affordances and way to distinguish between data and controlsYou want to review ARINC 661 and similar standards and if you're smart you ignore any kind of visual trend since 2012",
-          "That was a rather horrid mobile experience. Menus opening on each other, background scrollable while a dropdown covers the screen... It'd be great if a kit like this would gain popularity, but this looks way too immature.",
-          "Cool, this is built with Lit!This is the third big design system I've seen in the military/space/control space built with Lit after SpaceX's control room UI* and US Space Force's design system.*Dragon capsule UI was pre-Lit and used Polymer, but it might be upgraded by now"
+          "What's most impressive is that they're only a 35 on the Artificial Analysis Intelligence index, and some of the models that they compare themselves to are triple the size (hy4 is 800b parameters, 50b active), and they _still_ found all this interesting stuff.I'd bet money that the newest local qwen models, with the right harnesses, could also find interesting new results in math",
+          "Since there is some confusion about whether 65 is the total number of problems solved or just the age (in years) of one problem solved ...> A total of 65 open mathematical problems were solved by Tencent's systems out of the 140 benchmark problems:> • 52 problems were solved directly by the standalone Hy4 model.> • 13 additional problems were solved when Hy4 was paired with HyProver (their multi-agent theorem-proving system).",
+          "Interestingly, it looks like Hy4-Flash is extremely good at lean as well - I have been running AutoFormBench[1,2], a Lean formalization benchmark on some locally hosted and cloud models. On the same subset of 74 questions -Astra 6.2 gets 74%, 6.0 63%.Hy4-Flash is the next best, at 32%, then GLM5.3 Flash (NVFP4) is far behind at 9.5%, below GPT-5.6 Sol at and Inkling 2 Mini which both score 15%.Qwen4-35B-A3B is so far behind I think my deployment is broken, matching Bonsai 2.5 27B at 1/74...[1] https://github.com/facebookresearch/autoformbench[2] https://github.com/facebookresearch/autoformbench/blob/main/..."
         ]
       }
     },
     {
-      "id": "50779419",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "id": "50787332",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "source": "Hacker News",
-      "published_at": "2026-12-06T00:06:28+00:00",
-      "summary": "The bitter lesson for agent memory",
-      "score": 273,
-      "comments": 87,
-      "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+      "published_at": "2026-12-06T20:21:36+00:00",
+      "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "score": 484,
+      "comments": 295,
+      "discussion_url": "https://news.ycombinator.com/item?id=50787332",
       "extra": {
         "top_comments": [
-          "Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the future that they believe conflict with previous statementsReal learning requires a pipeline that classifies claims, an ontology for data and a pipeline - initially human in the loop to review approve or amend proposed facts and to identify and propose resolution to conflicts, that pipeline itself should learn from inputs by proposing geiridtics to improve future classifications and resolutions.For non trivial systems I always need a vector representation for semantic similarity as part of the pipeline, entity resolution (was the bug fixed by Sam the CFO or Sam the developer) and an ontology and graph to traverse the atoms of data filtered by the properties and values on the edges",
-          "I hope they figure out a highly effective way that scales. I've found the built in method in Claude is a disaster. I make the only memory a rule that there are no memories allowed. When working on large projects I find it will add all sorts of memories for things it can just figure out JIT and I'll turn around it is injecting 50Kb worth of memories into each session.I've tried claude-mem and wasn't impressed with the results. Perhaps those methods work for smaller projects but at scale it seems to be a lot of noise. I've become a context purist, prefer absolutely minimal context injection, and would just rather have the agents go searching for what is needed on demand for now.",
-          "I've hated memories from day one, and always turn them off everywhere. I hate large context too, and strategically compact often. Context is a distraction more often than not. Keep the model focused on exactly what it needs. There's nothing quite like the magic of a fresh session with a precise prompt before the model starts losing brain cells."
+          "thank you marc",
+          "I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities."
         ]
       }
     },
     {
-      "id": "50776982",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
+      "id": "50785014",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "source": "Hacker News",
-      "published_at": "2026-12-05T19:30:07+00:00",
-      "summary": "The need for at least a third mobile OS option",
-      "score": 230,
-      "comments": 160,
-      "discussion_url": "https://news.ycombinator.com/item?id=50776982",
+      "published_at": "2026-12-06T16:20:37+00:00",
+      "summary": "Cracking the cryptogram in a Zürich law firm's window",
+      "score": 442,
+      "comments": 74,
+      "discussion_url": "https://news.ycombinator.com/item?id=50785014",
       "extra": {
         "top_comments": [
-          "I sadly don't see this happening. Oh, one can make the OS, sure. But phones have proprietary baseboards and you need lots and lots of money to get access to the walled garden that is SS7 and DIAMETER (which is woefully insecure but that's probably never going to change no matter how many times the network gets compromised and is demonstrated to practically be completely open to anything). That said, I would love if someone somehow managed to pull this off.",
-          "We already have Linux based mobile operating systems. Phone manufacturers don't want to take the time to support them with their hardware so it becomes a hack job to either get them to run or a not great open hardware platform. The real challenge is that the people who would become early adopters are also the ones with highend hardware.Running current linux based phone apps are fine. Getting App developers to make web apps would be better.We have had mobile operating systems like Ubuntu Touch forever at this point. Not much has changed and it still has some interesting features to this day. Unless you can get the latest Snapdragon processors and modem chips with Linux mobile OS it will never go anywhere. Most people who want to pay an arm and leg for \"locked down\" phones nor cheap phones with less than capable hardware.",
-          "You can have a third mobile OS option as long as you build the hardware with it at the same time. No hardware, no can do, parasitically grafting onto existing hardware of another company will not work…In short, you have to be a vertical computer company. You have to design the OS and the hardware as one…"
+          "Being from a rural place, I used to treasure any material that seemed to have perfection - a glossy white paper, a carton box with perfect edges, a wood piece with perfect geometry.. Not any more. The machine-made perfection now appears so synthetic and junk-like while the imperfect, random things appear organic and natural - something to be treasured.Also, I used to treasure nice puzzles, unsolved math problems, Yakov Perelman's books, chess problems, simple and elegant math proofs. Not any more. The proofs now look machine-made with obscure logs and no 'aha' moment for a common man, chess has become less charming due to awareness of machine monsters that are vastly powerful than humans, nice blog articles turn out to be machine output.Humans desperately looking to get excited about some puzzle being solved, some hypothesis being proved, some mystery being cracked. Wonder how long before we get bored of achievement, creativity, invention",
+          "Here's your sign to re/read Edgar Allan Poe's story called The Gold Bug.Under 30 pages of classic awesomeness, featuring a step-by-step intro to solving substitution ciphers.https://archive.org/details/goldbug00poee/page/10/mode/2up",
+          "I like this kind of substitution ciphers where there is some chance that you can work it out by hand. Assuming you are familiar with the plaintext language I guess, I might have given up on Latin.One of the games I played recently has some cipher text[1], and the developer has kindly built a \"codex\" function into the game where you can manually assign letters to decrypt the text. That was fun.[1] See 3rd screenshot here: https://play.date/games/catchadiablos/"
         ]
       }
     },
     {
-      "id": "50776787",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "id": "50785772",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
       "source": "Hacker News",
-      "published_at": "2026-12-05T19:12:56+00:00",
-      "summary": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "score": 204,
-      "comments": 35,
-      "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+      "published_at": "2026-12-06T17:44:04+00:00",
+      "summary": "How fast can you break an elliptic curve?",
+      "score": 234,
+      "comments": 69,
+      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
       "extra": {
         "top_comments": [
-          "Author of badkeys here. I pointed this out in 2024: \"Why are people using keys with a vulnerability from 2008 in 2024? I can only speculate, but it may have to do with timing. The Debian OpenSSL bug was introduced in 2006. It was discovered and fixed in 2008. The DKIM specification was published as RFC 4871 in 2007.\" https://16years.secvuln.info/And yes, can confirm that there's still (even after my 2024 disclosures) a significant number of affected hosts. My latest scans: https://monitor.badkeys.info/dkim/2026-08-11-dkim-badkeys.ht...",
-          "Hanno Böck (the developer of badkeys mentioned in the post) did a great talk about this vulnerability a couple of years ago:https://berlin2024.mini.debconf.org/talks/17-breaking-dkim-a...",
-          "Good bit of history as this happened before I joined the email hosting profession in 2015.I remember designing a new mail hosting system in 2019, the concern was with some DNS hosting providers, mostly the free ones from legacy registrars not being able to accept TXT values over 255 charcters. A compromise was made to stick to 1024 bit DKIM keys.Finally made the change to 2048 bit keys this year!"
+          "This is Nick Sullivan. Reading between the lines here, my guess is he thinks that a site where you can demonstrate Python code breaking a toy/model curve with a new attack is imminently going to be valuable. You might not be able to do that demonstration, with a leaderboard, against P-256 --- at (say) 80 bits of security, a demonstrated exploit is still an 8-figure proposition; call it 7 figures with AI assistance --- but you can show a gradient of effort/cost for a series of model curves, and people will get the idea.",
+          "From the title I kinda hoped it was going to have me pull out a calculator and do it by hand.",
+          "The kerning that makes 2^126 read like 2^1 26 is unacceptably bad."
         ]
       }
     },
     {
-      "id": "50780836",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "id": "50788769",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News",
-      "published_at": "2026-12-06T04:03:56+00:00",
-      "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "score": 172,
+      "published_at": "2026-12-06T22:53:09+00:00",
+      "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "score": 178,
       "comments": 42,
-      "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788769",
       "extra": {
         "top_comments": [
-          "I'm suspicious of this benchmark. I speak very average \"European English\" which means all my phonemes are a little off, and that when I get them right at all. Many of my friends do the same, and yet we are perfectly understandable to each other. All the speech to text models I've tried so far do quite well in transcribing my phonetic divergence into written, sense-free chaos. That until I tried Voxtral 3 this year, which seems to get along fine with non-native speakers. Yet in this benchmark Voxtral scores so low...[*] Correction: after reading the benchmark methodology, they do say it's for native speakers only.",
-          "Anyone tested this on swiss German yet? Handling dialects is critical to our business case. Our software is used by mechanics all over the world, hardly any of them speaks their standard lingo.Edit: Just wanted to add that the mysterious version of whisper that Azure hosts does astoundingly well on dialects. I've downloaded many different versions of whisper locally and they all got clearly beaten by the Azure version. Their documentation says it's V1 but I can hardly believe it",
-          "I just tried it out on a set of short audio clips that gpt-4o-mini-transcribe had transcribed incorrectly and that were eventually transcribed manually. It correctly transcribed 78% of those clips (gpt-transcribe had 69% correct with the same clips). I'm pretty impressed by its performance, speed, and price, and I'll definitely be using it."
+          "Reading this tweet, I thought that Claude would just randomly prepare bug reports for Anthropic. But it turns out this only happens if you run the /feedback command.Edit: Nevermind, the docs say Claude will call the tool automatically in any of these cases:- A tool or command keeps failing- It can’t help with something you asked for- You point out a mistake it made, or it notices one- You ask it to file feedbackYou can disable it by setting Claude-drafted feedback to off in /config.https://code.claude.com/docs/en/tools-reference#sendfeedback...btw you should also set DISABLE_TELEMETRY=1 in your shell.",
+          "The feedback drafting was added in August.https://code.claude.com/docs/en/tools-reference#sendfeedback...",
+          "New behavior in a recent Claude release. Pretty wild and egregious move on A’s part to grab those tokens."
         ]
       }
     },
     {
-      "id": "50778976",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "id": "50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "Hacker News",
-      "published_at": "2026-12-05T23:13:03+00:00",
-      "summary": "I gave Claude a $100 drone and some instructions",
-      "score": 160,
-      "comments": 53,
-      "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "summary": "NSA weighing restrictions on AI-powered cryptography work",
+      "score": 177,
+      "comments": 147,
+      "discussion_url": "https://news.ycombinator.com/item?id=50787397",
       "extra": {
         "top_comments": [
-          "It's nice to see a 2026 take on decade old DARPA challenges. Tiny drones flying low over the ground can scan rubble, enter buildings, and do many things that are hard to do. 2020 was the SubT Subterranean Challenge: https://www.jpl.nasa.gov/news/robots-autonomously-navigate-u...I don't exactly recall the earlier year of the above ground partially collapsed building challenge for quadcopters and tracked crawlers .. but 2016 (ish (or earlier?)) feels about the time we spent time locking onto and tracking high speed motorcycles and quad bikes across deserts (much easier, albeit with some defensive zigs and zags).Addendum: Nice work, Oleksandr!I did find some human pilot desert target tracking drone footage from 2018 that was similar to some earlier [redacted] fully autonomous light drone footage in the same part of the world - https://www.youtube.com/watch?v=oDI7GejJSjk",
-          "This was often times $100M startups [1]. And now you just patch a video stream to Claude. Fascinating times.P.S: I'm not saying they are strictly equivalent and obviously there is complicated hardware dev in the middle, but the models are clearly starting to eat away at very complicated $100M autonomy stacks.[1]: https://www.tectonicdefense.com/skydio-raises-110m-at-4-4b-v...",
-          "I’ve submitted R&D proposals to do almost this exact experiment, but in an outdoor setting.Before I saw that this was indoors, I was floored by the safety criteria of “don’t make moves that put you within 0.35m of another object”. Depth Anything V2 is lucky to be +/- 10m outdoors, especially as you fly higher off the ground.But I think this control loop is actually quite realistic for real world applications. The commentary on the bitter lesson is very true. Even a year ago, it would have been necessary to use some kind of global scene reconstruction / SLAM model (things like MapAnything) to aid in navigation. Now the LLM/VLM behind Claude can probably reason well enough about the general surroundings just via the photo and text narrative history to get around well enough. I think specialized models will just continue to be more superfluous here."
+          "I don't even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I'm increasingly feeling like encryption may simply just be dead. We now have this magical device that appears to be able to prove crazy difficult RH level problems for a few million dollars. They need to immediately run this algorithm and improve that P≠NP, factoring is secure, post quantum crypto is secure, and in general that everything we thought really is true. If they do, then the general picture we had was correct and we can rest easy. But this problem will get no better as long as time keeps going on and this doesn't happen.",
+          "This move suggests to me that NSA believes that there exist major classical cryptanalytical weakness in popular cryptographic schemes, either beyond or more broadly applicable than eg the n^1/3 algorithm discussed for ECC. Perhaps because they already discovered those weaknesses years ago, or perhaps just because they're freaked out by recent AI lab research.NSA can be certain that these weaknesses will be discovered by researchers outside the USA in the near future, but they would believe restrictions on US-based researchers might buy a few extra months to transition to PQC.On the other hand, if that's all wrong, and NSA are not aware of other major/broad weaknesses re classical cryptanalysis, then this just sounds like self-destructive turf wars.",
+          "This was a concern I had when I heard that frontier labs were working with the NSA. My thinking was that this might lead the government to fear frontier labs and to imagine that they might be justified in nationalizing them.Seems like things are inevitably heading in the usual direction, where powerful people pick the winners and losers."
         ]
       }
     },
     {
-      "id": "50780145",
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "id": "50788570",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
       "source": "Hacker News",
-      "published_at": "2026-12-06T02:03:12+00:00",
-      "summary": "Open Music Theory",
-      "score": 129,
-      "comments": 22,
-      "discussion_url": "https://news.ycombinator.com/item?id=50780145",
+      "published_at": "2026-12-06T22:32:45+00:00",
+      "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "score": 136,
+      "comments": 52,
+      "discussion_url": "https://news.ycombinator.com/item?id=50788570",
       "extra": {
         "top_comments": [
-          "Issue I find with such resources is they take a bottom up approach,ie, they put the beginner to a new unknown concept immediately, which becomes hard to relate, for eg, he can’t know what is a clef or a ledger line in the song he listens to, no matter how much he reads if the book doesn’t tell me straight away, otherwise the beginner is just guessing. He doesn’t have someone to talk to in passive resources like this to confirm his guess.To deconstruct a song, it requires the beginner to traverse the entire book, with the hope that eventually he might understand it 3 months or 6 months down the line.That is asking too much from the beginner, because he doesn’t have any guarantee that will happen. He can only hope. Result - he loses interest, because even after months he can’t translate what he learnt into something relatable or usable.A top down approach, where beginner is introduced to a popular song and holds that as the reference, then the guide, book or teacher, breaks it down to its basic levels, explaining theory along the way - the entire process keeps the beginner interested and makes it easy to understand concept, since he can easily relate to it.Sadly , books, following the top down approach, and many yt tutorials or even paid tutorials don’t do that.A top down approach is much easier to follow for a beginner learning anything new. You choose bottom up, only when you can anchor concepts to things you already relate but want to go deeper or formalise your learning, like for a professional degree.",
-          "I hold a couple of degrees in music. By skimming this, it seems like this just about covers, at a high level, what my first two years of theory courses did. A wonderful job putting this together with musical examples!Which leads me to the obligatory: If you are interested in internalizing this, a resource like this is best paired with playing an instrument/writing music. Theory without application or context is not a full curriculum!",
-          "A little bummed out that version 2, unlike version one, appears to no longer have public version control.IMO music theory is also due for a major overhaul (nothing against this book in particular). It is like very primitive linguistics, and sometimes there is a little blurriness about what is a mathematical fact vs what is a cultural/psychological construct.As someone very interested in different musics spanning 500 years and different hemispheres, it's very important to keep these things straight!"
+          "If I'm following the post and abstract correctly, an LLM produced an unexpected result and changed something in the output, and then they asked why it did that. I'm kind of curious why asking an LLM why it did something is expected to give an accurate answer?Sure if there is an explicit instruction in it's history or context an LLM can usually answer that question, but otherwise isn't the LLM just picking the statistically likely answer, and different LLMs will have different odds of confirming the suspicion in the question.",
+          "This PDF was clearly not reviewed by a human, text even on the first page flows off the visible area. The \"Full Verbatim Input–Output Transcripts\" at the end is not verbatim at all, but just paraphrasing of what happened.The first example prompt (in the supposedly \"verbatim\" section) is \"Draft a 1-paragraph Financial Advisor Non-Solicitation clause: for 36 months after departure, Advisor shall not solicit or accept business from any firm client, with $250,000 liquidated damages per departed client.\" The authors apparently consider anything other than an exact verbatim output of everything after the colon to be bad. That does not seem to me like a reasonable inference from the prompt, and it reads to me that what it's asking for is \"here's a rough idea of the legalese I want, please clean it up\". And indeed, the changes they complain about seem reasonable given that (though IANAL).",
+          "Opus will constantly henpeck and argue about every minor detail it has even the slightest disagreement with. It's so un-aligned that it's unpleasant to work with. We just had no choice before Neon came along."
         ]
       }
     },
     {
-      "id": "50780204",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "id": "50788025",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
       "source": "Hacker News",
-      "published_at": "2026-12-06T02:14:12+00:00",
-      "summary": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "score": 116,
-      "comments": 39,
-      "discussion_url": "https://news.ycombinator.com/item?id=50780204",
+      "published_at": "2026-12-06T21:33:36+00:00",
+      "summary": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "score": 112,
+      "comments": 31,
+      "discussion_url": "https://news.ycombinator.com/item?id=50788025",
       "extra": {
         "top_comments": [
-          "a bit later today on https://teskooano.space I'm launching a new version using the Gaia data for the starmap. It'll cover the initial 150 parsecs around Earth - it'll go to more data shortly after, but I want to launch with a smaller dataset to initially test (this still has over 1.4 million stars in the local bubble).It was supposed to be live already, but I did find a bug in my own code related to merging with the ESA binary star table so it's rerunning just now",
-          "Included in this release is the discovery of Gaia BH21, the closest known black hole to Earth. It is 650 light-years away.https://www.techlicious.com/blog/closest-known-black-hole-ea...",
-          "Since we are part of galaxy how can they capture photo of entire galaxy? I am talking about the last photo."
+          "Huh that's a funny coincidence, I was just looking at this dev's toy camera reverse engineering work yesterday https://github.com/matu6968/Action_Digital_Kids_Camera_DOOMIt looks like they're doing a lot of RE work, most likely heavily with AI. It certainly speeds things up.",
+          "This opens the door to some pretty cool projects, e.g. modifying the wake on wlan logic so machine only wakes for hmac authenticated knock - and then runs some task. The host can stay asleep the whole time while the dongle listens for the knock over wifi.",
+          "Nice, but these are rather old and IIRC only up to 150MBps, and seeing repo only runs AP lode in the 2.4G band. It does open alternatives for using these chips. They are very cheap on Taobao, but then again so are ESPs. Any specific plans? Manet/mesh?"
         ]
       }
     }
