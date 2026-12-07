@@ -51,7 +51,7 @@ export default {
     },
     search: {
       title: "搜索",
-      searchBarPlaceholder: "搜索些什么",
+      searchBarPlaceholder: "搜索文章标题、正文或 #标签...",
     },
     tableOfContents: {
       title: "目录",

@@ -128,13 +128,14 @@ export default (() => {
 
   CalendarHeatmap.css = `
   .calendar-heatmap {
-    margin-bottom: 14px;
+    margin-bottom: 16px;
     width: 100%;
+    box-sizing: border-box;
   }
   .cal-heatmap-grid {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 6px;
     width: 100%;
   }
   .cal-heatmap-row {
@@ -145,10 +146,11 @@ export default (() => {
   }
   .cal-heatmap-label {
     font-size: 0.8rem;
-    color: var(--gray);
-    width: 48px;
+    color: var(--text-muted, var(--gray));
+    width: 50px;
     flex-shrink: 0;
     text-align: right;
+    white-space: nowrap;
   }
   .cal-heatmap-cells {
     display: flex;
@@ -160,39 +162,54 @@ export default (() => {
     flex: 1 1 0;
     min-width: 0;
     height: 26px;
-    border-radius: 4px;
+    border-radius: 5px;
     display: inline-block;
     background: var(--lightgray);
-    opacity: 0.5;
+    opacity: 0.45;
+    padding: 0;
     transition: transform 120ms ease, opacity 120ms ease;
   }
-  a.cal-heatmap-cell {
+  .calendar-heatmap a.cal-heatmap-cell.internal {
     cursor: pointer;
+    padding: 0;
+    border-bottom: none;
+    line-height: normal;
   }
-  a.cal-heatmap-cell:hover {
-    transform: scaleY(1.15);
+  .calendar-heatmap a.cal-heatmap-cell.internal:hover {
+    transform: scaleY(1.12);
     opacity: 1;
   }
-  .cal-heatmap-cell[data-level="0"] { background: var(--accent); opacity: 0.18; }
-  .cal-heatmap-cell[data-level="1"] { background: var(--accent); opacity: 0.4; }
-  .cal-heatmap-cell[data-level="2"] { background: var(--accent); opacity: 0.6; }
-  .cal-heatmap-cell[data-level="3"] { background: var(--accent); opacity: 0.8; }
+  .cal-heatmap-cell[data-level="0"] { background: var(--accent); opacity: 0.2; }
+  .cal-heatmap-cell[data-level="1"] { background: var(--accent); opacity: 0.42; }
+  .cal-heatmap-cell[data-level="2"] { background: var(--accent); opacity: 0.62; }
+  .cal-heatmap-cell[data-level="3"] { background: var(--accent); opacity: 0.82; }
   .cal-heatmap-cell[data-level="4"] { background: var(--accent); opacity: 1; }
   .cal-heatmap-date {
     flex: 1 1 0;
     min-width: 0;
     font-size: 0.72rem;
-    color: var(--gray);
+    color: var(--text-muted, var(--gray));
     text-align: center;
     white-space: nowrap;
+    font-variant-numeric: tabular-nums;
   }
   .cal-heatmap-dates {
-    margin-top: 1px;
+    margin-top: 2px;
   }
   @media (max-width: 800px) {
-    .cal-heatmap-cell { height: 20px; }
-    .cal-heatmap-date { font-size: 0.62rem; }
-    .cal-heatmap-label { width: 36px; font-size: 0.72rem; }
+    .calendar-heatmap {
+      padding: 10px 10px 8px;
+      border-radius: 10px;
+      background: var(--bg-secondary, var(--light));
+      border: 1px solid var(--border, var(--lightgray));
+      margin-bottom: 14px;
+    }
+    .cal-heatmap-grid { gap: 6px; }
+    .cal-heatmap-row { gap: 8px; }
+    .cal-heatmap-cells { gap: 5px; }
+    .cal-heatmap-cell { height: 26px; border-radius: 5px; }
+    .cal-heatmap-date { font-size: 0.68rem; }
+    .cal-heatmap-label { width: 46px; font-size: 0.75rem; }
   }
   `
   return CalendarHeatmap

@@ -86,7 +86,8 @@ let index = new FlexSearch.Document<Item>({
 
 const p = new DOMParser()
 const fetchContentCache: Map<FullSlug, Element[]> = new Map()
-const contextWindowWords = 30
+const snippetWindowChars = 138
+const snippetLeadChars = 38
 const numSearchResults = 8
 const numTagResults = 5
 
@@ -104,61 +105,59 @@ const tokenizeTerm = (term: string) => {
 
 const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 
-const highlightToken = (token: string, searchToken: string) => {
-  const regex = new RegExp(escapeRegExp(searchToken), "gi")
+const highlightMatches = (value: string, terms: string[]) => {
+  if (terms.length === 0) return escapeHTML(value)
+  const regex = new RegExp(terms.map(escapeRegExp).join("|"), "gi")
   let cursor = 0
   let output = ""
-  for (const match of token.matchAll(regex)) {
+  for (const match of value.matchAll(regex)) {
     const index = match.index ?? 0
-    output += escapeHTML(token.slice(cursor, index))
+    if (match[0].length === 0) continue
+    output += escapeHTML(value.slice(cursor, index))
     output += `<span class="highlight">${escapeHTML(match[0])}</span>`
     cursor = index + match[0].length
   }
-  return output + escapeHTML(token.slice(cursor))
+  return output + escapeHTML(value.slice(cursor))
 }
 
 function highlight(searchTerm: string, text: string, trim?: boolean) {
   const tokenizedTerms = tokenizeTerm(searchTerm)
-  let tokenizedText = text.split(/\s+/).filter((t) => t !== "")
-
-  let startIndex = 0
-  let endIndex = tokenizedText.length - 1
-  if (trim) {
-    const includesCheck = (tok: string) =>
-      tokenizedTerms.some((term) => tok.toLowerCase().startsWith(term.toLowerCase()))
-    const occurrencesIndices = tokenizedText.map(includesCheck)
-
-    let bestSum = 0
-    let bestIndex = 0
-    for (let i = 0; i < Math.max(tokenizedText.length - contextWindowWords, 0); i++) {
-      const window = occurrencesIndices.slice(i, i + contextWindowWords)
-      const windowSum = window.reduce((total, cur) => total + (cur ? 1 : 0), 0)
-      if (windowSum >= bestSum) {
-        bestSum = windowSum
-        bestIndex = i
-      }
-    }
-
-    startIndex = Math.max(bestIndex - contextWindowWords, 0)
-    endIndex = Math.min(startIndex + 2 * contextWindowWords, tokenizedText.length - 1)
-    tokenizedText = tokenizedText.slice(startIndex, endIndex)
+  if (!trim) {
+    return highlightMatches(text, tokenizedTerms)
   }
 
-  const slice = tokenizedText
-    .map((tok) => {
-      // see if this tok is prefixed by any search terms
-      for (const searchTok of tokenizedTerms) {
-        if (tok.toLowerCase().includes(searchTok.toLowerCase())) {
-          return highlightToken(tok, searchTok)
-        }
-      }
-      return escapeHTML(tok)
-    })
-    .join(" ")
+  const normalized = text.replace(/\s+/g, " ").trim()
+  if (!normalized) return ""
 
-  return `${startIndex === 0 ? "" : "..."}${slice}${
-    endIndex === tokenizedText.length - 1 ? "" : "..."
-  }`
+  const lowerText = normalized.toLowerCase()
+  let firstMatchIndex = -1
+  for (const term of tokenizedTerms) {
+    const idx = lowerText.indexOf(term.toLowerCase())
+    if (idx !== -1 && (firstMatchIndex === -1 || idx < firstMatchIndex)) {
+      firstMatchIndex = idx
+    }
+  }
+
+  let start = firstMatchIndex === -1 ? 0 : Math.max(0, firstMatchIndex - snippetLeadChars)
+  let end = Math.min(normalized.length, start + snippetWindowChars)
+
+  if (start > 0 && /[A-Za-z0-9]/.test(normalized[start - 1]) && /[A-Za-z0-9]/.test(normalized[start])) {
+    const nextSpace = normalized.indexOf(" ", start)
+    if (nextSpace !== -1 && nextSpace - start <= 16) {
+      start = nextSpace + 1
+    }
+  }
+
+  if (end < normalized.length && /[A-Za-z0-9]/.test(normalized[end - 1]) && /[A-Za-z0-9]/.test(normalized[end])) {
+    const prevSpace = normalized.lastIndexOf(" ", end)
+    if (prevSpace > start && end - prevSpace <= 16) {
+      end = prevSpace
+    }
+  }
+
+  const snippet = normalized.slice(start, end).trim()
+  const highlighted = highlightMatches(snippet, tokenizedTerms)
+  return `${start > 0 ? "..." : ""}${highlighted}${end < normalized.length ? "..." : ""}`
 }
 
 function highlightHTML(searchTerm: string, el: HTMLElement) {
@@ -214,6 +213,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
   const searchBar = searchElement.querySelector(".search-bar") as HTMLInputElement
   if (!searchBar) return
 
+  const closeButton = searchElement.querySelector(".search-close") as HTMLButtonElement | null
+
   const searchLayout = searchElement.querySelector(".search-layout") as HTMLElement
   if (!searchLayout) return
 
@@ -250,7 +251,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
 
   function showSearch(searchTypeNew: SearchType) {
     searchType = searchTypeNew
-    if (sidebar) sidebar.style.zIndex = "1"
+    if (sidebar) sidebar.style.zIndex = "8500"
     container.classList.add("active")
     searchBar.focus()
   }
@@ -356,21 +357,34 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     return new URL(resolveRelative(currentSlug, slug), location.toString())
   }
 
+  const formatFolderPath = (slug: FullSlug): string => {
+    const parts = slug.split("/").slice(0, -1)
+    if (parts.length === 0) return ""
+    return parts
+      .map((seg) => {
+        try {
+          return decodeURIComponent(seg)
+        } catch {
+          return seg
+        }
+      })
+      .join(" / ")
+  }
+
   const resultToHTML = ({ slug, title, content, tags }: Item) => {
     const htmlTags = tags.length > 0 ? `<ul class="tags">${tags.join("")}</ul>` : ``
+    const folderPath = formatFolderPath(slug)
+    const htmlPath = folderPath ? `<div class="card-path">${escapeHTML(folderPath)}</div>` : ``
     const itemTile = document.createElement("a")
     itemTile.classList.add("result-card")
     itemTile.id = slug
     itemTile.href = resolveUrl(slug).toString()
     itemTile.innerHTML = `
+      ${htmlPath}
       <h3 class="card-title">${title}</h3>
       ${htmlTags}
       <p class="card-description">${content}</p>
     `
-    itemTile.addEventListener("click", (event) => {
-      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
-      hideSearch()
-    })
 
     const handler = (event: MouseEvent) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -380,6 +394,11 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     async function onMouseEnter(ev: MouseEvent) {
       if (!ev.target) return
       const target = ev.target as HTMLInputElement
+      if (currentHover && currentHover !== target) {
+        currentHover.classList.remove("focus")
+      }
+      target.classList.add("focus")
+      currentHover = target
       await displayPreview(target)
     }
 
@@ -395,16 +414,15 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     removeAllChildren(results)
     if (finalResults.length === 0) {
       results.innerHTML = `<a class="result-card no-match">
-          <h3>No results.</h3>
-          <p>Try another search term?</p>
+          <h3 class="card-title">无匹配结果</h3>
+          <p class="card-description">换个关键词试试，或输入 #标签 按标签检索</p>
       </a>`
     } else {
       results.append(...finalResults.map(resultToHTML))
     }
 
-    if (finalResults.length === 0 && preview) {
-      // no results, clear previous preview
-      removeAllChildren(preview)
+    if (finalResults.length === 0) {
+      if (preview) removeAllChildren(preview)
     } else {
       // focus on first result, then also dispatch preview immediately
       const firstChild = results.firstElementChild as HTMLElement
@@ -437,6 +455,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
 
   async function displayPreview(el: HTMLElement | null) {
     if (!searchLayout || !enablePreview || !el || !preview) return
+    if (window.getComputedStyle(preview).display === "none") return
     const slug = el.id as FullSlug
     const innerDiv = await fetchContent(slug).then((contents) =>
       contents.flatMap((el) => [...highlightHTML(currentSearchTerm, el as HTMLElement).children]),
@@ -456,12 +475,18 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
   async function onType(e: HTMLElementEventMap["input"]) {
     if (!searchLayout || !index) return
     currentSearchTerm = (e.target as HTMLInputElement).value
-    searchLayout.classList.toggle("display-results", currentSearchTerm !== "")
-    searchType = currentSearchTerm.startsWith("#") ? "tags" : "basic"
+    const trimmed = currentSearchTerm.trim()
+    searchLayout.classList.toggle("display-results", trimmed !== "")
+    if (trimmed === "") {
+      removeAllChildren(results)
+      if (preview) removeAllChildren(preview)
+      return
+    }
+    searchType = trimmed.startsWith("#") ? "tags" : "basic"
 
     let searchResults: DefaultDocumentSearchResults<Item>
     if (searchType === "tags") {
-      currentSearchTerm = currentSearchTerm.substring(1).trim()
+      currentSearchTerm = trimmed.substring(1).trim()
       const separatorIndex = currentSearchTerm.indexOf(" ")
       if (separatorIndex != -1) {
         // search by title and content index and then filter by tag (implemented in flexsearch)
@@ -489,6 +514,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
         })
       }
     } else if (searchType === "basic") {
+      currentSearchTerm = trimmed
       searchResults = await index.searchAsync({
         query: currentSearchTerm,
         limit: numSearchResults,
@@ -511,10 +537,15 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     await displayResults(finalResults)
   }
 
+  const onSearchButtonClick = () => showSearch("basic")
   document.addEventListener("keydown", shortcutHandler)
   window.addCleanup(() => document.removeEventListener("keydown", shortcutHandler))
-  searchButton.addEventListener("click", () => showSearch("basic"))
-  window.addCleanup(() => searchButton.removeEventListener("click", () => showSearch("basic")))
+  searchButton.addEventListener("click", onSearchButtonClick)
+  window.addCleanup(() => searchButton.removeEventListener("click", onSearchButtonClick))
+  if (closeButton) {
+    closeButton.addEventListener("click", hideSearch)
+    window.addCleanup(() => closeButton.removeEventListener("click", hideSearch))
+  }
   searchBar.addEventListener("input", onType)
   window.addCleanup(() => searchBar.removeEventListener("input", onType))
 
