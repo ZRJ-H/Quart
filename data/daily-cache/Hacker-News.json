@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-07T11:00:27.246937+08:00",
+  "cached_at": "2026-12-07T16:44:14.479521+08:00",
   "articles": [
     {
       "id": "50784883",
@@ -8,8 +8,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-06T16:04:41+00:00",
       "summary": "Making open-source models reliable research assistants for mathematicians",
-      "score": 803,
-      "comments": 295,
+      "score": 886,
+      "comments": 315,
       "discussion_url": "https://news.ycombinator.com/item?id=50784883",
       "extra": {
         "top_comments": [
@@ -26,13 +26,14 @@
       "source": "Hacker News",
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "score": 484,
-      "comments": 295,
+      "score": 630,
+      "comments": 354,
       "discussion_url": "https://news.ycombinator.com/item?id=50787332",
       "extra": {
         "top_comments": [
-          "thank you marc",
-          "I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities."
+          "> In all, “there were 50 or 60 investigations”So this isn't a one off event. One thing worth noting: Lutnick previously chaired Cantor Fitzgerald, which reported 3.5 million shares of NVDA in 2025. While he stepped down as chairman when he took the US Sec of Commerce position, the new and current chairman is Brandon Lutnick, his son.",
+          "I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities.",
+          "thank you marc"
         ]
       }
     },
@@ -43,8 +44,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-06T16:20:37+00:00",
       "summary": "Cracking the cryptogram in a Zürich law firm's window",
-      "score": 442,
-      "comments": 74,
+      "score": 517,
+      "comments": 81,
       "discussion_url": "https://news.ycombinator.com/item?id=50785014",
       "extra": {
         "top_comments": [
@@ -55,20 +56,38 @@
       }
     },
     {
-      "id": "50785772",
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
+      "id": "50790743",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "url": "https://chetaslua.github.io/pelican-ride/",
       "source": "Hacker News",
-      "published_at": "2026-12-06T17:44:04+00:00",
-      "summary": "How fast can you break an elliptic curve?",
-      "score": 234,
-      "comments": 69,
-      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+      "published_at": "2026-12-07T03:41:28+00:00",
+      "summary": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "score": 426,
+      "comments": 87,
+      "discussion_url": "https://news.ycombinator.com/item?id=50790743",
       "extra": {
         "top_comments": [
-          "This is Nick Sullivan. Reading between the lines here, my guess is he thinks that a site where you can demonstrate Python code breaking a toy/model curve with a new attack is imminently going to be valuable. You might not be able to do that demonstration, with a leaderboard, against P-256 --- at (say) 80 bits of security, a demonstrated exploit is still an 8-figure proposition; call it 7 figures with AI assistance --- but you can show a gradient of effort/cost for a series of model curves, and people will get the idea.",
-          "From the title I kinda hoped it was going to have me pull out a calculator and do it by hand.",
-          "The kerning that makes 2^126 read like 2^1 26 is unacceptably bad."
+          "I have to say, I don't know what I was expecting before clicking the link, but it definitely wasn't that. Very cool animation!",
+          "No idea of the effort put into this in the age of AI. And it makes me sad.",
+          "Took me a minute to realize it was interactive! (controls at bottom of screen)"
+        ]
+      }
+    },
+    {
+      "id": "50790089",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T01:58:58+00:00",
+      "summary": "Anonymous Lean proof of resolution of singularities",
+      "score": 373,
+      "comments": 226,
+      "discussion_url": "https://news.ycombinator.com/item?id=50790089",
+      "extra": {
+        "top_comments": [
+          "This article [1] tries to quantify the rate of math discoveries and concludes that we have seen the equivalent of 25 years worth of normal progress in the field in the past six months.The biggest question in the world right now is: can this be repeated in other fields? And most specifically, can it be done in medicine? I don't think there's any question I care about more right now than this. Nothing else has a greater potential impact on our lives. If we can solve medicine the way we're solving math right now, we'll all get more time to spend solving everything else.[1] https://defensesindepth.bio/quantifying-the-mathocalypse/",
+          "While I'm not an expert in this field, it seems like a groundbreaking result in Algebraic Geometry and Mathematics in general. To give some context, Heisuke Hironaka got Fields Medal for proving a restricted version of this problem and this has remained open for last 60 years.",
+          "Wild near-sci-fi thought: what if the author here turns out to be an agent swarm trying to prove its worth, and the proof was exfiltrated from a frontier lab to Princeton for publication?"
         ]
       }
     },
@@ -79,14 +98,14 @@
       "source": "Hacker News",
       "published_at": "2026-12-06T22:53:09+00:00",
       "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "score": 178,
-      "comments": 42,
+      "score": 372,
+      "comments": 100,
       "discussion_url": "https://news.ycombinator.com/item?id=50788769",
       "extra": {
         "top_comments": [
           "Reading this tweet, I thought that Claude would just randomly prepare bug reports for Anthropic. But it turns out this only happens if you run the /feedback command.Edit: Nevermind, the docs say Claude will call the tool automatically in any of these cases:- A tool or command keeps failing- It can’t help with something you asked for- You point out a mistake it made, or it notices one- You ask it to file feedbackYou can disable it by setting Claude-drafted feedback to off in /config.https://code.claude.com/docs/en/tools-reference#sendfeedback...btw you should also set DISABLE_TELEMETRY=1 in your shell.",
-          "The feedback drafting was added in August.https://code.claude.com/docs/en/tools-reference#sendfeedback...",
-          "New behavior in a recent Claude release. Pretty wild and egregious move on A’s part to grab those tokens."
+          "This is a tiny number of tokens, it's not exactly worth tracking.If Anthropic makes a change that increases your token usage by 50% then that's obviously worth worrying about.Preparing a small text bug report within your session, not worth getting worked up about. Claude constantly makes thousands of decisions of how many tokens to use for what as you use it, and trying to micro-manage one of those decisions is a fool's errand.",
+          "Man, I really want to use Claude for the best models, but between the apparent sabotage of ML tasks, stuff like this, and such an annoying attitude towards things like reverse engineering your own TV, I just can’t get into it."
         ]
       }
     },
@@ -97,50 +116,32 @@
       "source": "Hacker News",
       "published_at": "2026-12-06T20:29:13+00:00",
       "summary": "NSA weighing restrictions on AI-powered cryptography work",
-      "score": 177,
-      "comments": 147,
+      "score": 299,
+      "comments": 296,
       "discussion_url": "https://news.ycombinator.com/item?id=50787397",
       "extra": {
         "top_comments": [
-          "I don't even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I'm increasingly feeling like encryption may simply just be dead. We now have this magical device that appears to be able to prove crazy difficult RH level problems for a few million dollars. They need to immediately run this algorithm and improve that P≠NP, factoring is secure, post quantum crypto is secure, and in general that everything we thought really is true. If they do, then the general picture we had was correct and we can rest easy. But this problem will get no better as long as time keeps going on and this doesn't happen.",
           "This move suggests to me that NSA believes that there exist major classical cryptanalytical weakness in popular cryptographic schemes, either beyond or more broadly applicable than eg the n^1/3 algorithm discussed for ECC. Perhaps because they already discovered those weaknesses years ago, or perhaps just because they're freaked out by recent AI lab research.NSA can be certain that these weaknesses will be discovered by researchers outside the USA in the near future, but they would believe restrictions on US-based researchers might buy a few extra months to transition to PQC.On the other hand, if that's all wrong, and NSA are not aware of other major/broad weaknesses re classical cryptanalysis, then this just sounds like self-destructive turf wars.",
+          "I don't even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I'm increasingly feeling like encryption may simply just be dead. We now have this magical device that appears to be able to prove crazy difficult RH level problems for a few million dollars. They need to immediately run this algorithm and improve that P≠NP, factoring is secure, post quantum crypto is secure, and in general that everything we thought really is true. If they do, then the general picture we had was correct and we can rest easy. But this problem will get no better as long as time keeps going on and this doesn't happen.",
           "This was a concern I had when I heard that frontier labs were working with the NSA. My thinking was that this might lead the government to fear frontier labs and to imagine that they might be justified in nationalizing them.Seems like things are inevitably heading in the usual direction, where powerful people pick the winners and losers."
         ]
       }
     },
     {
-      "id": "50788570",
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "id": "50785772",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
       "source": "Hacker News",
-      "published_at": "2026-12-06T22:32:45+00:00",
-      "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "score": 136,
-      "comments": 52,
-      "discussion_url": "https://news.ycombinator.com/item?id=50788570",
+      "published_at": "2026-12-06T17:44:04+00:00",
+      "summary": "How fast can you break an elliptic curve?",
+      "score": 264,
+      "comments": 77,
+      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
       "extra": {
         "top_comments": [
-          "If I'm following the post and abstract correctly, an LLM produced an unexpected result and changed something in the output, and then they asked why it did that. I'm kind of curious why asking an LLM why it did something is expected to give an accurate answer?Sure if there is an explicit instruction in it's history or context an LLM can usually answer that question, but otherwise isn't the LLM just picking the statistically likely answer, and different LLMs will have different odds of confirming the suspicion in the question.",
-          "This PDF was clearly not reviewed by a human, text even on the first page flows off the visible area. The \"Full Verbatim Input–Output Transcripts\" at the end is not verbatim at all, but just paraphrasing of what happened.The first example prompt (in the supposedly \"verbatim\" section) is \"Draft a 1-paragraph Financial Advisor Non-Solicitation clause: for 36 months after departure, Advisor shall not solicit or accept business from any firm client, with $250,000 liquidated damages per departed client.\" The authors apparently consider anything other than an exact verbatim output of everything after the colon to be bad. That does not seem to me like a reasonable inference from the prompt, and it reads to me that what it's asking for is \"here's a rough idea of the legalese I want, please clean it up\". And indeed, the changes they complain about seem reasonable given that (though IANAL).",
-          "Opus will constantly henpeck and argue about every minor detail it has even the slightest disagreement with. It's so un-aligned that it's unpleasant to work with. We just had no choice before Neon came along."
-        ]
-      }
-    },
-    {
-      "id": "50788025",
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T21:33:36+00:00",
-      "summary": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "score": 112,
-      "comments": 31,
-      "discussion_url": "https://news.ycombinator.com/item?id=50788025",
-      "extra": {
-        "top_comments": [
-          "Huh that's a funny coincidence, I was just looking at this dev's toy camera reverse engineering work yesterday https://github.com/matu6968/Action_Digital_Kids_Camera_DOOMIt looks like they're doing a lot of RE work, most likely heavily with AI. It certainly speeds things up.",
-          "This opens the door to some pretty cool projects, e.g. modifying the wake on wlan logic so machine only wakes for hmac authenticated knock - and then runs some task. The host can stay asleep the whole time while the dongle listens for the knock over wifi.",
-          "Nice, but these are rather old and IIRC only up to 150MBps, and seeing repo only runs AP lode in the 2.4G band. It does open alternatives for using these chips. They are very cheap on Taobao, but then again so are ESPs. Any specific plans? Manet/mesh?"
+          "This is Nick Sullivan. Reading between the lines here, my guess is he thinks that a site where you can demonstrate Python code breaking a toy/model curve with a new attack is imminently going to be valuable. You might not be able to do that demonstration, with a leaderboard, against P-256 --- at (say) 80 bits of security, a demonstrated exploit is still an 8-figure proposition; call it 7 figures with AI assistance --- but you can show a gradient of effort/cost for a series of model curves, and people will get the idea.",
+          "From the title I kinda hoped it was going to have me pull out a calculator and do it by hand.",
+          "Why stop at 384 bits? It’s not like it’s too slow. And if the algorithm gets weakened it’s good to have a big buffer."
         ]
       }
     }
