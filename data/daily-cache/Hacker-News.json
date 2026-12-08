@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-07T16:44:14.479521+08:00",
+  "cached_at": "2026-12-08T11:00:27.570672+08:00",
   "articles": [
     {
-      "id": "50784883",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "id": "50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News",
-      "published_at": "2026-12-06T16:04:41+00:00",
-      "summary": "Making open-source models reliable research assistants for mathematicians",
-      "score": 886,
-      "comments": 315,
-      "discussion_url": "https://news.ycombinator.com/item?id=50784883",
-      "extra": {
-        "top_comments": [
-          "What's most impressive is that they're only a 35 on the Artificial Analysis Intelligence index, and some of the models that they compare themselves to are triple the size (hy4 is 800b parameters, 50b active), and they _still_ found all this interesting stuff.I'd bet money that the newest local qwen models, with the right harnesses, could also find interesting new results in math",
-          "Since there is some confusion about whether 65 is the total number of problems solved or just the age (in years) of one problem solved ...> A total of 65 open mathematical problems were solved by Tencent's systems out of the 140 benchmark problems:> • 52 problems were solved directly by the standalone Hy4 model.> • 13 additional problems were solved when Hy4 was paired with HyProver (their multi-agent theorem-proving system).",
-          "Interestingly, it looks like Hy4-Flash is extremely good at lean as well - I have been running AutoFormBench[1,2], a Lean formalization benchmark on some locally hosted and cloud models. On the same subset of 74 questions -Astra 6.2 gets 74%, 6.0 63%.Hy4-Flash is the next best, at 32%, then GLM5.3 Flash (NVFP4) is far behind at 9.5%, below GPT-5.6 Sol at and Inkling 2 Mini which both score 15%.Qwen4-35B-A3B is so far behind I think my deployment is broken, matching Bonsai 2.5 27B at 1/74...[1] https://github.com/facebookresearch/autoformbench[2] https://github.com/facebookresearch/autoformbench/blob/main/..."
-        ]
-      }
-    },
-    {
-      "id": "50787332",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T20:21:36+00:00",
-      "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "score": 630,
-      "comments": 354,
-      "discussion_url": "https://news.ycombinator.com/item?id=50787332",
-      "extra": {
-        "top_comments": [
-          "> In all, “there were 50 or 60 investigations”So this isn't a one off event. One thing worth noting: Lutnick previously chaired Cantor Fitzgerald, which reported 3.5 million shares of NVDA in 2025. While he stepped down as chairman when he took the US Sec of Commerce position, the new and current chairman is Brandon Lutnick, his son.",
-          "I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities.",
-          "thank you marc"
-        ]
-      }
-    },
-    {
-      "id": "50785014",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T16:20:37+00:00",
-      "summary": "Cracking the cryptogram in a Zürich law firm's window",
-      "score": 517,
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree.One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:https://susam.net/msc-maths.htmlThank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+      "score": 705,
       "comments": 81,
-      "discussion_url": "https://news.ycombinator.com/item?id=50785014",
+      "discussion_url": "https://news.ycombinator.com/item?id=50798828",
       "extra": {
         "top_comments": [
-          "Being from a rural place, I used to treasure any material that seemed to have perfection - a glossy white paper, a carton box with perfect edges, a wood piece with perfect geometry.. Not any more. The machine-made perfection now appears so synthetic and junk-like while the imperfect, random things appear organic and natural - something to be treasured.Also, I used to treasure nice puzzles, unsolved math problems, Yakov Perelman's books, chess problems, simple and elegant math proofs. Not any more. The proofs now look machine-made with obscure logs and no 'aha' moment for a common man, chess has become less charming due to awareness of machine monsters that are vastly powerful than humans, nice blog articles turn out to be machine output.Humans desperately looking to get excited about some puzzle being solved, some hypothesis being proved, some mystery being cracked. Wonder how long before we get bored of achievement, creativity, invention",
-          "Here's your sign to re/read Edgar Allan Poe's story called The Gold Bug.Under 30 pages of classic awesomeness, featuring a step-by-step intro to solving substitution ciphers.https://archive.org/details/goldbug00poee/page/10/mode/2up",
-          "I like this kind of substitution ciphers where there is some chance that you can work it out by hand. Assuming you are familiar with the plaintext language I guess, I might have given up on Latin.One of the games I played recently has some cipher text[1], and the developer has kindly built a \"codex\" function into the game where you can manually assign letters to decrypt the text. That was fun.[1] See 3rd screenshot here: https://play.date/games/catchadiablos/"
+          "That's incredible, congratulations!In terms of this being a rewarding hobby -- I listened to someone give a talk a while back about losing their multi-million dollar business, and falling in financial ruin. I forget the details, but the gist of his story had a lot to do with things happening that were beyond his control. One of the things he did after was pursue an advanced degree in physics, and one of his stated reasons was that he knew that his own knowledge is something that no one would be able to take away from him. It kinda stuck with me, and I suspect as we further delve into this AI world, more and more people will see the value in learning for learning's sake. Congrats, again!",
+          "Good for you.I just this weekend took a language exam, and as I was sitting there in the exam hall, I thought to myself \"At least it's not like those brutal three hour long maths exams.\"I recall thinking even then, and that was about ten years ago for my last one, how draining a three hour maths exam was and how physically demanding it was to pay attention and keep thinking all the way through. Definitely a younger person's game (there is a strong link between physical fitness and success in the historically brutal Cambridge maths tripos exams). How were they for you?",
+          "congrats, susam! six years of studying math alongside a full-time job and seeing it through takes some serious grit! (I did a one year work-study program in college and I hated it so much - have real special admiration for folks who endure that :)you started your degree two years before chatgpt came out, and by the time you finished, AI had gotten pretty damn good at some pretty advanced math.i'm curious how much you leaned on ai/chatgpt/claude, if at all, during the last couple of years of your degree. did you find it useful for working through proofs, developing intuition, or understanding more abstract concepts?given how much has changed, particularly in the last few months, would you approach learning math any differently if you were starting today?"
         ]
       }
     },
     {
-      "id": "50790743",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "url": "https://chetaslua.github.io/pelican-ride/",
+      "id": "50797510",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
       "source": "Hacker News",
-      "published_at": "2026-12-07T03:41:28+00:00",
-      "summary": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "score": 426,
-      "comments": 87,
-      "discussion_url": "https://news.ycombinator.com/item?id=50790743",
+      "published_at": "2026-12-07T17:00:54+00:00",
+      "summary": "They are vibecoding in the field",
+      "score": 458,
+      "comments": 269,
+      "discussion_url": "https://news.ycombinator.com/item?id=50797510",
       "extra": {
         "top_comments": [
-          "I have to say, I don't know what I was expecting before clicking the link, but it definitely wasn't that. Very cool animation!",
-          "No idea of the effort put into this in the age of AI. And it makes me sad.",
-          "Took me a minute to realize it was interactive! (controls at bottom of screen)"
+          "Seeing this a lot with internal tools churn at several software co's i'm familiar with. If your internal software tool causes enough friction, someone somewhere, engineer or not, will vibe-code their way past your rough edges.I've seen this go both ways now, with management edicts banning vibecoded tool to preserve the internal politics/power of the current tool. I've also seen more dynamic teams embrace and extend support by making their APIs easier to consume for a wider audience of tool makers and just accept the new reality.Given these vibe-coded tools are sometimes forged by necessity, they are often signposting the tooling you should have been making in the first place. How much friction is \"enough\" to cause someone to try and vibecode a solution is falling all the time as the AI tools get better too.",
+          "Part of my work is to assist developing countries with maritime surveillance tools, for them to combat illegal, unreported, and unregulated fishing (IUU), and various other crimes (human trafficking, smuggling, etc.).Some of these countries are micro nations with barely any resources, and most are located in high-traffic areas like the central America, Caribbean, coasts of Africa, some places in Asia. The program that employs me is well-funded, and some of the things we do is to develop surveillance tools / platforms they can use, as well as provide them with data. To put it in perspective, some of these were so underdeveloped and underfunded that they had no effective way to monitor their own exclusive economic zones. Shoestring budget where they'd use free marine traffic accounts for monitoring, and google sheets or pen and paper for analysis.For the past year we've seen a small explosion in AI use among these partners, where they're now able to also develop their own tools using AI. They still use the platform we've developed, but with the data we supply them, they're also able to build working tools that solve actual problems.",
+          "This is super cool! To share a story too: I work at Retool (I guess you could say a vibe coding platform for enterprises).And the other day, I saw a Stripe payment come in from the US Navy. What in the world was the US Navy doing with my small, dinky startup? Well, I reached out, and found out it was the Army Corp of Engineers who had a problem. Apparently they were dredging the ports across the US (https://www.sam.usace.army.mil/Missions/Civil-Works/Navigati...), and during dredges, they are required to file reports when they run into populations of sea turtles. These reports are all done by paper, the Navy hates doing them, and they suspect it doesn't go anywhere (you have a huge stack of paper at the end, you give them to somebody, and you hope somebody does something about it). The non-engineer (well, at least they weren't a software engineer), decided to replace this whole system with a vibe coded mobile app that does simple CRUD data entry into a database, which is much more robust, but also way easier for somebody to use (mobile app, uses your GPS to get latlong, upload photos, etc.). And now they have all turtle dredging data in a database automatically (instead of people on shore doing manual data entry / OCR). Pretty cool! Not a use case that we would've seen before. I think it's easy for us on HN (myself included) to dismiss vibe coding, but there really are a ton of people who a) have great ideas for internal tolls, and b) never had the capability to code them up.(It is also intriguing that the types of software we see these \"field\" people building are... both a lot more mundane and more interesting? Technically, it's a lot of CRUD forms. But what they're inputting is pretty surprising (e.g. turtle population data)! I suppose the projects that are prioritized by a PM and have an engineer assigned to some extent selects for more \"ROI-y\" projects [which IMO are more boring].)(BTW, here's a dredging schedule I found on the army website: https://www.sam.usace.army.mil/Portals/46/docs/navigation/OP...)"
         ]
       }
     },
     {
-      "id": "50790089",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "id": "50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
-      "published_at": "2026-12-07T01:58:58+00:00",
-      "summary": "Anonymous Lean proof of resolution of singularities",
-      "score": 373,
-      "comments": 226,
-      "discussion_url": "https://news.ycombinator.com/item?id=50790089",
+      "published_at": "2026-12-07T21:06:26+00:00",
+      "summary": "https://agus.red/writeups/tcp-port-hijack/",
+      "score": 411,
+      "comments": 99,
+      "discussion_url": "https://news.ycombinator.com/item?id=50800677",
       "extra": {
         "top_comments": [
-          "This article [1] tries to quantify the rate of math discoveries and concludes that we have seen the equivalent of 25 years worth of normal progress in the field in the past six months.The biggest question in the world right now is: can this be repeated in other fields? And most specifically, can it be done in medicine? I don't think there's any question I care about more right now than this. Nothing else has a greater potential impact on our lives. If we can solve medicine the way we're solving math right now, we'll all get more time to spend solving everything else.[1] https://defensesindepth.bio/quantifying-the-mathocalypse/",
-          "While I'm not an expert in this field, it seems like a groundbreaking result in Algebraic Geometry and Mathematics in general. To give some context, Heisuke Hironaka got Fields Medal for proving a restricted version of this problem and this has remained open for last 60 years.",
-          "Wild near-sci-fi thought: what if the author here turns out to be an agent swarm trying to prove its worth, and the proof was exfiltrated from a frontier lab to Princeton for publication?"
+          "I could see this being an issue on a shared system like a bastion or jump box. I updated my kernel to the fixed one not even realizing the bug existed. The changelog regarding this is very terse. [1] I do not foresee this affecting most people as an initial attack vector but I could see it being a problem for a handful of people once someone has a shell. Auditd should be able to catch someone playing this game. Maybe something like: vi /etc/audit/rules.d/cve-2026-143532.rules # SO_REUSEPORT setsockopt by unpriv users -a always,exit -F arch=b64 -S setsockopt -F a1=1 -F a2=15 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_reuseport -a always,exit -F arch=b32 -S setsockopt -F a1=1 -F a2=15 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_reuseport # step 1 -a always,exit -F arch=b64 -S setsockopt -F a1=41 -F a2=26 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_v6only -a always,exit -F arch=b32 -S setsockopt -F a1=41 -F a2=26 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_v6only # the bind -a always,exit -F arch=b64 -S bind -F success=1 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_bind -a always,exit -F arch=b32 -S bind -F success=1 -F uid>=1000 -F auid>=1000 -k cve_2026_143532_bind augenrules --load Assuming an org is monitoring auditd in an in-house SIEM or splunk or something else and assuming unpriv users start at UID 1000. Adjust if this makes too much noise. Maybe canary test the rules in a small sub-set of servers first.[1] - https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18....",
+          "Author's writeup: https://agus.red/writeups/tcp-port-hijack/",
+          "This one doesn't seem that bad, since you're not vulnerable if the legitimate service supports IPv6, and you're not vulnerable if there's any reasons the attacker couldn't bind to the port besides it already being in use, in particular, the privilege check for ports < 1024."
         ]
       }
     },
     {
-      "id": "50788769",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "id": "50797973",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "Hacker News",
-      "published_at": "2026-12-06T22:53:09+00:00",
-      "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "score": 372,
-      "comments": 100,
-      "discussion_url": "https://news.ycombinator.com/item?id=50788769",
+      "published_at": "2026-12-07T17:37:36+00:00",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things?If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer?The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+      "score": 389,
+      "comments": 364,
+      "discussion_url": "https://news.ycombinator.com/item?id=50797973",
       "extra": {
         "top_comments": [
-          "Reading this tweet, I thought that Claude would just randomly prepare bug reports for Anthropic. But it turns out this only happens if you run the /feedback command.Edit: Nevermind, the docs say Claude will call the tool automatically in any of these cases:- A tool or command keeps failing- It can’t help with something you asked for- You point out a mistake it made, or it notices one- You ask it to file feedbackYou can disable it by setting Claude-drafted feedback to off in /config.https://code.claude.com/docs/en/tools-reference#sendfeedback...btw you should also set DISABLE_TELEMETRY=1 in your shell.",
-          "This is a tiny number of tokens, it's not exactly worth tracking.If Anthropic makes a change that increases your token usage by 50% then that's obviously worth worrying about.Preparing a small text bug report within your session, not worth getting worked up about. Claude constantly makes thousands of decisions of how many tokens to use for what as you use it, and trying to micro-manage one of those decisions is a fool's errand.",
-          "Man, I really want to use Claude for the best models, but between the apparent sabotage of ML tasks, stuff like this, and such an annoying attitude towards things like reverse engineering your own TV, I just can’t get into it."
+          "Learning for its own sake might actually be the most valuable thing you could possibly be doing in a time when it's so easy to simply skip it.I've been meaning to write a short essay on this for a while, but I haven't prioritized the effort. Since AI can greatly reduce the volume of critical thought required of you in a typical workday, I believe that scholarly hobbies have truly never been more important.Six years ago, I could go to work, solve hard problems, then come home and veg out to a movie or video game or something for the evening. A day like that was, in many ways, balanced.But for people who go to work and ask Claude to build things for them, or to analyze data sets, or to derive conclusions -- well, yes, they're still clearly thinking, but they're probably doing a lot less deep problem-solving and analysis than they used to. If they go from talking to Claude to scrolling reels when they get home, I think there's a very real risk of critical thought atrophy.So, yes, learn how to build an app. Study math. Read literary classics. Understand architecture, or gardening, or whatever strikes your fancy.Just don't expect to beat the AI at all these things. You should do it for you.",
+          "No, of course not. But marketing an app is about what it can do for the person using it and how much smoother it is than alternatives, not the personal journey of the person who made it. Some people do get interested in that stuff because they're fans of what you make, but I have never installed a piece of software because I was moved by the personal story of its creator.You're not applying for the job of software supplier; let the software speak for itself. You also mentioned the vibe-coded version thrown back at you by a rude person being extremely broken. In my view the distinguishing feature of software going forward is whether it's really polished - has the design be tested from every conceivable angle, is the code and installer tidy, tiny, and resource-efficient, did you polish every little detail of the thing. That's the stuff driveby critics don't have the patience or aptitude for. In my view the fashion in recent years of 'build it in public, fail early, fail often, take your users on a journey with you' is over. People wanted a vicarious sense of participation in something cool that they didn't have the personal skills for. Now almost everyone has technology that will help them realize their ideas, so the trend has moved mroe toward vision and product finish, so you need to present like Steve Jobs, showing off a small-but-perfectly-formed product that seems to do magic.",
+          "I was talking with my kids about this last night. This is what I shared:1. Your job is to fully and radically embrace the fact that AI is here to stay and it will continue to get amazingly powerful.2. With that knowledge, you need to accept that you don’t need to stuff your brain with random knowledge like the old days. Rather, you need to get really good at problem-solving (with AI) on the fly. Embrace being a nimble generalist who is so AI-pilled that they can literally do anything, across any domain.3. Focus on developing an awesome personality (soft skills). In a world where computers are taking over everything we used to define ourselves by, set yourself apart by having a fun and contagious and exciting personality. It will set you apart.I also explained that maybe 5% of current adults know and accept this reality, and that for many years to come they’ll be competing with people stuck in the stone age. Lean in on that disparity and make the most of it!"
         ]
       }
     },
     {
-      "id": "50787397",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "id": "50797321",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
       "source": "Hacker News",
-      "published_at": "2026-12-06T20:29:13+00:00",
-      "summary": "NSA weighing restrictions on AI-powered cryptography work",
-      "score": 299,
-      "comments": 296,
-      "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+      "published_at": "2026-12-07T16:44:34+00:00",
+      "summary": "Small acts of kindness matter more than you think (2023)",
+      "score": 293,
+      "comments": 182,
+      "discussion_url": "https://news.ycombinator.com/item?id=50797321",
       "extra": {
         "top_comments": [
-          "This move suggests to me that NSA believes that there exist major classical cryptanalytical weakness in popular cryptographic schemes, either beyond or more broadly applicable than eg the n^1/3 algorithm discussed for ECC. Perhaps because they already discovered those weaknesses years ago, or perhaps just because they're freaked out by recent AI lab research.NSA can be certain that these weaknesses will be discovered by researchers outside the USA in the near future, but they would believe restrictions on US-based researchers might buy a few extra months to transition to PQC.On the other hand, if that's all wrong, and NSA are not aware of other major/broad weaknesses re classical cryptanalysis, then this just sounds like self-destructive turf wars.",
-          "I don't even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I'm increasingly feeling like encryption may simply just be dead. We now have this magical device that appears to be able to prove crazy difficult RH level problems for a few million dollars. They need to immediately run this algorithm and improve that P≠NP, factoring is secure, post quantum crypto is secure, and in general that everything we thought really is true. If they do, then the general picture we had was correct and we can rest easy. But this problem will get no better as long as time keeps going on and this doesn't happen.",
-          "This was a concern I had when I heard that frontier labs were working with the NSA. My thinking was that this might lead the government to fear frontier labs and to imagine that they might be justified in nationalizing them.Seems like things are inevitably heading in the usual direction, where powerful people pick the winners and losers."
+          "In the morning i walk up to a coffee shop and on my way I pass a house where I know an elderly man lives. He gets the paper and when i see it I pick it up and walk up 4 or 5 steps to his porch and put it on a planter so he can reach it without bending down. To me, having a technical personality and likely on the spectrum somewhere, it was just an obvious issue with an easy fix so i do it. One morning, I was applying the fix and he came outside. The poor guy was almost overcome with emotion thanking me and how much it meant for him to not have to get down and up the steps for the paper every day. Seemingly trivial things can have a huge impact on people.",
+          "For the first time in years I sent out greeting cards to my friends. It took me an entire Saturday afternoon and more in postage than the cards cost but oh what a great feeling of connection I got, friends completely unexpecting physical mail, some who really needed a good boost. I'm going to work really hard on this habit.The reason I did this was because we had a hard thing happen not long ago and my friends were there for us. I decided I only wanted to draw them in closer still, as we age we're all we have.",
+          "On my first trip to the states, random elderly couple paid for my coffee because my international card did not work, they didn’t even ask me, they just paid since they were at another till and the cashier told me. I think that was my favourite moment for the entire trip and to an extent even changed me."
         ]
       }
     },
     {
-      "id": "50785772",
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
+      "id": "50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
       "source": "Hacker News",
-      "published_at": "2026-12-06T17:44:04+00:00",
-      "summary": "How fast can you break an elliptic curve?",
-      "score": 264,
-      "comments": 77,
-      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+      "published_at": "2026-12-07T19:49:54+00:00",
+      "summary": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "score": 269,
+      "comments": 94,
+      "discussion_url": "https://news.ycombinator.com/item?id=50799662",
       "extra": {
         "top_comments": [
-          "This is Nick Sullivan. Reading between the lines here, my guess is he thinks that a site where you can demonstrate Python code breaking a toy/model curve with a new attack is imminently going to be valuable. You might not be able to do that demonstration, with a leaderboard, against P-256 --- at (say) 80 bits of security, a demonstrated exploit is still an 8-figure proposition; call it 7 figures with AI assistance --- but you can show a gradient of effort/cost for a series of model curves, and people will get the idea.",
-          "From the title I kinda hoped it was going to have me pull out a calculator and do it by hand.",
-          "Why stop at 384 bits? It’s not like it’s too slow. And if the algorithm gets weakened it’s good to have a big buffer."
+          "I use cohere transcribe all day, every day, for everything. I use it with my little hyprvoice fork, with my obsidian plugin, with my agent harness and on my android phone. I run it on my laptop, my strix halo box, and my gaming pc via my tailnet. It is baffling how accurate it is, and how accurate it stays when I (what has been described by friends as) mutter techno-gibberish at it under my breath at triple speed in a way that most humans wouldn't be able to track.For over a decade I obsessed over split keyboard ergonomics and switches and keycap feel. Now, I have one of those 2 quid BLE selfie stick shutter buttons that I remap via keyd to use as a niri toggle for hyprvoice, and that's how I do 90% of my typing.I tried other models that scored better, but kept coming back to 03-2026 because I found it the most predictable and reliable. If this new nano really outperforms 03-2026 at 4x the size I will be so impressed.Will report back.",
+          "Automated speech transcription is a use case of mine, and so for those stress-testing these only so much as using them for dictation, I unfortunately have to say they’re all benchmaxxed similarly to how a new Minimax or Stepfun model drops and you’re like wow the scores are amazing — and they are - and then in practice they hallucinate catastrophically and still get beaten by gpt-oss - or in this use case, Whisper v3 - from like four years ago.With Whisper you can at least tell when it’s gone off the rails, it starts repeating stock phrases, that’s catchable. The recent Nemotron Transcribe for example will just hallucinate a fully detailed grammatically correct transcript that has nothing to do with the audio. Like I mean: pipe in a video of two speakers talking about poetry, get out a full transcript of a vlog of a lady visiting Disneyland. Insanity.I will test this model against my personal benchmarks but I don’t have high hopes unfortunately.",
+          "I have a scanner setup on an SDR to listen to the local police and fire departments with transcription using whisper large v3. I benchmarked this model using my small, manually labeled subset of recordings. WER is about 2x that of whisper large v3, which isn't particularly good (10%) but the best I've tried.I wish someone would include radio recordings in their training data. It's a popular use case that's very useful. If any company training ASR models wants some recordings I can share ~50GB but they'll need to be labeled. There's a ton of other recordings online too."
+        ]
+      }
+    },
+    {
+      "id": "50797440",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T16:54:26+00:00",
+      "summary": "GitHub needs collective moderation primitives",
+      "score": 183,
+      "comments": 94,
+      "discussion_url": "https://news.ycombinator.com/item?id=50797440",
+      "extra": {
+        "top_comments": [
+          "> If anyone at GitHub is out there. Look at the stats for how many different projects on average that a user PRs a day (that they aren’t a maintainer of). My analysis of a recent day using gharchive showed 99% 1, 1% 2, 0.1% 3. There are so few people PRing 5+ repos I was able to review them manually. They are all bots/scripts. Please rate limit unregistered bots.https://news.ycombinator.com/item?id=47269450",
+          "I have had Claude offer to open up PRs on my behalf multiple times to upstream changes from a local fork. Presumably some of this spam is just well-intentioned developers accepting similar offers, not thinking about the effect they’re having on the OSS ecosystem.",
+          "Collective moderation would require codified community standards in order to not punish people in one part of the community for rules only valid in another. This is going to be a mess, and care needs to be given to avoid well-intentioned developers from being punished.We need to steer people in the right way as we all are still learning the evolving norms."
+        ]
+      }
+    },
+    {
+      "id": "50800830",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T21:20:41+00:00",
+      "summary": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "score": 173,
+      "comments": 47,
+      "discussion_url": "https://news.ycombinator.com/item?id=50800830",
+      "extra": {
+        "top_comments": [
+          "Was also covered 3 days ago in https://news.ycombinator.com/item?id=50762116",
+          "I thought IPv6 didn't support fragmentation, but I see that it only supports fragmentation at the sending host, not routers. I think we should just get rid of fragmentation across the board. Wonder what the justification was for keeping fragmentation at the sending host was.",
+          "> fragment reassembly code in Netfilter’s connection trackingFragmentation really seems to have been a mistake. It feels like almost every firewall bypass is related to fragmentation..."
         ]
       }
     }

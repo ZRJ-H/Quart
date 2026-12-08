@@ -1,6 +1,18 @@
 {
-  "cached_at": "2026-12-07T16:44:14.479521+08:00",
+  "cached_at": "2026-12-08T11:00:27.570672+08:00",
   "articles": [
+    {
+      "id": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
     {
       "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -44,6 +56,42 @@
       "source": "Hugging Face",
       "published_at": "2026-12-04T15:30:06+00:00",
       "summary": "",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "published_at": "2026-12-03T17:11:00+00:00",
+      "summary": "Generative AI",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

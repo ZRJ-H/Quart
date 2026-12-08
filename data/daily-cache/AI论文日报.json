@@ -1,142 +1,112 @@
 {
-  "cached_at": "2026-12-07T16:44:14.479521+08:00",
+  "cached_at": "2026-12-08T11:00:27.570672+08:00",
   "articles": [
     {
-      "id": "2612.07984",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "url": "https://arxiv.org/abs/2612.07984v1",
+      "id": "2612.08656",
+      "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
+      "url": "https://arxiv.org/abs/2612.08656v1",
       "source": "arXiv",
-      "published_at": "2026-12-04T18:59:56+00:00",
-      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
+      "published_at": "2026-12-05T07:32:52+00:00",
+      "summary": "FLOP counts are widely used as a hardware-independent proxy for inference cost, but execution latency depends on both arithmetic and data movement. For two workloads $a,b$ with $F_aQ_b$ bytes of modeled traffic, the roofline model predicts a unique crossover machine balance $I_c^\\star=F_b/Q_a$. It predicts lower latency for workload $a$ below the threshold and for workload $b$ above it. We test this prediction using two BF16 projection workloads with the same input and output widths: a dense projection and a two-stage projection with bottleneck width 512. Across seven tested token counts from 4,096 to 24,576, the two-stage block is faster on TPU v5p, with two-stage-to-dense timing ratios of 0.74-0.83, and slower on TPU v6e, with ratios of 1.05-1.18. At 2,048 tokens, both devices favor the two-stage block. The results demonstrate a cross-device latency-ranking reversal in a controlled workload and illustrate where the peak-specification roofline prediction can miss.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "George Stoica",
-          "Yashas Samaga",
-          "Ali Farhadi",
-          "Ranjay Krishna",
-          "Judy Hoffman"
+          "Goutham Ganesh Kumar",
+          "Ashutosh Kumar",
+          "Aditya Ganesh Kumar",
+          "Avinash Anand",
+          "Rajiv Ratn Shah",
+          "Zhengkui Wang",
+          "Sreehari Veeramachaneni"
         ],
         "categories": [
-          "cs.LG",
-          "cs.CV"
-        ]
-      }
-    },
-    {
-      "id": "2612.07980",
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "url": "https://arxiv.org/abs/2612.07980v1",
-      "source": "arXiv",
-      "published_at": "2026-12-04T18:59:39+00:00",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Jaden Park",
-          "Yiqun Mei",
-          "Yong Jae Lee",
-          "Shraman Pramanick"
-        ],
-        "categories": [
-          "cs.RO",
           "cs.AI"
         ]
       }
     },
     {
-      "id": "2612.07950",
-      "title": "Manifold-Weighted Neural Networks",
-      "url": "https://arxiv.org/abs/2612.07950v1",
+      "id": "2612.08648",
+      "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+      "url": "https://arxiv.org/abs/2612.08648v1",
       "source": "arXiv",
-      "published_at": "2026-12-04T18:44:29+00:00",
-      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
+      "published_at": "2026-12-05T07:27:30+00:00",
+      "summary": "Agent harnesses typically keep a failed tool call and its error message in the conversation, assuming that the error acts as corrective feedback. Prior work on models of up to 1.7B parameters found that this record instead makes the failed call more likely to recur. We test this from 0.36B to 8B parameters with 15 locally served open-weight models from five families, a 96-task agent benchmark with injected failures for which resending a call is either incorrect (invalid arguments, missing records, correctable errors) or correct (temporary outages), and six harness conditions that differ only in how a failure is shown. Over 8,593 graded episodes, exact repetition after failures where it is incorrect ranged from 0% to 70% by model and followed family more closely than size: at about 1.7B, SmolLM2 repeated 38% of such failures and Qwen 0%. Invalid-argument calls accounted for 87% of these repeats. Models that rarely repeated stopped instead; only 22.4% of outages were retried. A teacher-forced probability replay on six models showed that the record raised the probability of the failed call up to 1.5B and lowered it from 3B, but did not predict observed repetition (Spearman $ρ= -0.34$, $p = 0.53$). Removing the failed call reduced pooled repetition by 5.0 points (95% CI 1.2 to 8.6) and loops from 22.6% to 14.9%, but raised repetition for Llama 3.1 8B from 21% to 61%. Replacing the error text with a generic message reduced success by 9.6 points (Holm-corrected p < 0.001); a no-repeat instruction and a loop guard did not change success significantly. The harness and all 12,048 episode logs are released.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Junyu Ren",
-          "Lek-Heng Lim"
+          "Mohammad Abdur Rafi Farhab"
         ],
         "categories": [
-          "cs.LG",
-          "cs.NE"
+          "cs.AI"
         ]
       }
     },
     {
-      "id": "2612.07943",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "url": "https://arxiv.org/abs/2612.07943v1",
+      "id": "2612.08646",
+      "title": "Ad-Hoc Teamwork from Human Demonstrations",
+      "url": "https://arxiv.org/abs/2612.08646v1",
       "source": "arXiv",
-      "published_at": "2026-12-04T18:41:24+00:00",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+      "published_at": "2026-12-05T07:26:25+00:00",
+      "summary": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datasets are usually unlabeled: trajectories do not identify which player, group, or convention produced them. As a result, standard proxy-based evaluations can miss important population diversity. In particular, proxy bots produced by regularised self-play around a pooled behavioural cloning policy can remain concentrated around a single dominant mode of play. We introduce a pipeline for recovering and evaluating this hidden convention diversity from unlabeled demonstrations. Our method first learns latent convention structure from the dataset, then selects a compact set of distinct but plausible conventions, and finally reconstructs each selected convention into a high-performing playable proxy using KL-regularised PPO. A key practical challenge is that KL-regularised PPO is sensitive to the KL penalty, which is often tuned using online interaction. We provide an empirical offline calibration procedure for choosing the requested KL target in the PPO+KL reconstruction settings studied here. On Hanabi, we find that the BC-derived proxy suite is highly concentrated, and that the relative ordering of agents changes when evaluation uses the latent proxy suite instead.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Raphaël Couronné",
-          "Nicolas Berkouk",
-          "Benoît Marion",
-          "Javier Rojas Balderrama",
-          "Aurélien Bellet",
-          "Antoine Boutet",
-          "Patrick Bordes",
-          "Tudor Cebere",
-          "Nicolas Charbonnier",
-          "Mathieu Dagréou",
-          "Thomas Darricau",
-          "Gohar Dashyan",
-          "Romain Darous",
-          "Gaspard Defréville",
-          "Cédric Eichler",
-          "Micha Gorelick",
-          "Corentin Larroche",
-          "Lucas Magnana",
-          "Hugo Mania",
-          "Mohamed Maouche",
-          "Hanene Brachemi Meftah",
-          "César Pichon",
-          "Tom Seimandi",
-          "Lucas Serrano"
+          "Darius Muglich",
+          "Niklas Lauffer",
+          "Tin Dizdarević",
+          "Jakob Foerster"
         ],
         "categories": [
-          "cs.CR",
-          "cs.AI",
           "cs.LG"
         ]
       }
     },
     {
-      "id": "2612.07941",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "url": "https://arxiv.org/abs/2612.07941v1",
+      "id": "2612.08641",
+      "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+      "url": "https://arxiv.org/abs/2612.08641v1",
       "source": "arXiv",
-      "published_at": "2026-12-04T18:41:07+00:00",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+      "published_at": "2026-12-05T07:20:30+00:00",
+      "summary": "Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class information along specific embedding directions. However, conventional fine-tuning typically disregards this structure, initializing task-specific classifier heads randomly. To explicitly leverage this phenomenon, we propose a simple yet effective method for metric learning: (1) initializing the classifier head along each class's NC direction from a pretrained model to preserve the emergent structure, and (2) injecting small isotropic Gaussian noise during finetuning to boost generalization. In addition, we provide a theoretical bound proving that our method explicitly reduces cumulative weight drift from the NC-initialization, compared to standard finetuning. This suggests that our method better preserves the pretrained model's class-specific structure. Empirically, this structural preservation yields Recall@K gains: reduced weight drift correlates with better performance. Concurrent decreases in the Neural Collapse 1 (NC1) measure confirm that stronger intra-class cohesion underlies these improvements. Furthermore, we validate the effectiveness of our method on class-imbalanced benchmarks.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Dongwon Kim",
-          "Yeho Gwon",
-          "Gawon Seo",
-          "Ying Wang",
-          "Gaoyue Zhou",
-          "Jeany Son",
-          "Suha Kwak"
+          "Jinhee Park",
+          "Hee Bin Yoo",
+          "Minjun Kim",
+          "Byoung-Tak Zhang",
+          "Junseok Kwon"
         ],
         "categories": [
           "cs.CV",
-          "cs.AI",
-          "cs.RO"
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "2612.08638",
+      "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+      "url": "https://arxiv.org/abs/2612.08638v1",
+      "source": "arXiv",
+      "published_at": "2026-12-05T07:15:33+00:00",
+      "summary": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of learned features under gradient descent using a Hermite expansion and high-dimensional probability. Using this framework, we identify conditions under which unseen data generalize by evaluating whether feature clusters are cohesive and separable. We further show that the learned features reside in subspaces determined by training data statistics. Finally, we provide the first theoretical analysis of the Local Elasticity phenomenon under neural network assumptions, which governs feature emergence. Building on these insights, we propose practical methods to improve transfer learning through feature structure-aware initialization and to mitigate catastrophic forgetting by leveraging Local Elasticity. Overall, this work demonstrates that neural networks can be understood as analyzable systems, where the geometry of learned features fundamentally determines generalization, transfer, and unlearning. These findings provide a principled foundation for more controllable, efficient, and reliable machine learning systems.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Hee Bin Yoo"
+        ],
+        "categories": [
+          "cs.LG"
         ]
       }
     }
