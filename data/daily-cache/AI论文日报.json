@@ -1,82 +1,47 @@
 {
-  "cached_at": "2026-12-08T19:05:44.702291+08:00",
+  "cached_at": "2026-12-09T11:00:28.250081+08:00",
   "articles": [
     {
-      "id": "2612.11716",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "url": "https://arxiv.org/abs/2612.11716v1",
+      "id": "2612.12374",
+      "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+      "url": "https://arxiv.org/abs/2612.12374v1",
       "source": "arXiv",
-      "published_at": "2026-12-07T18:59:56+00:00",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+      "published_at": "2026-12-08T03:10:07+00:00",
+      "summary": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark for geospatial code generation. It comprises 178 end-to-end tasks reconstructed from real open-source projects and covers four core categories of geospatial applications. Each task provides a natural-language specification, real geospatial input data, and a reproducible Docker environment, together with a dedicated evaluator for validating the results. Models must generate code that completes the full processing workflow and produces the required geospatial data products. We evaluate 11 state-of-the-art LLMs and two agent frameworks. Even the best-performing model-agent configuration achieves a correctness pass rate below 58%, revealing clear limitations of current code-generation systems on real-world geospatial tasks. GeoCodeBench provides a reproducible testbed for identifying these capability boundaries, and we hope it will advance the development of LLMs and agents for scientific code generation, particularly in the geospatial domain.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Ananta R. Bhattarai",
-          "Helge Rhodin",
-          "Vladislav Golyanik",
-          "Kaede Shiohara"
+          "Hao Zhou",
+          "Quanjun Zhang",
+          "Jingzhou Chen",
+          "Weifeng Sun",
+          "Liang Xiao"
         ],
         "categories": [
-          "cs.CV",
           "cs.AI",
-          "cs.LG"
+          "cs.SE"
         ]
       }
     },
     {
-      "id": "2612.11717",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "url": "https://arxiv.org/abs/2612.11717v1",
+      "id": "2612.12373",
+      "title": "Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.12373v1",
       "source": "arXiv",
-      "published_at": "2026-12-07T18:59:56+00:00",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+      "published_at": "2026-12-08T03:06:17+00:00",
+      "summary": "Current research on uncertainty quantification (UQ) for large language models (LLMs) suffers from a pervasive evaluation fallacy: equating error-detection accuracy directly with practical utility in downstream systems. In fact, UQ is merely a trigger for subsequent action, not an end in itself; the ultimate goal of deploying UQ is to achieve substantive improvements in final outputs after intervention. Existing studies remain largely confined to static metrics such as error detection, evaluating UQ in isolation from downstream actions. To address this gap, we advocate situating UQ within a complete decision loop and re-evaluating its value from the perspective of intervention utility, measuring the net task gain produced from detection to action. We establish a unified orthogonal comparison protocol and propose a bounded balanced gain metric (S) to quantify intervention effectiveness fairly across varying baseline error rates. Furthermore, we introduce a lightweight, plug-and-play risk diagnosis module that identifies fine-grained input- and answer-side risks, translating high uncertainty into structured revision checklists. Experiments across six public benchmarks, five representative UQ estimators, and four generation models demonstrate that, compared with blind generic self-review, risk-guided revision increases average net gain by +12.6 points while substantially curbing over-correction on initially correct responses. Meanwhile, explicit guidance reduces revision output tokens by an average of 34.1% and generation latency by 30.8%, delivering 4.5 times to 7.4 times higher net gain per unit time across positive-gain models.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Yujie Guo",
-          "Lingteng Qiu",
-          "Yihui Yang",
-          "Yudong Jin",
-          "Rui Peng",
-          "Zilong Dong",
-          "Xiaowei Zhou"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "2612.11711",
-      "title": "Action Decision Models for Computer Use",
-      "url": "https://arxiv.org/abs/2612.11711v1",
-      "source": "arXiv",
-      "published_at": "2026-12-07T18:59:22+00:00",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Zixian Ma",
-          "Piotr Teterwak",
-          "David An",
-          "Jiayuan Yan",
-          "Qijia He",
-          "Xunmei Liu",
-          "Arijit Ray",
-          "Shaoxuan Li",
-          "Linxin Song",
-          "Bryan A. Plummer",
-          "Kate Saenko",
-          "Zihan Wang",
-          "Jason Ren",
-          "Ranjay Krishna"
+          "Guanran Luo",
+          "Wentao Qiu",
+          "Zhongquan Jian",
+          "Meihong Wang",
+          "Qingqiang Wu"
         ],
         "categories": [
           "cs.AI"
@@ -84,52 +49,82 @@
       }
     },
     {
-      "id": "2612.11710",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "url": "https://arxiv.org/abs/2612.11710v1",
+      "id": "2612.12367",
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "url": "https://arxiv.org/abs/2612.12367v1",
       "source": "arXiv",
-      "published_at": "2026-12-07T18:59:22+00:00",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+      "published_at": "2026-12-08T02:57:45+00:00",
+      "summary": "We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning (SFT) aligns tool-use trajectories, while reinforcement learning improves task resolution and efficiency. Controlled 9B SFT comparisons show that our data yields higher average success than both original and refined open-source alter- natives, while its longer training trajectories do not lead to more evaluation rounds. Our context-management method VeriMax guides inference-time exploration with answer verification. We evaluate 4B, 9B, and 35B-A3B models across search benchmarks. Under AVG@8 evaluation, the 35B-A3B model with VeriMax achieves 86.9% on BrowseComp, 90.7 F1 on DeepSearchQA, and 48.3% on held-out LoHoSearch. Multi-agent search further improves performance across multiple benchmarks. MaxSail also achieves the fewest tool-use rounds and highest tool-call compression ratio among the compared agents. Reinforcement learn- ing reduces both rounds and tool calls relative to SFT",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Shantanu Jaiswal",
-          "Mihir Prabhudesai",
-          "Nikash Bhardwaj",
-          "Zheyang Qin",
-          "Amir Zadeh",
-          "Chuan Li",
-          "Katerina Fragkiadaki",
-          "Deepak Pathak"
+          "Mone Marina",
+          "Yuepeng Sheng",
+          "Yibo Liu",
+          "Tian Zhao",
+          "Xingye Chen",
+          "Xingran Zhao",
+          "Yongshun Zhang",
+          "Yizhang Chen",
+          "Yuwei Huang",
+          "Anxiang Zeng"
         ],
         "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.LG",
-          "cs.RO"
+          "cs.AI"
         ]
       }
     },
     {
-      "id": "2612.11704",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "url": "https://arxiv.org/abs/2612.11704v1",
+      "id": "2612.12362",
+      "title": "Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods",
+      "url": "https://arxiv.org/abs/2612.12362v1",
       "source": "arXiv",
-      "published_at": "2026-12-07T18:58:19+00:00",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.",
+      "published_at": "2026-12-08T02:53:50+00:00",
+      "summary": "Urban traffic congestion is a common issue that leads to significant economic costs, increased air pollution, and a decline in overall quality of life. Traditional fixed-time traffic signal controllers are often incapable of responding to dynamic traffic flows, further contributing to congestion at key intersections. This paper addresses this challenge by investigating the fundamental policy trade-offs between value-based and policy-based deep reinforcement learning (DRL) at the notoriously congested Pingit Intersection in Yogyakarta, Indonesia. We compare two prominent algorithms: the discrete-action Deep Q-Network (DQN) and the continuous-control Deep Deterministic Policy Gradient (DDPG). A high-fidelity microscopic traffic simulation, calibrated against real-world data collected via CCTV and processed using a fine-tuned YOLOv8 model, serves as the training and evaluation environment. Our findings show that both DRL-based agents outperform the baseline system by a considerable margin, reducing peak-hour mean queue lengths by up to 21\\%. The comparative analysis reveals a critical insight: while the DDPG agent excels at maximizing throughput on high-traffic roads, the DQN agent provides a more balanced performance, resulting in greater fairness across the intersection. This research demonstrates that the choice of DRL architecture is a crucial policy decision, quantifying the trade-off between maximizing throughput and ensuring system-wide fairness.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Margarida Ferreira",
-          "Inês Lynce",
-          "Ruben Martins",
-          "Alessandro Gianola"
+          "Muchammad Daniyal Kautsar",
+          "Ridwan Akmal",
+          "William Hilmy Susatyo",
+          "Putu Annand Kurnia Iswari",
+          "Syukron Abu Ishaq Alfarozi"
         ],
         "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2612.12358",
+      "title": "Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator",
+      "url": "https://arxiv.org/abs/2612.12358v1",
+      "source": "arXiv",
+      "published_at": "2026-12-08T02:50:20+00:00",
+      "summary": "Arithmetic precision is a primary lever for saving energy and reducing latency in deep neural network (DNN) inference, but on conventional binary hardware it is a spatial resource: every supported width needs its own compute unit, so accelerators expose only a few coarse precision levels and fine-grained mixed precision stays out of reach. We present PaYN, an algorithm-hardware co-design that makes precision temporal through stochastic computing (SC), which encodes a value in the density of a bit stream and multiplies two streams with a single gate. Precision becomes how long a stream runs: one datapath exposes 128 selectable stream lengths, and every computation group can take its own. At the algorithm level, a two-phase offline calibration allocates stream length per group under a compute budget -- first from measured reconstruction error, then fine-tuned against end-to-end loss -- and emits a compact threshold table from which inference selects each group's length using a cheap operand statistic with no retraining and no online search. At the hardware level, PaYN formalizes and expands the design space of the SC systolic array, and restructures the array to amortize the stream-staging registers and per-stream accumulators that dominate prior SC designs; the array terminates each group's stream at its selected length. Implemented at the register-transfer level in TSMC 22 nm and evaluated across convolutional, diffusion, world-model, and language workloads, PaYN improves perplexity over uniform SC at every matched target on language models. Holding perplexity within 1.10x of FP16, it cuts stream compute by 60-74%. On 14B, at 1.03x of FP16, it reaches a 2.0x energy-delay product (EDP) reduction over a binary-parallel INT8 array. At 6.58 bits, it spends 19-24% less energy than a W6A6 integer array on all four language models, at 1.03-1.09x of FP16 perplexity.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Haoran Jin",
+          "Barry Lyu",
+          "Kangqi Zhang",
+          "Jirong Yang",
+          "Soren Walther",
+          "Jonathan Postelnik",
+          "Qiuyi Ding",
+          "Justin Shin",
+          "Cheng Chiu",
+          "Aaron Xiong",
+          "Nathan Bleier"
+        ],
+        "categories": [
+          "cs.AR",
           "cs.AI"
         ]
       }
