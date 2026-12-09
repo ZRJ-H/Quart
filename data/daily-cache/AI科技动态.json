@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-09T11:00:28.250081+08:00",
+  "cached_at": "2026-12-09T19:49:13.002865+08:00",
   "articles": [
     {
       "id": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
@@ -32,6 +32,18 @@
       "source": "OpenAI",
       "published_at": "2026-12-08T18:00:00+00:00",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "summary": "",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

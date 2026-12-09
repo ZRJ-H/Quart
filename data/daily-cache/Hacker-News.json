@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-09T11:00:28.250081+08:00",
+  "cached_at": "2026-12-09T19:49:13.002865+08:00",
   "articles": [
     {
       "id": "50810966",
@@ -8,8 +8,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-08T17:03:55+00:00",
       "summary": "Nano Banana 3",
-      "score": 880,
-      "comments": 442,
+      "score": 1114,
+      "comments": 517,
       "discussion_url": "https://news.ycombinator.com/item?id=50810966",
       "extra": {
         "top_comments": [
@@ -20,74 +20,20 @@
       }
     },
     {
-      "id": "50807594",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "source": "Hacker News",
-      "published_at": "2026-12-08T12:57:15+00:00",
-      "summary": "Security Update Regarding HashiCorp CI Systems",
-      "score": 757,
-      "comments": 328,
-      "discussion_url": "https://news.ycombinator.com/item?id=50807594",
-      "extra": {
-        "top_comments": [
-          "So this is starting to become a pretty consistent trend, almost every other day, maybe once or twice per week, we're hearing about a major hack, either on a large company, a bank, government organization. So is this gonna continue for the foreseeable future? For any of the cybersecurity experts on here, what are we looking at?",
-          "Reported yesterday: https://www.aikido.dev/blog/stolen-hashicorp-release-keys-us...",
-          "My company Gigasheet was also hit by the same attacker over Thanksgiving, we saw 3 of the same IOCs: domain euploading[.]com was used to create accounts and traffic came from 147[.]161[.]246[.]254 and 103[.]237[.]102[.]191.We also had attacker logins created at these domains, so any Hashicorp folks here maybe you want to look for these too: northwind-traders[.]io example[.]com i10320-lab[.]com acme-logistics[.]netI can share the other IPs we saw during incident response as well, just didn't want this comment to be too long, but feel free to message."
-        ]
-      }
-    },
-    {
       "id": "50809071",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "published_at": "2026-12-08T14:48:53+00:00",
       "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "score": 700,
-      "comments": 497,
+      "score": 905,
+      "comments": 590,
       "discussion_url": "https://news.ycombinator.com/item?id=50809071",
       "extra": {
         "top_comments": [
-          "I don't have much to say about the content of this piece but the writing struck me as extraordinarily skillful. I thought I might quickly skim the article but ended up reading every single word because not one seemed superfluous. I'm tempted to have a conversation with an LLM to try to figure out what makes the writing so pleasing, but I don't want to spoil it.",
           "> Don and his peers, acting as the corresponding secretaries for their botsHumbling, but more essential than ever.Even before AI it was clear that the higher you go, the less you \"do\"; instead as an expert or leader you're responsible for ensuring a whole bunch of other activities are actually aligned with the invariants, constraints, and goals of our collective projects.Our future after AI depends on whether individuals can continue to lead with integrity.I observed and interacted with Knuth at a small private party. He was clear, focused, kind, and a bit impish, and I found myself trusting him as a good person, and aspiring to be like him.",
+          "> This lecture will be held in Huang Engineering Center's NVIDIA Auditorium, not in the CS building\"History is irony on the move.\" - Emil M. Cioran",
           "Let's suppose we are near the end of human programming. (I know that not everyone thinks so, it's just a theoretical). Or go further and say we are close to the point where human intellectual effort of all kinds is overall not very relevant to progress.Is there going to be some ideal dial in of just the right level and type of AI that can help us solve most of our problems, but not wipe us out?I would personally take it if the best we could get was giant luxury People Zoos. But obviously we hope for better than that."
-        ]
-      }
-    },
-    {
-      "id": "50810882",
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "source": "Hacker News",
-      "published_at": "2026-12-08T16:59:41+00:00",
-      "summary": "The EU is sneaking Chat Control through the backdoor",
-      "score": 683,
-      "comments": 283,
-      "discussion_url": "https://news.ycombinator.com/item?id=50810882",
-      "extra": {
-        "top_comments": [
-          "Update from just minutes ago. Don't think for a minute that our fight against Chat Control is not working. Keep up the pressure, people. There will be 8th.> The 7th trilogue on #chatcontrol 2.0 just ended without agreement. EP and Council still miles apart. All groups in the EP defended the red lines.https://eupolicy.social/@bendrath/117752327379656158",
-          "Every few months, there is another HN post about Chat Control being introduced through yet another mechanism. Honest question, which side is winning?",
-          "> As the former MEP and digital rights campaigner Patrick Breyer summarised the project: “They are selling us security but delivering a total surveillance machine”. Indeed, in 2023 the Council’s own Legal Service analysis concluded that detection orders aimed at all users of a service would amount to indiscriminate surveillance.> This is precisely what the Parliament rejected in its 2023 mandate, which allows detection against specific subject only in the presence of a judicial order"
-        ]
-      }
-    },
-    {
-      "id": "50808749",
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "source": "Hacker News",
-      "published_at": "2026-12-08T14:25:02+00:00",
-      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?",
-      "score": 677,
-      "comments": 373,
-      "discussion_url": "https://news.ycombinator.com/item?id=50808749",
-      "extra": {
-        "top_comments": [
-          "I suffered with some pretty severe burnout about 6 years ago.What really helped me was learning to keep my work in a box. Not only in terms of hours spent on it, but also in terms of how much I let it form my identity.Something I notice with a lot of developers, especially now their jobs are under threat from AI, is that their work and their ability to code are dangerously intertwined with how they see themselves as successful human beings. It means they just end up working harder and harder to an unhealthy degree just to maintain their self image.The solution for me was to realize that work is only a small part of who I am, and building software products is just one of many skills I have. Once I was able to truly see myself as something separate from my work, keeping up with everything in my industry ceased to be part of feeling successful. By the way, mastering a skill completely unrelated to your work really helps with this switch.It’d be obvious to anyone who hasn’t spoken to me in a decade that I’m much more dispassionate about work now, but I think that’s a good thing. I can show up reliably, perform consistently, remain objective and calm in conflict, and still feel good about my contributions now that I’m not needed to write or review code any more.",
-          "I struggled with burnout after my last company imploded, and couldn't work for a year. I did a lot of research into burnout and found that its actually... simpler than I thought.In the simplest terms, burnout happens when you put more in than you get out over a prolonged period of time. The psychological cost of engaging with your world consistently exceeds the psychological nourishment you derive from it. [1]You notice this equation has two sides: what you put in and what you get out.Burnout actually rarely happens because you simply work too much: it happens because the conversion from energy put in to psychological nourishment is broken.The AI burnout that most people are feeling shows this: the amount of work we have to put in actually shrank in many cases. However the work became a lot less rewarding for many of us.Pay attention to what part of work actually feel rewarding. For me, solving problems with other people is. Or for other people. For others, it might be spending more time on aspects we previously neglected - maybe design. Maybe writing copy. Things that are rewarding to you by themselves.Don't worry about your motivation and energy for now, simply pay attention to what does feel like it's filling you up, even in the smallest way, and shift your work to that. It might not line up with your prior notions of progress and success, and that is fine. You're optimizing for enjoying work that's healthy for you.[1] See Conservation of Resources Theory by Hobfoll, 1989",
-          "Yes, it does seem like a lot of people have hit some form of burn out recently due to the onslaught of changes to all our lives and work in general over the past number of years.I had probably been in some form of burnout for 1.5 years when I made the decision to quit my job earlier this year and take some time off to decompress and figure out what I want to do next. I wanted my time back to travel, do projects for myself, and just generally take a step back and look at what my next phase of life looks like as work was taking too much energy out of me to do any of that. Still working on it, but I've enjoyed my time off so much so far.The way I view it is that I know I'm in a good position relative to most people. At worst I'll be able to catch up with any skills that I'm missing as AI advances, or the job market will be completely broken anyway."
         ]
       }
     },
@@ -98,8 +44,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-08T17:00:16+00:00",
       "summary": "State of AI, 2026",
-      "score": 335,
-      "comments": 122,
+      "score": 491,
+      "comments": 167,
       "discussion_url": "https://news.ycombinator.com/item?id=50810899",
       "extra": {
         "top_comments": [
@@ -116,8 +62,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-08T19:19:10+00:00",
       "summary": "Vega",
-      "score": 309,
-      "comments": 80,
+      "score": 429,
+      "comments": 99,
       "discussion_url": "https://news.ycombinator.com/item?id=50813095",
       "extra": {
         "top_comments": [
@@ -128,20 +74,74 @@
       }
     },
     {
-      "id": "50814491",
-      "title": "After the Lead Detonation in Iowa",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "id": "50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
       "source": "Hacker News",
-      "published_at": "2026-12-08T20:58:32+00:00",
-      "summary": "After the Lead Detonation in Iowa",
-      "score": 299,
-      "comments": 200,
-      "discussion_url": "https://news.ycombinator.com/item?id=50814491",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "summary": "Anneal – Formal verification for Rust programs in Lean 4",
+      "score": 396,
+      "comments": 121,
+      "discussion_url": "https://news.ycombinator.com/item?id=50818064",
       "extra": {
         "top_comments": [
-          "9700 lbs of lead azide.Lead azide is made up of 6 nitrogen atoms and 1 lead atomN is 14, Pb is 207Find the weight of lead in 9700lbs of lead azide9700lbs * fraction of weight that is lead rather than nitrogen9700 * 207 / (207 + 6 * 14)6900lbs leadIs that a lot? There used to be lead in gasoline.Googling: \"what was the concentration of lead in leaded gasoline\"-> used to be about 2 to 3 grams per gallon -> \"Aviation Gasoline (Avgas): Specialized fuels like 100LL aviation gasoline still contain about 2.1 grams per U.S. gallon of tetraethyllead\"So, though cars don't burn leaded gasoline anymore, US aviation still does. How does this lead azide explosion compare to the lead still released into the air by piston-engine airplanes?Convert units on the lead from lbs to grams:Googling: \"6900 lbs in grams\"-> 3129787Call it 3,130,000 grams leadGallons of leaded aviation gasoline for that much lead, if 100LL aviation gasoline contains 2.1g/gal (not quite clear if that's the lead itself or the tetraethyllead),3,130,000 grams / 2.1 grams per gallon = 1,490,000 gal 100LL aviation gasolineGoogling: \"how much leaded aviation gasoline is used per day in the US\"-> \"About 410,000 to 480,000 gallons of leaded aviation gasoline (avgas, primarily 100LL) are used per day in the United States\"The lead in the exploded lead azide is equal to the lead released to the environment by piston-engine aircraft in1,490,000gal / 480,000gal/day = 3.1 daysto1,490,000gal / 410,000gal/day = 3.6 daysSo the lead released to the environment by exploding this old explosive is about as much as aviation releases in three or four days.",
-          "As bad as this detonation was, most people aren't aware of1. How many toxins and heavy metals are present in the environment already2. How much atmospheric dispersion dilutes the concentration of any substanceAbout 4500 kilos of lead azide was detonated. However the background level of lead in soil is about 40 ppm (mg/kg), so in 10 square kilometers, the amount of lead in the soil about 1 meter deep is about 10 * 1000 * 1000* 1,200 kg/cubic meter *(40/1000000) = 480,000kg of lead. So the amount dispersed, if it is over only 10 square kilometers would only be about 1/100 the amount of lead already in the soil (and lead azide isn't 100% lead by weight, chemically is it about 71%)Now most of it won't penetrate to 1m deep, but much will be washed away in rivers, streams, lakes, and on average round down to a very small amount, with perhaps a few rare exceptions where the concentration is 10% higher (though those aberrations wouldn't last long as the dispersion occurs over time).",
-          "Would be interesting for a follow-up study to be conducted to see how this event spread so readily in the zeitgeist.Not saying that some degree of skepticism was irrational, but some of the AI generated maps I saw people falling for depicted the plume would carry lead all the way to the Great Lakes or east coast…"
+          "Hi, Anneal dev here! Thanks for all the love! This was earlier than we were planning on the grand reveal, but I guess the internet moves on its own schedule :)",
+          "I've been exploring recently game decompilation not by byte matching (which is extremely difficult), but instead LLMs write programs which have provably equivalent return values, calls, and memory/IO side effects. LLMs seem to be much more efficient in this space at producing matches. My procedure is to transform assembly instructions into \"C code\" which is ugly and matches one-to-one with the original assembly, which can be done automatically. Then there is a loop of edit, prove equivalence with the original assembly, etc. as long as you want to produce nicer more readable code.I'm curious to see if all the new work in formal methods can accelerate my approach.",
+          "I've been trying out Aeneas (https://github.com/AeneasVerif/aeneas), another Rust verification framework for Lean (and other proof assistants). Can anyone compare it to this project?"
+        ]
+      }
+    },
+    {
+      "id": "50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T19:57:30+00:00",
+      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "score": 370,
+      "comments": 149,
+      "discussion_url": "https://news.ycombinator.com/item?id=50813672",
+      "extra": {
+        "top_comments": [
+          "> Whether such restrictions are legally or practically feasible is a separate question.They are not practically feasible, since anyone can rent or buy GPUs, and run an abliterated model and do crypto research. Open models only lag the best commercial models by months.",
+          "> Surely the proposed restrictions will affect only cryptanalysis of deployed schemes, and not ordinary academic cryptographic research?To expand on this point, I'm not aware of governments having standards for or otherwise giving more than the slightest care in the world for embedded or specialised uses of cryptography. For example, key exchange systems for multi-party communications protecting a factory's SCADA bus network, automotive bus networks, etc.By restricting LLM-based cryptography research, I assume the less known applications of cryptography will become even more arcane, and any advantage US companies might have had in such applications will quickly disappear. Especially after students stop learning cryptography and being able to invent and study the effectiveness of their own cryptography inventions.",
+          "Restricting LLM usage for anything that a human can legaly do is bad"
+        ]
+      }
+    },
+    {
+      "id": "50814250",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T20:39:37+00:00",
+      "summary": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "score": 202,
+      "comments": 61,
+      "discussion_url": "https://news.ycombinator.com/item?id=50814250",
+      "extra": {
+        "top_comments": [
+          "Here's the PM for this confirming that it should be able to do everything that you would normally sign into the Cloudflare dashboard for: https://x.com/MattieTK/status/2130400312867357184Which means every single Cloudflare feature can now be configured by Claude Code et al.",
+          "when I was at AWS reinvent last week I discovered that Cloudflare (and their booth) was kicked out last minute, presumably for too closely competing with AWS as of late.it'll be interesting to follow competition in the cloud space, seems more important now than ever.",
+          "Does it work with connectors? AFAIK Claude cloud projects can’t run CLIs like this (well they can connect to your machine and run them but you’ll get dozens of of approval requests), but connectors work really well."
+        ]
+      }
+    },
+    {
+      "id": "50812260",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T18:25:27+00:00",
+      "summary": "I am curious about the anti-AI motivations",
+      "score": 194,
+      "comments": 426,
+      "discussion_url": "https://news.ycombinator.com/item?id=50812260",
+      "extra": {
+        "top_comments": [
+          "Progress is building the connective nodes from one generation to the next. These are designed with taste and skill because they need to support the structure of progress both forwards and backwards. Each step is a careful refactoring, reduction, and then extension built on what we thought we wanted before, what we know we now needed, and what we therefore think we will need next.That’s the trunk of the structure. Of course on the sides are the leaf nodes: projects and hacks and one offs that aren’t there to progress the structure at all. They get one thing done and that’s it. Disposable, limited in lifespan, important now and forgettable later.We know that AI can build the leaves. That hotdog eating competition poster, or Home Assistant plugin, or email to your landlord — all perfectly workable solutions to problems you had yesterday, last week, and last month.Is AI successfully building the trunk? We can’t possibly know because one measure of the trunk is that it’s still there and still in use after many years, and we just haven’t had many years of AI. Could Claude come up with the CSS3 or HTML5 spec? A classic reference book in a field of your choice? That_Font_You_Like.ttf? The screw and the screwdriver? Contactless payment? Sudoku? libevent?It will claim it can! We’ll see if anything sticks in a few years time. My worry is that the trunk-node builders will be gone by then, and the only future ahead of us is a pile of leaves.",
+          "> New tools have always displaced or devalued existing skills, disadvantaging some people in the process. That is literally the price of progress, and it is, on net, a bargain! It can be hard to swallow when it impacts you or your friends, but it is foundational to the advancement of human civilization.I suppose at some point we have to ask what we're progressing towards, and if that is being done with intention or just because we can.AI has been useful in various areas, much like writing and the camera examples provided. I can also see that people don't want their craft to turn into low-value factory work, like we saw with the Luddites. This may be seen as the cost of progress, but are we progressing in the right direction? Cheaper textiles did improve quality of life, but the modern result of costs continuing to be driven down, played out over 200 years, are cheap disposable fast-fashion, which has its own issues when it comes to sustainability, waste, and working conditions.There are often diminishing returns with technological progress, and in some cases the optimization can go so far that it creates a new set of problems.As humans, what do we want to optimize for, progress for the sake of progress, or quality of life? Sometimes these two things go hand-in-hand, other times they are at odds with each other. With AI, it's quite the mixed bag and we might need to wait decades to understand what real trade offs being made to know if it was really a bargain.",
+          "The legit political objection to AI is that, so far, it's done zilch for the ordinary life of the average person. Except maybe cost him his job. It doesn't help with food, clothing, or shelter.There's the P(doom) crowd out of Berkeley, and the people with theological objections. But if AI was paying off in obvious ways like electricity and railroads did, those guys would be noise."
         ]
       }
     }
