@@ -1,57 +1,57 @@
 {
-  "cached_at": "2026-12-10T11:00:24.601677+08:00",
+  "cached_at": "2026-12-10T22:41:42.262667+08:00",
   "articles": [
     {
-      "id": "50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "id": "50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
-      "published_at": "2026-12-09T18:43:50+00:00",
-      "summary": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "score": 706,
-      "comments": 388,
-      "discussion_url": "https://news.ycombinator.com/item?id=50826766",
+      "published_at": "2026-12-09T18:16:47+00:00",
+      "summary": "The internet needs new locks. Don't let NSA pick them",
+      "score": 1207,
+      "comments": 489,
+      "discussion_url": "https://news.ycombinator.com/item?id=50826306",
       "extra": {
         "top_comments": [
-          "Get rid of copyright already. It's absurd to apply a notion of \"property\" to something that has no physical existence. I get that the idea is to grant a temporary monopoly to foster innovation, but in practice the monopoly isn't temporary or temporary enough, and it has the perverse effect of creating rents and obstacles to other types of innovation (such as derivative work, or LLMs). It's the same mafia that wants users to run malware on their computers in order to play music or a movie.",
-          "*While he was working at OpenAI. Kind of weird to call him \"Anthropic CEO\" when that company did not exist when this happened. \"OpenAI Safety Researcher Dario Amodei...\" would be a more accurate title...",
-          "Remember Aaron Swartz"
+          "> NSA has sabotaged an encryption standard beforeYeah, but then there's the case of DES where the \"sabotage\" was right in the open with the 56-bit key.Meanwhile, the mysterious S-boxes handed down from the NSA turned out to be resistant to differential cryptanalysis.And I suspect that currently the NSA weighs more heavily that any weakness they introduce in ciphers will be exploited by adversaries like China. AI is upsetting their apple cart as well. They have to assume that well-funded hacking groups in other countries, even North Korea, may be able to spend millions to be able to replicate cryptography research that cost them billions.The Dual_EC_DRBG fiasco is why the NSA is likely to be more trustworthy right about now, and we're more likely to get the DES S-boxes than the Dual_EC_DRBG backdoor.I would still support multiple standards, though, since the NSA might just guess wrong and back the wrong horse.",
+          "Can I go back to paying cash at a local shop, run by a local family, employing local kids. Meet up with people in the main street, sports, the pub?Do we really need or benefit from all this e-commerce, cryptocurrency and social media crap? Life hasn't gotten any better for it.Patching encryption is solving the wrong problem.",
+          "Bitcoin and other cryptocurrencies with secp256k1 are probably the greatest canary ever created. If secp256k1 is not safe anymore, we will know (BTC value will plummet below 100 USD).I would like to see hybrid ML-DSA + secp256k1 algorithms. Because as long as Bitcoin lives, we know that secp256k1 is secure."
         ]
       }
     },
     {
-      "id": "50827884",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "id": "50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "source": "Hacker News",
-      "published_at": "2026-12-09T19:55:07+00:00",
-      "summary": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "score": 424,
-      "comments": 149,
-      "discussion_url": "https://news.ycombinator.com/item?id=50827884",
+      "published_at": "2026-12-10T12:11:35+00:00",
+      "summary": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "score": 1126,
+      "comments": 225,
+      "discussion_url": "https://news.ycombinator.com/item?id=50837118",
       "extra": {
         "top_comments": [
-          "It feels a little crazy that MS Office Suite wasn't replaced by open source software more than a decade ago. We didn't need AI to build 99% feature parity and I really hope AI labs don't make maintaining, extending and securing this software any harder than it needs to be.",
-          "The political point of the article framing sounds doubtful as 99% of downloads are individual and we don't know the reason for them (possibly to save money, be freer of AI, possibly with this political motivation, etc.)",
-          "Wasn't there a thing a few weeks ago about how their downloads were surging because ChatGPT or something was installing it as a package?Edit:September 1st: The ChatGPT/Codex app bundles a full copy of LibreOfficehttps://news.ycombinator.com/item?id=49527396September 8th: LibreOffice breaks download records after declaring it has no AI featureshttps://news.ycombinator.com/item?id=49610538Not sure if those downloads are counted though."
+          "Wow, this is very bad. Most likely a mistake in the calculations somewhere, but it pouts github in a situation that is a ratsnest to figure out. Like, if they were to fix it, how many payments need to be fixed? What about accounting?That being said, not reversing this should not be acceptable IMO.",
+          "Wow this is wild it took a user to find. If I’m understanding correctly, they swapped the project donation and their own fee… that cited 40M payout figure represents the 6% fee while “the other 94%” intended for the project got diverted to GitHub Microsoft coffers.Crazy no one else caught this sooner on either side!",
+          "There’s a very well known catholic charity here in Portugal where people will ask for donations in public places. I met a older woman who had been with the organization long enough that the higher up felt comfortable enough around her to do ‘his thing’ in front of her. His thing consisted in taking a random chunk of money directly from the donation amount for himself. That’s why you should donate directly to people in need, or only through an organization you have actually investigated throughly"
         ]
       }
     },
     {
-      "id": "50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "id": "50836021",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "source": "Hacker News",
-      "published_at": "2026-12-09T21:16:45+00:00",
-      "summary": "After Oakland installed classroom air purifiers, kids missed less school",
-      "score": 416,
-      "comments": 222,
-      "discussion_url": "https://news.ycombinator.com/item?id=50828982",
+      "published_at": "2026-12-10T10:10:33+00:00",
+      "summary": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "score": 573,
+      "comments": 331,
+      "discussion_url": "https://news.ycombinator.com/item?id=50836021",
       "extra": {
         "top_comments": [
-          "Oh this is wild, and great to see such significant results just with air purifiers.It seems like they used these units from Protect/ED; given that air purification is mainly about high CFM rates scaled to the size of the room, I'm quite surprised that such a small unit (constrained CFM) can have such a big impact. Maybe schools are much dirtier than we thought and even a small improvement is significant.https://www.protecteducation.com/why-nanostrike",
-          "Schools dont just need cleaner air but more oxygen too. Classes at the beginning of the day have better test scores than later because the co2 concentration slowly builds in full rooms and poisons students.",
-          "This is a long shot, but I’m hoping someone familiar with building science can help. I’ve been struggling with air quality issues for over three years and can’t figure it out. It’s gotten so bad that I had to move to a temporary apartment.My house has a vented dirt crawlspace on a steep hillside. For a long time we had a musty/burning smell, eye irritation, and allergy symptoms that worsened with rain and were strongest downstairs. A spore trap found a small amount of Chaetomium, traced to a minor leak under a bathroom vanity, and there is no mold in the walls. Blower door tested at 1608 CFM50 (about 6 ACH50). Attic and crawlspace sealing didn't help.I still get inflamed sinuses and headaches for about 5 hours after leaving the house. My main suspect is the attached garage. VOCs are slightly higher than indoors and CO is normal. The garage door leaks, and the ceiling and floor between the garage and the two bedrooms above are poorly sealed. The room above the garage is open to it and has the only vents in either space (two ridge vents). Maybe my garage needs more ventilation.I'd like help with figuring out what to do next. I’ve had three HVAC companies over, several crawlspace companies, a mold inspector, a remediation.. and I’m out of ideas. Any guidance at all would help."
+          "As an otherwise relatively proud European this is a sad read... Continuing this kind of \"shooting ourself in the foot\" behaviour will only hurt our progress and relevancy in the future. I hope we quickly learn from our mistakes here.",
+          "Copyright protection for music, movies, books and so on should be reduced to maybe 1–3 years at most. People will still pay for good new things. Maybe we could redistribute some tax revenue to compensate creators more that way. Up-to-date knowledge is worth a premium.But the current laws that grant exclusive rights for decades make no sense in such a fast-moving world. It's like knowledge landlording.The rise of German industry in the 19th century has been attributed, at least in part, to the lack of effective copyright protection back then, which allowed knowledge to spread much more freely and cheaply. [1]In the age of AI, such long copyright protection makes little to no sense anyway.[1] Did Weak Copyright Laws Help Germany Outpace the British Empire?https://www.wired.com/2010/08/copyright-germany-britain/",
+          "Illegal sports (read: football/soccer) streaming is big business here, and one of the things European courts are seemingly willing to prioritize. The streaming companies must be lobbying very, very hard."
         ]
       }
     },
@@ -62,8 +62,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-09T21:29:44+00:00",
       "summary": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "score": 249,
-      "comments": 142,
+      "score": 502,
+      "comments": 244,
       "discussion_url": "https://news.ycombinator.com/item?id=50829167",
       "extra": {
         "top_comments": [
@@ -74,38 +74,38 @@
       }
     },
     {
-      "id": "50828924",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "id": "50833569",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
       "source": "Hacker News",
-      "published_at": "2026-12-09T21:12:15+00:00",
-      "summary": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "score": 193,
-      "comments": 54,
-      "discussion_url": "https://news.ycombinator.com/item?id=50828924",
+      "published_at": "2026-12-10T04:39:10+00:00",
+      "summary": "Run iOS 27 as an App on Android",
+      "score": 388,
+      "comments": 136,
+      "discussion_url": "https://news.ycombinator.com/item?id=50833569",
       "extra": {
         "top_comments": [
-          "When I make a purchase on major retail sites, the page is loading assets from 'licdn.com', pinterest, facebook... I block it with uMatrix and purchases still work, but I would love to know how that happens. What does LinkedIn do with consumer filenames and purchase information?",
-          "This doesn't help those that use their consumer geared products and that general use case, but you can (and I do) just use Backblaze as \"dumb storage\" via restic.restic is a fantastic tool, highly recommend.",
-          "Man i gotta find a new backup service now too ... ugh."
+          "Tried it, does indeed run iOS but lots of bugs.Swipe gestures not working, so I can't go back from any app (seems like they get sucked up by android instead).Camera doesn't work, wifi not connecting, etc. Good for a demo but not exactly usable in its current form.",
+          "There have been many projects as such based on the XNU source.- Apple TV on Xiaomi TV box- watchOS on pre-iOS iPad Nano- macOS on many arm64 devices- macOS running in Linux user-spacehttps://github.com/AFK-surf/xnulinuxWith models, the distinction between binary and source-code is really loose.",
+          "This is very interesting. I've been working on a Things 3 [1] client for Android.It's been working pretty well but that last 10% is tough.I've been running the decrypted IPA on my Mac and it works really smooth with PlayCover. So something like iDroid could save me a lot of trouble.[1] The best task manager ever made. https://culturedcode.com/things"
         ]
       }
     },
     {
-      "id": "50827147",
-      "title": "GPUI Has Its Own Repository",
-      "url": "https://zed.dev/blog/gpui-own-repository",
+      "id": "50836606",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
       "source": "Hacker News",
-      "published_at": "2026-12-09T19:05:35+00:00",
-      "summary": "GPUI Has Its Own Repository",
-      "score": 163,
-      "comments": 39,
-      "discussion_url": "https://news.ycombinator.com/item?id=50827147",
+      "published_at": "2026-12-10T11:14:54+00:00",
+      "summary": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "score": 385,
+      "comments": 185,
+      "discussion_url": "https://news.ycombinator.com/item?id=50836606",
       "extra": {
         "top_comments": [
-          "I've been using GPUI to build a coding harness. The UI connects to the existing Rust agent runtime through local JSON-RPC, reusing the same execution logic as the CLI.[https://github.com/vinhnx/VTCode](https://github.com/vinhnx/VTCode)",
-          "I've recently tried to use Zed on Linux again. And it still has bugs with the Fonts. Which sure, maybe Linux issues are seen as an edge case for them. But once I worked around that issue I've found that I can't fully disable word wrap? Also I remember a while back using their project wide code search feature and running into an very obvious UX bug there.It just seems to me that maybe the people behind Zed aren't the best people to go to for UI code.",
-          "The Delta pitch is so... confusing? Is it primarily an ADE like T3 Code or herdr? Or forge like GitHub or GitLab? Both, something else? It primarily pitches \"not losing history\", but I really don't care much about the convo history. I make nice PRs/MRs (agent does), I have Git history and most importantly the current codebase."
+          "I really like Thetas focus on groups as their first main feature. There’s a ton of people in Denmark that feel forced to stay on Facebook because their groups feature is where the local football club, school, scouts, neighbors group or whatever organize. I believe there’s many features where you can’t compete with international social networks. It’s probably never going to be the place where you find inspiration for recipes or fashion or follow your favorite influencers, but the groups are often truly local and the required verification with a Danish digital ID means that you can trust who people are. Hopefully they can reach critical mass around this feature by putting all the focus there.I’ve also heard them talk loosely about a roadmap where they’d look into features like marketplaces and ridesharing which I believe just works inherently better on a network with only verified people.",
+          "This has to be one of the stronger cases for agentic coding. Building a Facebook clone - at the UI and API level - is straightforward. Point agents at a login and just have them work towards full parity. We have seen how well this works with desktop apps. Cloning websites is in many ways even easier because the RPC is all in plain sight and the source code is at most obfuscated.Operating a service at scale and dealing with abuse are the layers that are not easy to replicate, because those features are behind the scenes. Yet, an organization like Facebook has spent billions of dollars solving a myriad of engineering edge cases to make it all work reliably.For a community like Denmark, a project like Theta seems doable. I hope other smallish pockets of the world undertake similar efforts aimed at democratizing online services and that governments support these efforts so that they don’t have to rely on donations or switch to advertising - which would rapidly make the thing no better than the Facebook it was designed to replace.Perhaps we should think of this as a form of public broadcasting but for the 21st Century.",
+          "This proves Facebook alternative is not only viable but required at this time especially.In Poland there used to be Nasza-Klasa which served as a Facebook of that time. It's been superseded by FB with their flashiness functionality and ad-freeness at that time. Now FB became awful pile of garbage."
         ]
       }
     },
@@ -116,31 +116,32 @@
       "source": "Hacker News",
       "published_at": "2026-12-09T21:03:04+00:00",
       "summary": ".NET Framework flaw lets unauthenticated attackers run code",
-      "score": 110,
-      "comments": 45,
+      "score": 294,
+      "comments": 114,
       "discussion_url": "https://news.ycombinator.com/item?id=50828804",
       "extra": {
         "top_comments": [
-          "Open source will eventually win because the defenders can throw everything at it and it's a lot less likely to be hiding bugs than closed source.Security by obscurity is basically tech debt at this stage.",
-          "Is there any easy way to migrate ASP.NET Razor pages to .NET (core) anyway? This seems to be a common reason people are stuck on Framework, along with WCF",
-          "The page says no exploitation as of December 8, but the UK NCSC said today it's aware of active exploitation. I work in .NET, and this is the old Framework's runtime compilation pipeline. .NET Core and .NET 5 and later are fine. I'm sure there are tons of people who still have apps on the old framework though."
+          "We got hit with this but it was because the default web site in IIS enables the .net framework by default. All our apps run net core so the framework is not enabled on anything we run, except the default website apparently. As mentioned elsewhere in this thread, it was just a probe and no other action was taken to try to move around or gather info.",
+          "The page says no exploitation as of December 8, but the UK NCSC said today it's aware of active exploitation. I work in .NET, and this is the old Framework's runtime compilation pipeline. .NET Core and .NET 5 and later are fine. I'm sure there are tons of people who still have apps on the old framework though.",
+          "I naively thought I could avoid paying for a managed WAF if I stayed on top of updates but I'm starting to feel that's becoming table stakes for exposed web services now."
         ]
       }
     },
     {
-      "id": "50831338",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "id": "50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "source": "Hacker News",
-      "published_at": "2026-12-10T00:10:33+00:00",
-      "summary": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "score": 82,
-      "comments": 39,
-      "discussion_url": "https://news.ycombinator.com/item?id=50831338",
+      "published_at": "2026-12-10T02:39:35+00:00",
+      "summary": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "score": 281,
+      "comments": 166,
+      "discussion_url": "https://news.ycombinator.com/item?id=50832741",
       "extra": {
         "top_comments": [
-          "How do people find these big-ticket vulns? Are people scanning all software that exists? Or is the state of software so bad that no matter what you look at you'll probably find a vuln? Even then how do they decide what to look at, I've never heard of most of these enterprise products. Are they using AI or fuzzing to speed up the process?",
-          "This is the 4th (CVE-2025-20393, CVE-2026-76461, CVE-2026-76519) root level issue in the Cisco email products in less than a year."
+          "Is the logical conclusion of this type of model using it to figure out what content to recommend to people based on strength and location of brain activity it triggers? Training AI to generate more brain-stimulating videos? Selling to influencers to test their content before posting it?",
+          "I do not want these people doing this.",
+          "Before people get too excited, or scared, or both, they are talking about \"brain activity\" not \"thoughts\" as some people in the discussion are using. This is quite different. To accentuate a bit, it's like comparison the noise of your CPU fan vs the actual computation. Sure the two are related and recorded one can be useful, but it's just a small part of the signal. It's the best we have in this context... but it's still not equivalent."
         ]
       }
     }
