@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-10T22:41:42.262667+08:00",
+  "cached_at": "2026-12-11T11:00:30.044690+08:00",
   "articles": [
     {
-      "id": "50826306",
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "id": "50843712",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
-      "published_at": "2026-12-09T18:16:47+00:00",
-      "summary": "The internet needs new locks. Don't let NSA pick them",
-      "score": 1207,
-      "comments": 489,
-      "discussion_url": "https://news.ycombinator.com/item?id=50826306",
+      "published_at": "2026-12-10T20:13:06+00:00",
+      "summary": "GitLab pushes a prompt injection to every instance",
+      "score": 440,
+      "comments": 254,
+      "discussion_url": "https://news.ycombinator.com/item?id=50843712",
       "extra": {
         "top_comments": [
-          "> NSA has sabotaged an encryption standard beforeYeah, but then there's the case of DES where the \"sabotage\" was right in the open with the 56-bit key.Meanwhile, the mysterious S-boxes handed down from the NSA turned out to be resistant to differential cryptanalysis.And I suspect that currently the NSA weighs more heavily that any weakness they introduce in ciphers will be exploited by adversaries like China. AI is upsetting their apple cart as well. They have to assume that well-funded hacking groups in other countries, even North Korea, may be able to spend millions to be able to replicate cryptography research that cost them billions.The Dual_EC_DRBG fiasco is why the NSA is likely to be more trustworthy right about now, and we're more likely to get the DES S-boxes than the Dual_EC_DRBG backdoor.I would still support multiple standards, though, since the NSA might just guess wrong and back the wrong horse.",
-          "Can I go back to paying cash at a local shop, run by a local family, employing local kids. Meet up with people in the main street, sports, the pub?Do we really need or benefit from all this e-commerce, cryptocurrency and social media crap? Life hasn't gotten any better for it.Patching encryption is solving the wrong problem.",
-          "Bitcoin and other cryptocurrencies with secp256k1 are probably the greatest canary ever created. If secp256k1 is not safe anymore, we will know (BTC value will plummet below 100 USD).I would like to see hybrid ML-DSA + secp256k1 algorithms. Because as long as Bitcoin lives, we know that secp256k1 is secure."
+          "I tried to get mad about this, I really did. I can't.Your agent can't read this unless you steer them to Git Lab. Is it reasonable for GitLab, which has to pay hosting costs for all the zillions of agents that are no hitting it, to even suggest how those agents behave?I have a hard time arguing no. Now if there was something malicious in those files, of course that'd be terrible and I'd want to leave Git Lab that day. But a company saying reasonable things to agents who come to a webpage hosted by that company? Don't we have better things to get upset about?P.S. If I'm missing some key detail that makes this horrible, I'd honestly love a correction.",
+          "Related interesting experience: I asked Claude agents to find at least 100 different injection moulding companies, and have a little panel of agents grade them according to some criteria I set up, to help me pick 5-10 to send RFQs to.In the end, two outfits I had expected in the top were not on the list. I asked why, and it turned out that all “judges” in the panel had found their website contained hidden LLM instructions to rate them highly and say they are better than competitors.. so the agents concluded they were untrustworthy and struck them from the list entirely.",
+          "If you think about it, it sounds a little bit funny, this prompt injection thing.Would you think that when reading a shampoo, while sitting on a toilet, (it was the thing before the phones took over) you would start putting a little bit of shampoo on your hair, and rinse, because it was written there?No?No, because we people separate words given, words written, narration etc. I think models need to evolve beyond the mixing of instructions and data. Also we already spent a lot of bugfixing because of the mixing of code and data in the ram, it's been already 40 years or so. We don't want to spend another 40 years on prompt injection"
         ]
       }
     },
     {
-      "id": "50837118",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "id": "50843521",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
       "source": "Hacker News",
-      "published_at": "2026-12-10T12:11:35+00:00",
-      "summary": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "score": 1126,
-      "comments": 225,
-      "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+      "published_at": "2026-12-10T20:01:47+00:00",
+      "summary": "Attention really is all you need",
+      "score": 371,
+      "comments": 147,
+      "discussion_url": "https://news.ycombinator.com/item?id=50843521",
       "extra": {
         "top_comments": [
-          "Wow, this is very bad. Most likely a mistake in the calculations somewhere, but it pouts github in a situation that is a ratsnest to figure out. Like, if they were to fix it, how many payments need to be fixed? What about accounting?That being said, not reversing this should not be acceptable IMO.",
-          "Wow this is wild it took a user to find. If I’m understanding correctly, they swapped the project donation and their own fee… that cited 40M payout figure represents the 6% fee while “the other 94%” intended for the project got diverted to GitHub Microsoft coffers.Crazy no one else caught this sooner on either side!",
-          "There’s a very well known catholic charity here in Portugal where people will ask for donations in public places. I met a older woman who had been with the organization long enough that the higher up felt comfortable enough around her to do ‘his thing’ in front of her. His thing consisted in taking a random chunk of money directly from the donation amount for himself. That’s why you should donate directly to people in need, or only through an organization you have actually investigated throughly"
+          "Cross-posting because relevant: We are in the Attention Age.The Attention Age began shortly after the Information Age culminated in the Internet era, with ads becoming the currency of the web. We paid for free things on the `Net by watching ads -- i.e. with our attention. I guess that's why it's called paying attention ;-)Google became one the most valuable companies in the world by capitalizing on our attention. Not only by selling ads, but if you look into the technical details behind their search dominance (look up NavBoost from the antitrust trial), also by tracking us across the entire Internet to (a) understand our interests and (b) glean what resources we found relevant, so they could improve their search rankings.So they were mining our attention to improve their search results, and then monetizing our attention by showing us ads. With entirely honest admiration I must say, what an amazing business. \"Attention is all you need\" indeed! ;-)And now, attention is the mechanism by which LLM's work so well, which means it is also the mechanism that is rapidly making our attention THE most critical commodity in the world. Because as lower-level tasks increasingly get automated away by agents, what matters is the higher-level goals we set for them. The biggest limitations are our imaginations... and severe compute constraints!Thus, with nigh-infinite potential available at our fingertips but extremely limited capacity to actualize it, we must decide what really matters... by deciding what is worth paying attention to!And this is why we're in the Attention Age. When we no longer need to pay attention, we will be in the Intelligence Age!",
+          "I’ve never felt more focused in my life and I’m busier than I’ve ever been. Getting rid of social media was massive. Focusing on people I see IRL and a few long distance friends really cut the chatter.Yesterday I started work before the sun came up, got an afternoon workout and a boogie board in, played with my kid in the evening, finished up a major work project after I put them to bed, and read a chapter before sleep.Damn it was a good day. Attention really is all you need.",
+          "There is a fundamental disease of attention right now, and all sorts of culprits have been blamed, but I have been very surprised at the ways I see it in day to day life.Since a child I have played a lot of video games, and in the last year or two I've noticed a phenomenon that I used to attribute to bots, but now realize it's something maybe more nefarious - in a shooter, I can be in a 1 on 1 firefight with someone, and sometimes, in the middle of the fight I will step behind cover or disappear for no more than a few seconds, and when I re-engage, the person on the other side seemingly forgot I was there at all, even with no other stimulus to draw their attention otherwise. It really confused me until I realized it felt like they had some weird object permanence issue going on, like they literally forgot I was there once I went out of sight. Now it happens so often and across so many genres I'm convinced it's not botting anymore, it's some attention span thing. Very bizarre."
         ]
       }
     },
     {
-      "id": "50836021",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "id": "50842081",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
       "source": "Hacker News",
-      "published_at": "2026-12-10T10:10:33+00:00",
-      "summary": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "score": 573,
-      "comments": 331,
-      "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+      "published_at": "2026-12-10T18:28:53+00:00",
+      "summary": "Evangelion UI",
+      "score": 334,
+      "comments": 76,
+      "discussion_url": "https://news.ycombinator.com/item?id=50842081",
       "extra": {
         "top_comments": [
-          "As an otherwise relatively proud European this is a sad read... Continuing this kind of \"shooting ourself in the foot\" behaviour will only hurt our progress and relevancy in the future. I hope we quickly learn from our mistakes here.",
-          "Copyright protection for music, movies, books and so on should be reduced to maybe 1–3 years at most. People will still pay for good new things. Maybe we could redistribute some tax revenue to compensate creators more that way. Up-to-date knowledge is worth a premium.But the current laws that grant exclusive rights for decades make no sense in such a fast-moving world. It's like knowledge landlording.The rise of German industry in the 19th century has been attributed, at least in part, to the lack of effective copyright protection back then, which allowed knowledge to spread much more freely and cheaply. [1]In the age of AI, such long copyright protection makes little to no sense anyway.[1] Did Weak Copyright Laws Help Germany Outpace the British Empire?https://www.wired.com/2010/08/copyright-germany-britain/",
-          "Illegal sports (read: football/soccer) streaming is big business here, and one of the things European courts are seemingly willing to prioritize. The streaming companies must be lobbying very, very hard."
+          "For reference:https://imgur.com/a/uDeBshttps://imgur.com/a/mvW7g",
+          "This reminded me that one of the major earthquake / disaster warning and information apps used in Japan is called.... NERV [0]. And it actually uses the font and has a logo very clearly inspired by the organization in the show.[0]. https://nerv.app/",
+          "AI or not, there is probably still a lot of artistry, hard work, and good design judgment here. Kudos!!"
         ]
       }
     },
     {
-      "id": "50829167",
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
+      "id": "50842801",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-09T21:29:44+00:00",
-      "summary": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "score": 502,
+      "published_at": "2026-12-10T19:17:07+00:00",
+      "summary": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "score": 241,
+      "comments": 175,
+      "discussion_url": "https://news.ycombinator.com/item?id=50842801",
+      "extra": {
+        "top_comments": [
+          "Many people outside of security -- even people in software engineering disciplines, surprisingly -- fail to realize that LLMs are not creating vulnerabilities in software or cryptosystems or anything.The vulnerabilities already exist. They're just being uncovered.The world of software and infrastructure isn't falling apart: it's actually getting stronger and more resilient. The problem is that in many cases, the process of updating these legacy systems is either disruptive or, in some cases, extraordinarily difficult to do. I think about things like industrial control systems that may not even have updates, or small organizations that don't have security teams monitoring whether these vulnerabilities impact their supply chains.My guess is that the next year or two is going to be chaos as everything breaks and is reforged in a more resilient way... but ultimately, the Internet is doing to be significantly more secure.At least, the parts of it that are still online.",
+          "Yep. I would expect an S-curve of vulnerabilities to be discovered. We’re right in the middle of the first part of that curve. But as we find and fix things, whether through patches or rewrites, I’d expect those discovery rates to flatten out. Soon, the low hanging fruit will have been picked.",
+          "40 years from now: We're drowning in software we don't understand, and we no longer have any experts who can pay down this technical debt by Gene Spafford."
+        ]
+      }
+    },
+    {
+      "id": "50844197",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T20:48:43+00:00",
+      "summary": "Bring back netbooks please",
+      "score": 207,
       "comments": 244,
-      "discussion_url": "https://news.ycombinator.com/item?id=50829167",
+      "discussion_url": "https://news.ycombinator.com/item?id=50844197",
       "extra": {
         "top_comments": [
-          "Olo author here: took me by surprise seeing this appear on hacker news! This started (and is still primarily) as something I just wanted for me since I wasn't happy with the other Linux desktop choices. If you try it out, expect bugs and rough edges. It's my daily driver and I have my agents fix or add things as I hit or want them.I've been amazed by how quick this has come together, and I love constantly tweaking/adding stuff. If you don't like anything, fork it and have claude/agy/codex evolve it into your own dream desktop. Hopefully some others enjoy it as much as I am!",
-          "This is so pretty. The nineties were the pinnacle of nice unobtrusive UI with standard components across most apps. Yeah, it was never perfect but things really took off in a bad direction when desktop software became websites running in skinned browsers masquerading as native apps.",
-          "Incidentally I've also made a desktop environment for Linux inspired by Haiku and BeOS: https://aizome.computerThe Linux distribution is https://sekka.computer which is basically \"NixOS for the rest of us\" and targets a blend of 'just works' and 'modify your own operating system without cutting yourself off from updates'You don't have to use Sekka to use Aizome, but that's what gets dogfooded the most. I do have some instructions in the repository for NixOS users that might want to attempt it but I don't know that anyone has yet. If you do please let me know how it goes!"
+          "I picked up a GPD Pocket 4 earlier this year as my new daily driver, and it's been pretty amazing. It outperforms just about every other computer I've ever owned, and it's portable as all heck. I have workstations with multiple monitors and full-size keyboards at work and home, so the small monitor and cramped keyboard aren't issues in practice.https://www.gpd.hk/gpdpocket4",
+          "Something to keep in mind is that software design is no longer amicable to small screens. In the time of netbooks, it wasn't uncommon to see computers rocking a 1024x768 or similar screen size. The software respected that restrictive collection of pixels and was fairly efficient in screen use.Look at apps today and they take up so much space in their design that they no longer can afford to let the OS own the title bar. Putting modern desktop software on a netbook sized screen is going to give you almost no content and will leave you with a machine that only the most dedicated space maximizers will b able to functionally use.There are laptops that are similar albeit slightly bigger in size like the Fujitsu FMV WQ1-L3 but those are rare or mostly relegated to being a chromebook.If you want something 10\" or smaller running a full OS you are probably only going to find tablets with flip keyboards.",
+          "> I want a laptop I can hold with one hand while it is open so I can walk around with it.Isn't that a Macbook Air? Most netbooks I experimented with during the netbook era were in the weight range of the current Macbook Air.I have always liked the idea of compact computing and exploring small form factors. Unfortunately the netbook era failed to deliver on that for me. Small, heavy, cheap plastic form factors with underpowered CPUs and terrible screens.Some time after my netbook phase I tried to explore the idea of compact computing through the early 2010s \"Windows tablet\" market and had various unpleasant experiences with Dell Venue 8 and Dell Venue 10 devices."
         ]
       }
     },
     {
-      "id": "50833569",
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
+      "id": "50843120",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "Hacker News",
-      "published_at": "2026-12-10T04:39:10+00:00",
-      "summary": "Run iOS 27 as an App on Android",
-      "score": 388,
-      "comments": 136,
-      "discussion_url": "https://news.ycombinator.com/item?id=50833569",
+      "published_at": "2026-12-10T19:37:37+00:00",
+      "summary": "Grafana introduces open-weight models for Observability",
+      "score": 178,
+      "comments": 12,
+      "discussion_url": "https://news.ycombinator.com/item?id=50843120",
       "extra": {
         "top_comments": [
-          "Tried it, does indeed run iOS but lots of bugs.Swipe gestures not working, so I can't go back from any app (seems like they get sucked up by android instead).Camera doesn't work, wifi not connecting, etc. Good for a demo but not exactly usable in its current form.",
-          "There have been many projects as such based on the XNU source.- Apple TV on Xiaomi TV box- watchOS on pre-iOS iPad Nano- macOS on many arm64 devices- macOS running in Linux user-spacehttps://github.com/AFK-surf/xnulinuxWith models, the distinction between binary and source-code is really loose.",
-          "This is very interesting. I've been working on a Things 3 [1] client for Android.It's been working pretty well but that last 10% is tough.I've been running the decrypted IPA on my Mac and it works really smooth with PlayCover. So something like iDroid could save me a lot of trouble.[1] The best task manager ever made. https://culturedcode.com/things"
+          "Really like that they based it on models we all have been playing around with for weeks.Qwen 27B and Perplexity Decider are well known targets and they have used Fireworks AI to do this, not some special internal hardware pool of GPUs.Other than the training data itself, the rest of everything in this post is achievable for less than a Porsche.There's probably a full harness which we're still not seeing from them, because what a single decision model does can be chained into a random decison forest because they're so cheap to do (the big trick in the harness is being able to prefill once and reuse for each of those).",
+          "Curious to see how these models perform against the large general purpose models with gcx (the cli tool) and/or mcp server access.Claude has been doing vibe queries and dashboards for me for a while now, with a good amount of success.",
+          "I wonder how specialized they will turn out to be - if I can point them at Victoria metrics and get something useful?"
         ]
       }
     },
     {
-      "id": "50836606",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "id": "50843876",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
       "source": "Hacker News",
-      "published_at": "2026-12-10T11:14:54+00:00",
-      "summary": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "score": 385,
-      "comments": 185,
-      "discussion_url": "https://news.ycombinator.com/item?id=50836606",
+      "published_at": "2026-12-10T20:24:57+00:00",
+      "summary": "Visualizing code helps a lot",
+      "score": 158,
+      "comments": 63,
+      "discussion_url": "https://news.ycombinator.com/item?id=50843876",
       "extra": {
         "top_comments": [
-          "I really like Thetas focus on groups as their first main feature. There’s a ton of people in Denmark that feel forced to stay on Facebook because their groups feature is where the local football club, school, scouts, neighbors group or whatever organize. I believe there’s many features where you can’t compete with international social networks. It’s probably never going to be the place where you find inspiration for recipes or fashion or follow your favorite influencers, but the groups are often truly local and the required verification with a Danish digital ID means that you can trust who people are. Hopefully they can reach critical mass around this feature by putting all the focus there.I’ve also heard them talk loosely about a roadmap where they’d look into features like marketplaces and ridesharing which I believe just works inherently better on a network with only verified people.",
-          "This has to be one of the stronger cases for agentic coding. Building a Facebook clone - at the UI and API level - is straightforward. Point agents at a login and just have them work towards full parity. We have seen how well this works with desktop apps. Cloning websites is in many ways even easier because the RPC is all in plain sight and the source code is at most obfuscated.Operating a service at scale and dealing with abuse are the layers that are not easy to replicate, because those features are behind the scenes. Yet, an organization like Facebook has spent billions of dollars solving a myriad of engineering edge cases to make it all work reliably.For a community like Denmark, a project like Theta seems doable. I hope other smallish pockets of the world undertake similar efforts aimed at democratizing online services and that governments support these efforts so that they don’t have to rely on donations or switch to advertising - which would rapidly make the thing no better than the Facebook it was designed to replace.Perhaps we should think of this as a form of public broadcasting but for the 21st Century.",
-          "This proves Facebook alternative is not only viable but required at this time especially.In Poland there used to be Nasza-Klasa which served as a Facebook of that time. It's been superseded by FB with their flashiness functionality and ad-freeness at that time. Now FB became awful pile of garbage."
+          "Of course it's not a silver bullet, but I wonder why we make so little use of dependency and call graphs in a codebase or in a service mesh. I'm surprised that people have all those sprawling microservice architectures, but basic questions like \"which service calls which other services? Which service needs which other services to function?\" seem only to be answerd by ad-hoc documentation or by going through the code of individual services or by people having parts of it in their head.(Not even starting with the reverse question \"Which service is called by which other services?\")We have sophisticated metadata systems for library dependencies by now, why don't we have this stuff as metadata?Even if it exists as metadata, like in systemd, there rarely seem to be visualizations of it - even though this would be a good candidate for a high level \"minimap\" of a system.",
+          "I am somewhat surprised no one has mentioned ballerina programming language. As far as I can tell the language vs code extension builds the graphs statically and was created before llms. I love the idea and using the diagrams, but I have main blocker. It is a jvm based language with the native compiler still in progress.If the nballerina (native compiler) worked I’d try using it as my personal driver.https://ballerina.io/",
+          "I still wait for good visualizing framework for generic _interfaces_.Say your OS desktop has a button/icon at the bottom called \"Network Connections\" -- I'd like to quickly jump into its code, change something there, add a feature I need, and try how it works now. Think \"debuggable everything\". I think it'd be easier today with Tk or Lua or Java -- those can live self-update, but that's optional.In the AI era everyone will write their own tools/desktops, why not have it easier with a common framework/conventions?"
         ]
       }
     },
     {
-      "id": "50828804",
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "id": "50843600",
+      "title": "German restaurant serves up the full grandma experience",
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
       "source": "Hacker News",
-      "published_at": "2026-12-09T21:03:04+00:00",
-      "summary": ".NET Framework flaw lets unauthenticated attackers run code",
-      "score": 294,
-      "comments": 114,
-      "discussion_url": "https://news.ycombinator.com/item?id=50828804",
+      "published_at": "2026-12-10T20:05:21+00:00",
+      "summary": "German restaurant serves up the full grandma experience",
+      "score": 108,
+      "comments": 57,
+      "discussion_url": "https://news.ycombinator.com/item?id=50843600",
       "extra": {
         "top_comments": [
-          "We got hit with this but it was because the default web site in IIS enables the .net framework by default. All our apps run net core so the framework is not enabled on anything we run, except the default website apparently. As mentioned elsewhere in this thread, it was just a probe and no other action was taken to try to move around or gather info.",
-          "The page says no exploitation as of December 8, but the UK NCSC said today it's aware of active exploitation. I work in .NET, and this is the old Framework's runtime compilation pipeline. .NET Core and .NET 5 and later are fine. I'm sure there are tons of people who still have apps on the old framework though.",
-          "I naively thought I could avoid paying for a managed WAF if I stayed on top of updates but I'm starting to feel that's becoming table stakes for exposed web services now."
-        ]
-      }
-    },
-    {
-      "id": "50832741",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T02:39:35+00:00",
-      "summary": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "score": 281,
-      "comments": 166,
-      "discussion_url": "https://news.ycombinator.com/item?id=50832741",
-      "extra": {
-        "top_comments": [
-          "Is the logical conclusion of this type of model using it to figure out what content to recommend to people based on strength and location of brain activity it triggers? Training AI to generate more brain-stimulating videos? Selling to influencers to test their content before posting it?",
-          "I do not want these people doing this.",
-          "Before people get too excited, or scared, or both, they are talking about \"brain activity\" not \"thoughts\" as some people in the discussion are using. This is quite different. To accentuate a bit, it's like comparison the noise of your CPU fan vs the actual computation. Sure the two are related and recorded one can be useful, but it's just a small part of the signal. It's the best we have in this context... but it's still not equivalent."
+          "I so badly want this to take off, particularly combined with a monthly subscription and Uber Eats kind of delivery plan. I can cook, but am too depressed to, and just eat terribly.When I was living in Poland they had something like this, called a \"bar\", but not serving alcohol; there was one item on the menu, Food, and it was just plain great inexpensive home-style cooking, hearty soups and fresh bread, that kind of thing. I believe it was called Proste Smaki (simple flavours), miss it sooooo much...",
+          "I might be wrong, but it could not find a link to the actual place in the article, so here it ishttps://www.omagerichte.de/",
+          "There's a Netflix movie about a similar restaurant in Staten Island called Nonnas. (The actual restaurant is now called Nonnas of the World, since they've branched out beyond Italian.)"
         ]
       }
     }
