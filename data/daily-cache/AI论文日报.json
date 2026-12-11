@@ -1,124 +1,157 @@
 {
-  "cached_at": "2026-12-11T11:00:30.044690+08:00",
+  "cached_at": "2026-12-11T23:31:54.066176+08:00",
   "articles": [
     {
-      "id": "2612.16129",
-      "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs",
-      "url": "https://arxiv.org/abs/2612.16129v1",
+      "id": "2612.17347",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347v1",
       "source": "arXiv",
-      "published_at": "2026-12-10T04:58:36+00:00",
-      "summary": "Clustering irregularly sampled time series is challenging due to sparse, noisy, and variable-length observations. We propose Latent Ordinary Differential Equation with Gaussian Mixture (L-ODE-GM), a generative framework that integrates continuous-time latent dynamics with a Gaussian-mixture prior for joint trajectory clustering and reconstruction. We evaluate L-ODE-GM on synthetic toy trajectories, MuJoCo locomotion dynamics, and real-world speech sequences across clustering, interpolation, and extrapolation tasks. Experimental results demonstrate improved clustering and reconstruction performance over recurrent and post-hoc clustering baselines, particularly under irregular temporal sampling. We also investigate different encoder--decoder architectures and robustness to varying sampling irregularity, observation noise, and limited observation contexts. We further demonstrate the effectiveness of cross-fold clustering stability for unsupervised cluster-number selection, providing a practical means of identifying reproducible cluster structures without ground-truth labels.",
+      "published_at": "2026-12-10T18:59:59+00:00",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Chao Han",
-          "Stefanos Ioannou",
-          "Felix Breach",
-          "Zoe Kourtzi",
-          "Eleni Vasilaki"
+          "Kartik Narayan",
+          "Tian Cao",
+          "Zhen Yang",
+          "Peng Zhou",
+          "Vishal M. Patel",
+          "Lunbo Xu",
+          "Xiaohui Tao",
+          "Zhe Gan"
         ],
         "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "2612.16122",
-      "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
-      "url": "https://arxiv.org/abs/2612.16122v1",
-      "source": "arXiv",
-      "published_at": "2026-12-10T04:52:30+00:00",
-      "summary": "Decentralized online Riemannian optimization on Hadamard manifolds arises in decentralized learning problems with intrinsically non-Euclidean decision spaces. Existing first-order methods typically yield curvature-dependent regret bounds of order $\\mathcal{O}(N^{5/4}ρ^{-1/2}\\sqrt{ζT})$ for geodesically convex losses, where $N$ is the number of agents, $ρ$ denotes the spectral gap of the communication matrix, $T$ is the time horizon, and $ζ$ is a curvature-dependent factor. To overcome this limitation, we propose Decentralized Manifold Implicit Online Gradient Descent (DMI-OGD), a fully decentralized algorithm that combines an implicit proximal update with weighted Fréchet mean consensus. For geodesically convex losses, DMI-OGD achieves a curvature-free regret bound of $\\mathcal{O}(N^{5/4}ρ^{-1/2}\\sqrt{T})$. For strongly geodesically convex losses, it achieves a regret bound of $\\mathcal{O}(N^{3/2}ρ^{-1}\\log T)$. To improve the network dependence, we introduce Accelerated Decentralized Manifold Follow-the-Regularized-Leader (ADM-FTRL). ADM-FTRL achieves regret bounds of $\\mathcal{O}(Nρ^{-1/4}\\sqrt{T\\log N})$ for geodesically convex losses and $\\mathcal{O}(Nρ^{-1/2}\\log N\\log T)$ for strongly geodesically convex losses, matching known Euclidean lower bounds up to logarithmic factors. Together, these results show that neither curvature dependence nor an additional polynomial dependence on the network parameters is intrinsic to decentralized online Riemannian optimization on Hadamard manifolds.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Ruixu Hu",
-          "Hao Qiu",
-          "Wenying Xu"
-        ],
-        "categories": [
-          "cs.LG",
-          "math.OC"
-        ]
-      }
-    },
-    {
-      "id": "2612.16121",
-      "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
-      "url": "https://arxiv.org/abs/2612.16121v1",
-      "source": "arXiv",
-      "published_at": "2026-12-10T04:52:25+00:00",
-      "summary": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural representation methods, have recently emerged as a promising approach for geophysical inversion. These methods provide implicit regularization effects, that can complement explicit regularization. Previous studies have focused on effective neural network architectures, but how these methods learn during an inversion has received little attention. Drawing on studies of implicit regularization in supervised learning, we show that the benefits of TTL come not only from the inductive bias of the network but also from the implicit bias of the optimizer. We find that the learning rate can be tuned to control smoothness of boundaries and compactness of target in inverted geophysical models. We compare sharpness values (curvature of the loss landscape at a limit) and show the catapult effect (loss increases at beginning of learning, before decreasing and converging). We find that a larger learning rate tends to cause the optimization to land in a flatter minimum and that flatter minima are associated with sharper boundaries of the recovered target. We argue that the effect of a large learning rate is associated with two-phase learning, which is a process that allows the optimization to escape a sharp region, which is observed and explained in supervised learning methods. We also find that positional encoding introduces an inductive bias that affects the convergence rate and the features recovered. We test our hypotheses using synthetic examples in three-dimensional muon tomography surveys, two-dimensional direct current resistivity surveys, and two-dimensional seismic tomography surveys.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Anran Xu",
-          "Lindsey J. Heagy",
-          "Kamran Karimi",
-          "Doug Schouten"
-        ],
-        "categories": [
-          "cs.LG",
-          "physics.geo-ph"
-        ]
-      }
-    },
-    {
-      "id": "2612.16120",
-      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-      "url": "https://arxiv.org/abs/2612.16120v1",
-      "source": "arXiv",
-      "published_at": "2026-12-10T04:52:13+00:00",
-      "summary": "Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human intervention. Evaluated on 22 published systematic reviews of COVID-19 and mpox, collectively comprising 12,758 records, EpiParamAgent completed each review workflow within hours, while producing parameter estimates that closely matched those reported in the source reviews. For COVID-19, the mean absolute errors were 0.19 days for serial interval, 0.47 for reproduction number, and 0.54 percentage points for fatality rate; the corresponding errors for mpox were 1.20 days, 0.02, and 1.54 percentage points, respectively. EpiParamAgent identified most studies included in the source reviews while substantially reducing screening workload, and parameter estimates improved further when it was supplied with the source-review study sets. Together, these findings indicate that LLM-based agents could enable timely, continuously updated evidence synthesis while allowing experts to focus on domain-specific judgment, interpretation, and validation.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Haoyang Yan",
-          "Zengyang Shao",
-          "Yuan Bai",
-          "Dong Li",
-          "Guanhua Chen",
-          "Eric HY Lau",
-          "Petter Holme",
-          "Zhen Wang",
-          "Yanqing Hu",
-          "Benjamin J. Cowling",
-          "Jay Pan",
-          "Shuyue Hu",
-          "Zhanwei Du"
-        ],
-        "categories": [
+          "cs.CV",
           "cs.AI",
           "cs.IR"
         ]
       }
     },
     {
-      "id": "2612.16112",
-      "title": "BRAVER: Animating RGB References into Reusable RGBA Videos",
-      "url": "https://arxiv.org/abs/2612.16112v1",
+      "id": "2612.17344",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.17344v1",
       "source": "arXiv",
-      "published_at": "2026-12-10T04:46:32+00:00",
-      "summary": "Creating reusable RGBA animations from RGB references requires preserving the intended foreground and its transparency while separating it from the surrounding background. We introduce BRAVER, to our knowledge the first unified framework for text-conditioned RGBA generation, RGB-image-guided animation, and foreground extraction from RGB videos without input mattes. We propose region-aware alpha supervision that combines opaque-core gradient regularization with Fine-grained Alpha Detail Enhancement (FADE) to suppress opacity artifacts while preserving fine boundaries and graded translucency. A pretrained video prior is adapted to this RGBA representation through shared adaptation and task modulation. Background-diverse reference training pairs composited RGB inputs with their original RGBA targets, encouraging foreground preservation across varying backgrounds without a separate output-matting stage. We curate AlphaElements, with approximately 240K videos for reconstruction training and a 60K-pair video-text subset for conditional generation. Our VAE improves reconstruction PSNR over Wan-Alpha, and BRAVER leads the evaluated baselines on most text- and image-conditioned metrics. A direct alpha evaluation on 300 text prompts finds edge defects in 2.3% of its outputs, versus 20.3% for RGB generation followed by matting, and on 500 video cases it reduces alpha MAD by 66.9% and background leakage by 65.5% over the best baseline.",
+      "published_at": "2026-12-10T18:59:55+00:00",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Mingwei Li",
-          "Shuning Chang",
-          "Yi Yang"
+          "Md Haider Zama",
+          "David Romero",
+          "Salman Khan",
+          "Ivan Laptev",
+          "Fabio Pizzati"
         ],
         "categories": [
           "cs.CV",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "2612.17340",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "url": "https://arxiv.org/abs/2612.17340v1",
+      "source": "arXiv",
+      "published_at": "2026-12-10T18:59:51+00:00",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Alejandro J. Garza",
+          "Duccio Malinverni",
+          "Nidhin Thomas",
+          "Franco Pellegrini",
+          "Debojyoti Das",
+          "Ishan Nadkarni",
+          "Mario Geiger",
+          "Mohammad Ghazi-Vakili",
+          "Roman Zubatyuk",
+          "Darcie Miller",
+          "M. Madan Babu",
+          "Emine Kucukbenli",
+          "Christoph Gorgulla"
+        ],
+        "categories": [
+          "physics.chem-ph",
+          "cs.LG",
+          "q-bio.BM"
+        ]
+      }
+    },
+    {
+      "id": "2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "source": "arXiv",
+      "published_at": "2026-12-10T18:59:33+00:00",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Cheng-De Fan",
+          "Mian-Heng Shan",
+          "Ming-Lun Lee",
+          "Kun-Ru Wu",
+          "Yu-Chee Tseng",
+          "Yao-Chih Lee",
+          "Jia-Bin Huang",
+          "Yu-Lun Liu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "source": "arXiv",
+      "published_at": "2026-12-10T18:59:30+00:00",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Jiacheng Zhu",
+          "Yuxiang Wei",
+          "Fred Zhang",
+          "Kilian Lieret",
+          "John Yang",
+          "Yichuan Wang",
+          "Zhifei Li",
+          "Andy Su",
+          "Dinghuai Zhang",
+          "Pengcheng Yin",
+          "Yi Zhang",
+          "Yining Yang",
+          "Chao Zhou",
+          "Chen Liang",
+          "JX Lin",
+          "Joseph E. Gonzalez",
+          "Matei Zaharia",
+          "Tri Dao",
+          "Naila Murray",
+          "Luke Zettlemoyer",
+          "Tianhe Yu",
+          "Zhiqing Sun",
+          "Madian Khabsa",
+          "Siqi Zuo",
+          "Rui Hou"
+        ],
+        "categories": [
           "cs.AI"
         ]
       }
