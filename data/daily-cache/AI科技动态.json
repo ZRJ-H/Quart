@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-12T11:00:23.224339+08:00",
+  "cached_at": "2026-12-12T22:58:12.141968+08:00",
   "articles": [
     {
       "id": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -20,18 +20,6 @@
       "source": "Google Research",
       "published_at": "2026-12-11T17:00:02+00:00",
       "summary": "Health & Bioscience",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
@@ -91,6 +79,18 @@
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face",
       "published_at": "2026-12-10T19:15:09+00:00",
+      "summary": "",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "published_at": "2026-12-10T15:05:52+00:00",
       "summary": "",
       "score": 0,
       "comments": 0,

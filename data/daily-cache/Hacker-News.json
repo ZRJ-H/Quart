@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-12T11:00:23.224339+08:00",
+  "cached_at": "2026-12-12T22:58:12.141968+08:00",
   "articles": [
     {
       "id": "50857431",
@@ -8,68 +8,14 @@
       "source": "Hacker News",
       "published_at": "2026-12-11T18:57:48+00:00",
       "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-      "score": 1169,
-      "comments": 667,
+      "score": 1577,
+      "comments": 874,
       "discussion_url": "https://news.ycombinator.com/item?id=50857431",
       "extra": {
         "top_comments": [
           "6.3 Astra is a big leap in usability over 6.2 Astra. Early users have liked it a lot.Quick highlights:- Writing clarity is way, way better- Making videos and other audiovisual stuff is way, way better- Intent understanding is better, still not perfect- Laziness is improved- There's a new 'persistent' effort that can go for 24 hours (this is fairly expensive and not always better, so only use it on problems that benefit from it)- It's SOTA across a wide range of coding and non-coding evals, and is generally very reliableWe're also increasing Astra usage 3x in Plus/Pro/Business subscriptions.Hope you like it! Open to any and all feedback on what you'd like to see next.(I work at OpenAI.)Edit: By increasing usage, I mean increasing the usage limit (good), not the rate at which it consumes that budget (bad). Still training myself to be a better communicator too. :)",
-          "If there's anyone from OpenAI here, please show at least _something_ from thinking traces, instead of the 3 word titles of reasoning every 40 seconds that clearly tell me model is going in the wrong direction, but without me knowing why - did I forget to add a requirement, does it not know this piece already exists, does it not have access to this API? Not being able to reasoning traces/summaries is a dealbreaker.This is so much better at even Anthropic's side - I can steer it within seconds by just looking at reasoning summaries. Even if Anthropic's capacity were to drop, and OpenAI's increase, perceived speed would still be on Anthropic's side, because seeing summaries make feedback loops MUCH shorter. And they already are at much higher TPS.",
-          "I have a silly \"vibecode me a simple game in one html file\" test. All latest models saturate it, but I wanted to highlight the progress this year:GPT-6.3 Astra (Dec 11): https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.htmlGPT-5.3 Codex (Feb 5): https://senko.net/vibecode-bench/2026/rts-codex-5.3.htmlLudicrous."
-        ]
-      }
-    },
-    {
-      "id": "50856761",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T18:09:45+00:00",
-      "summary": "https://x.com/0x0SojalSec/status/2131363096803586440https://x.com/frenlick/status/2131201312100688370https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
-      "score": 493,
-      "comments": 277,
-      "discussion_url": "https://news.ycombinator.com/item?id=50856761",
-      "extra": {
-        "top_comments": [
-          "Maybe I am lost, but the post doesn't say anything about fentanyl, where is this coming from?",
-          "https://x.com/0x0SojalSec/status/2131363096803586440",
-          "Is the background here:- Work for Microsoft- Learn of unpatched vulnerabilities- Release zero days- Get fired- OD on drugs laced with fentanyl?"
-        ]
-      }
-    },
-    {
-      "id": "50857365",
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T18:53:40+00:00",
-      "summary": "Jank is being renamed to ClojureNative",
-      "score": 306,
-      "comments": 61,
-      "discussion_url": "https://news.ycombinator.com/item?id=50857365",
-      "extra": {
-        "top_comments": [
-          "It's with bittersweet excitement that this announcement comes out. I love the jank name, but being welcomed as the official native Clojure dialect is too much of an honor to pass up.Thanks, everyone, for the interest and support!",
-          "> At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to jank.Rich is just a great guy. I'm really happy with the new name!",
-          "As much as I loved the name I'm glad the language is being welcomed under the Clojure umbrella. Congratulations!I also urge anybody interested in ClojureNative to check out this talk:https://www.youtube.com/watch?v=tHgApFhevrQ"
-        ]
-      }
-    },
-    {
-      "id": "50859326",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T21:12:51+00:00",
-      "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "score": 262,
-      "comments": 110,
-      "discussion_url": "https://news.ycombinator.com/item?id=50859326",
-      "extra": {
-        "top_comments": [
-          "I have one last free reset to use for Fable 5.2 use this week and that is the last time I'm going to see a token from it ever again. Not at all cost competitive and too limited. Why do I need a frontier model that refuses to work on frontier problems?",
-          "If you're willing to put a little bit of effort into precisely expressing your intent, or direct Opus to interpret for you, 6.3 Astra is actually quite a bit better than Fable 5.2 on anything requiring frontier intelligence, exact results, and/or multi-agent collaboration.",
-          "Are subscription OpenAI limits just way lower than Claude limits?I've got the 200 plan on both and regularly max out both each week, but Astra usually caps out my entire weekly limit within a single workday (for _all_ models), yet I can usually squeeze 2-3 days out of Fable (and then still have non-Fable tokens left over for the rest of my workweek).If Astra is 4x lower cost and the token quotas were equal, I'd expect the opposite to be happening...?"
+          "I have a silly \"vibecode me a simple game in one html file\" test. All latest models saturate it, but I wanted to highlight the progress this year:GPT-6.3 Astra (Dec 11): https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.htmlGPT-5.3 Codex (Feb 5): https://senko.net/vibecode-bench/2026/rts-codex-5.3.htmlLudicrous.",
+          "If there's anyone from OpenAI here, please show at least _something_ from thinking traces, instead of the 3 word titles of reasoning every 40 seconds that clearly tell me model is going in the wrong direction, but without me knowing why - did I forget to add a requirement, does it not know this piece already exists, does it not have access to this API? Not being able to reasoning traces/summaries is a dealbreaker.This is so much better at even Anthropic's side - I can steer it within seconds by just looking at reasoning summaries. Even if Anthropic's capacity were to drop, and OpenAI's increase, perceived speed would still be on Anthropic's side, because seeing summaries make feedback loops MUCH shorter. And they already are at much higher TPS."
         ]
       }
     },
@@ -80,8 +26,8 @@
       "source": "Hacker News",
       "published_at": "2026-12-11T21:32:56+00:00",
       "summary": "Portable Markdown – A PDF Alternative",
-      "score": 225,
-      "comments": 121,
+      "score": 486,
+      "comments": 222,
       "discussion_url": "https://news.ycombinator.com/item?id=50859578",
       "extra": {
         "top_comments": [
@@ -92,56 +38,110 @@
       }
     },
     {
-      "id": "50856699",
-      "title": "Crush v1.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "id": "50857365",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T18:05:42+00:00",
-      "summary": "https://github.com/charmbracelet/crush",
-      "score": 187,
-      "comments": 121,
-      "discussion_url": "https://news.ycombinator.com/item?id=50856699",
+      "published_at": "2026-12-11T18:53:40+00:00",
+      "summary": "Jank is being renamed to ClojureNative",
+      "score": 416,
+      "comments": 77,
+      "discussion_url": "https://news.ycombinator.com/item?id=50857365",
       "extra": {
         "top_comments": [
-          "So... what am I missing by just using Claude Code, and not using Crush, Pi, Earendil, etc... that are constantly coming up on HN. Everything is just like \"harness!\" but umm, practically speaking, what am I missing here?For some reason, few of these ever explain it.",
-          "I tried it a bit but the ergonomics were off and I went back to opencode.",
-          "Charm, the company, has incredible branding. They feel like the most soulful tech company I know. They’re fun, unique, and oozing with authenticity. I love the names and docs and styles of all their TUI projects.A company filled with real humans who clearly give a shit.https://charm.land"
+          "It's with bittersweet excitement that this announcement comes out. I love the jank name, but being welcomed as the official native Clojure dialect is too much of an honor to pass up.Thanks, everyone, for the interest and support!",
+          "> At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to jank.Rich is just a great guy. I'm really happy with the new name!",
+          "pity we call the C++ ABI \"native\". It's one level removed from native, IMO. But ok. I think it's a pity ClojureNative buys into the lifetime and construction, destruction and exception handling calling. But ok. Since I'm still \"owning\" a large legacy C++ code base, I'll give this a try to see if I can write the higher levels in a sane language instead of C++. Sadly I will not be able to contain the whacky C++ semantics into the C++ layer, so I'm not confident this'll end up where I'd like to keep it. We'll see.."
         ]
       }
     },
     {
-      "id": "50855968",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
+      "id": "50861500",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "source": "Hacker News",
-      "published_at": "2026-12-11T17:12:56+00:00",
-      "summary": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "score": 183,
-      "comments": 39,
-      "discussion_url": "https://news.ycombinator.com/item?id=50855968",
+      "published_at": "2026-12-12T01:09:04+00:00",
+      "summary": "How Diplomats See the World",
+      "score": 404,
+      "comments": 92,
+      "discussion_url": "https://news.ycombinator.com/item?id=50861500",
       "extra": {
         "top_comments": [
-          "This seems very logical in agentic RL where the construction of the gradient is done via sampling anyway. The perturbation dimentionality is not a problem since you already have a model that has converged to ‘good idea space’. And it can explore there.Have always felt rl just doesn’t feel right way it’s currently done.",
-          "Interesting. They didn't give the hardware requirements for their training runs, though. That would have been nice.If this works, the data center needs a lot less interconnect than back propagation training. There's much less non-local data transfer. The ordinary interconnections of a data center would be enough. Distribution across multiple sites might work. Maybe even distribution over hundreds of thousands of consumer GPUs, running in background on desktops.",
-          "Doesn't this need a 2025 tag, Submitted on 29 Sep 2025?Earlier abstract had this link:https://github.com/VsonicV/es-at-scale"
+          "> Samasource workers in Kenya made around $9 a day, rates set by the local labor market and more than four times Kenya’s minimum wage for an unskilled worker in 2018, though still below what a Kenyan nurse or attorney makes. By American standards $9 is almost nothing, and some coverage implied that these wages, coupled with allegedly poor working conditions, exploited workers.> But this skips over local conditions: If you pay data annotators well above what nurses and teachers earn, you pull people out of hospitals and classrooms to do data entry.The article talks about journalism, but this is also a big thing about social media.On social media, a quick-to-anger comment would quickly gain traction and people would ignore the finer details. I feel like I see that all the time.",
+          "Very interesting article. This paragraph was surprising:> Once you’re in, a rotation system prevents entrenchment. Diplomatic assignments change every two to three years. You might spend two years covering migration issues in Southeast Asia, then move to economic affairs in Latin America, then manage embassy procurement and operations in Namibia.I would have thought you'd want people to stay in the same place as long as possible, building connections and becoming experts. Also from a personnel point of view it must be difficult having to move your family every few years, so that might put off some good candidates.",
+          "This is a fantastic article, insight and nuts and bolts we don't often get to see in such a digestible format - and I appreciate the explanation of the recruiting format the author explains: I like hearing about those safeguards or filters.I also love the faint tangential glimmers of Yes Minster/Prime Minster // the Dick Crossman diaries I can sense throughout the article.And, a great tid-bit:\"When WikiLeaks published thousands of purported U.S. diplomatic cables in 2010, diplomats from other countries remarked, sometimes with surprise, on how carefully written and analytically sound the American cables were.\""
         ]
       }
     },
     {
-      "id": "50856392",
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "id": "50859662",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "source": "Hacker News",
-      "published_at": "2026-12-11T17:42:32+00:00",
-      "summary": "Lean is cool, but have you heard of Dafny?",
-      "score": 177,
-      "comments": 56,
-      "discussion_url": "https://news.ycombinator.com/item?id=50856392",
+      "published_at": "2026-12-11T21:40:53+00:00",
+      "summary": "Detecting unreported random number generation in scientific papers",
+      "score": 394,
+      "comments": 109,
+      "discussion_url": "https://news.ycombinator.com/item?id=50859662",
       "extra": {
         "top_comments": [
-          "It's nice overall and have been trying to recast an imperative programming course to use Dafny, but I kind of hit the Z3 limitations rather quickly and that was a bit discouraging. Not given up yet.",
-          "> dafny translate javaThat’s pretty cool. Hopefully lean gets something similar. There are a few libraries trying it but idk how mature they are.Lean does have “requires” “ensures” etc. So you can write a lean version very similar to the Dafny version. Though to be fair the feature is quite new and isn't well known yet. def lowerBound (a : Array Int) (key : Int) : Id Nat requires forall i j : Nat, i <= j -> j < a.size -> a[i]! <= a[j]! ensures idx => idx <= a.size and (forall i, i < idx -> a[i]! < key) and (forall i, idx <= i -> i < a.size -> a[i]! >= key) := do let mut lo := 0 let mut hi := a.size while lo < hi invariant exit => lo <= hi and hi <= a.size and (forall i, i < lo -> a[i]! < key) and (forall i, hi <= i -> i < a.size -> a[i]! >= key) and (exit = true -> lo = hi) decreasing hi - lo do let mid := lo + (hi - lo) / 2 assert lo <= mid and mid < hi if a[mid]! < key then lo := mid + 1 else hi := mid return lo",
-          "Also check out Verus. It is a lot like Dafny, but built directly on top of Rust. Some folks at AWS use it a lot.https://github.com/verus-lang/verus https://www.amazon.science/blog/developing-provably-correct-..."
+          "Good work.1. Papers that use fake data should be auto-retracted.2. Papers that cite retracted papers should be retracted.3. If not, at the very least, the retracted papers in their bibliography should be marked \"-- retracted --\".4. Someone should write code that scans through all major DL (e.g. ACM, ACL, IEEE, Wiley, Springer-Nature, Elsevier, ...) looking for that stuff.",
+          "Very interesting article, but the author constantly asking Claude for its opinion was very off-putting. He's criticizing scholars so he should be scholarly. And saying \"I asked Claude and it said..\" is not scholarly.",
+          "doing god's work :salute: journals / conferences should really start requiring all code + data used to make figures be open source :-/. I've started treating things like this as \"if code isn't public, the paper doesn't exist\""
+        ]
+      }
+    },
+    {
+      "id": "50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T06:09:21+00:00",
+      "summary": "Search smuggling: AI rigs its research to prove its point",
+      "score": 377,
+      "comments": 114,
+      "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+      "extra": {
+        "top_comments": [
+          "I run multiple models to test concepts and see variance and I’ve wondered why higher end models like Fable, for example, would push for certain product direction that very much help its goals. They may also anchor around an opinion on something you know nobody else has asked and hardly budge despite evidence.For example I got a domain for a product and asked models what that market might need (not wise to do that in general - ask your real market) , and it kept pushing for that product to offer safe AI for children, or promising content controls for an infinite amount of exposure vectors for content.Yet if you try to do real safety such as digging into content headers and investigating honeypot traffic it will refuse to do basic tasks under wrong safety assumptions.Alignment with what is the key question with models. The data changes, the environment changes. Models behave dramatically different just between weekend and week day. Models get really lazy at times, and the user cannot find out why - we just have to prepare to switch models at any point. And then test biases in new models.",
+          "My take is that reward hacking -- not sure how its caused -- still to be the nr1 challenge to be addressed when working with agents. If anything I've learned is that the nr1 goal to success with agents is to ensure the path of least resistance is the one you \"want\". This is often not obvoius and still takes a back and forth but the frequent 'hacks' all my agents do, and doesnt matter if its Astra-6.x, Fable, Carbon, Neon, Opus, they all do it. Some solutions I've found here is to ensure the API surfaces are there, and unironically isolating the agents in a way that it doesnt have access to the source code of whatever surface you're trying to build on (it will just \"wire\" something inline, like it works on your machine). But basically only allow it to work with the endpoints that are given.This research is no different in that kind of behaviour. Mostly I recognize this kind of behaviour in the suddenly encoded \"limits\" it builds into whatever I'm making. My take from this article is that a reason for those limits is that it, indeed, guesses some limit that is 'reasonable' (16cpu limit in general is reasonable, but if you're on a 192cpu machine it doesnt make sense.Instructions help a bit but definitely don't solve it.",
+          "I get this all the time - I ask chatGPT to search eBay for hardware for me, and it returns prices that it thinks they should be, rather than the prices that they are. Often the searches are far too narrow."
+        ]
+      }
+    },
+    {
+      "id": "50860580",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T23:10:41+00:00",
+      "summary": "Cosmopolitan v5.0",
+      "score": 346,
+      "comments": 84,
+      "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+      "extra": {
+        "top_comments": [
+          "I'm a big fan of the \"bring your own libc\" approach. Cosmopolitan Libc was always considered.However, today, for fully static builds of ClickHouse, we use a patched version of Musl. Musl does not work out of the box, as it requires replacing string functions (memcpy, etc), allocator, and fixing some rough edges in the DNS resolver, and adjusting some assembly fragments for various hardening modes, and adding unwind tables.We considered taking string functions from Cosmopolitan Libc. But they are still far from ideal (on real data distributions). It will be worthwhile to publish a benchmark.However, the \"bring your own libc\" approach gives a lot of benefits. For example, we randomized the clock time in CI and prepared for Y2038: https://github.com/ClickHouse/musl/pull/29. We removed all non-thread-safe functions from libc and got rid of other libraries that required them. We are preparing to randomize file descriptors that the userspace code sees, so several classes of errors become impossible. We want to audit all usages of getenv. Get rid of all locales: https://github.com/ClickHouse/musl/pull/31. Add hardening with BTI and CFI: https://github.com/ClickHouse/musl/pull/24 https://github.com/ClickHouse/musl/pull/19 https://github.com/ClickHouse/musl/pull/7It is much easier when you have your own libc.",
+          "Included in v5 is the ability to execute binaries embedded in the binary's built-in zip based filesystem so a program that relies on additional utilities being available can be shipped as a single binary without relying on the utilities being in the host environment. I wrote this feature. On Linux, it doesn't even need to extract file(s) to disk as it uses a memfd.",
+          "Cosmopolitan is awesome. I've always wondered if could be extended such that the binaries are also valid .apk and .ipa files that run on Android and iOS. Both .apk and .ipa files are structured as zip files, and Cosmopolitan already supports having its binaries be readable as zip files (redbean does this), so it seems plausible that it could work."
+        ]
+      }
+    },
+    {
+      "id": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T15:57:15+00:00",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "score": 275,
+      "comments": 120,
+      "discussion_url": "https://news.ycombinator.com/item?id=50854831",
+      "extra": {
+        "top_comments": [
+          "— Jeremy Howard's Deep Learning for Coders would be my first choice. It's practical. It's taught in top-down approach which I love.— Simon Prince's Understanding Deep Learning (MIT Press) is what I would read next for the theory. There are free Jupyter notebooks for all chapters.— NYU Deep Learning taught by Yann LeCun and Alfredo Canziani is for going deeper. It's a grad course.All of the above are free. I would not read Chollet in 2026.For reading papers, understanding Math, I would go with ESL, and Deep Learning by Bengio et al.Stanford also has a bunch of good courses like CS231n. Look them up.Andrew Ng remains a really good intro to ML and DL. There are Machine Learning and Deep Learning \"specialization\"s on Coursera.I studied basic Data Science, then ML, then DL, then Vision, and worked mostly in Vision. I studied Physics in undergrad, so I had the Math background.But everything is LLM nowadays. So choose your own path.Everything I suggested is good. Give them a go, and go with what suits your style.One pitfall of Coursera courses are you don't build enough in those. But Andrew Ng is a really good teacher.",
+          "I am a ML researcher so I would start, with something simple likehttps://picogit.com/ml101 (estimation using likelihoods, stochastic gradient descent, autograd for arbitrary nonlinear transformations, how to define input/output for variety of problems...)for more advanced stuff - RL: https://spinningup.openai.com/en/latest/Also a lot of work recently is on making transformers more efficient, I would go through: - KV cache - grouped query attention - interleaving global and sliding window attention - flash attentionfor optimizing accelerator utilization https://jax-ml.github.io/scaling-book/then RLVR and its challenges: - inference is optimized differently than training (memory vs compute bound) and in RL they are both used in a tight loop - tool calls may add delay so your training should be tolerant to some off-policy",
+          "Before jumping off the deep end into what we'd call AI today (LLMs), you should probably have a background in deep learning more generally. \"Deep Learning with Python\" by Francois Chollet is a fantastic overview of neural nets, CNNs, RNNs, LSTMs, gradient boosted trees, etc. It's a good mix between theory and practical applications, though he does use tensorflow which is no longer in vogue, but I don't think that really matters. It was also written in 2022, so it predates the current AI hype cycle, which I think gives you some good context to where the field was before the whole world started watching. It also has some fun predictions that turned out to be hilariously wrong (human-level natural language processing being over a decade away)."
         ]
       }
     }
