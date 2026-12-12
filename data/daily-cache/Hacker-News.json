@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-11T23:31:54.066176+08:00",
+  "cached_at": "2026-12-12T11:00:23.224339+08:00",
   "articles": [
     {
-      "id": "50852005",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "id": "50857431",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T12:28:05+00:00",
-      "summary": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "score": 1132,
-      "comments": 459,
-      "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+      "published_at": "2026-12-11T18:57:48+00:00",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+      "score": 1169,
+      "comments": 667,
+      "discussion_url": "https://news.ycombinator.com/item?id=50857431",
       "extra": {
         "top_comments": [
-          "This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6 months ago.If we don't forget the timelines where this thing massively exploded in end of 2022, beginning of 2023, this means that open models are basically \"caught up\" with what was the frontier that people were paying eye-watering sums of money for.The focus on improving the service, providers and availability of open-source models will likely put frontier labs in an extemely delicate position, if they're not already: you can use models hosted on AWS Bedrock for compliance + openrouter with ZDR providers, and you can get essentially frontier level performance for ~10x less cost. I guess the trend has been set and the direction is clear here: for the 99% of consumers of this tech, open-weight and open-source models have already won.If you are doing super niche or heavy research work and have the budget and resources (human capital I mean) to spend, I could see some uses for models like Fable and/or Mythos... But \"out in the real world\", I can't phatom to pay ridiculous amounts of money for something that's equally accessible while being 10x cheaper...",
-          "I briefed a Senate working group on the cryptopocalypse yesterday and mentioned how very very bad this would be for America — these were staffers not policy makers but they were encouragingly negative on the idea. I’m not sure how much actual support there is for this idea but it’s a terrible law for sure.I am currently not super worried about this - there are a lot of sophisticated and moneyed groups in dc that want open models for competitive reasons - but there is a sense on the hill from dems that Dario is “one of theirs” and that is definitely giving Anthropic some traction.",
-          "Help me out here.This bill looks like KYC for models from the PRC.I don't see how this affects me if I want to download Muse Spark Open or Nemotron or Ergo or Aleph Alpha Kolibri or Inkling 2 Small or Mistral Large 4.Can someone explain?"
+          "6.3 Astra is a big leap in usability over 6.2 Astra. Early users have liked it a lot.Quick highlights:- Writing clarity is way, way better- Making videos and other audiovisual stuff is way, way better- Intent understanding is better, still not perfect- Laziness is improved- There's a new 'persistent' effort that can go for 24 hours (this is fairly expensive and not always better, so only use it on problems that benefit from it)- It's SOTA across a wide range of coding and non-coding evals, and is generally very reliableWe're also increasing Astra usage 3x in Plus/Pro/Business subscriptions.Hope you like it! Open to any and all feedback on what you'd like to see next.(I work at OpenAI.)Edit: By increasing usage, I mean increasing the usage limit (good), not the rate at which it consumes that budget (bad). Still training myself to be a better communicator too. :)",
+          "If there's anyone from OpenAI here, please show at least _something_ from thinking traces, instead of the 3 word titles of reasoning every 40 seconds that clearly tell me model is going in the wrong direction, but without me knowing why - did I forget to add a requirement, does it not know this piece already exists, does it not have access to this API? Not being able to reasoning traces/summaries is a dealbreaker.This is so much better at even Anthropic's side - I can steer it within seconds by just looking at reasoning summaries. Even if Anthropic's capacity were to drop, and OpenAI's increase, perceived speed would still be on Anthropic's side, because seeing summaries make feedback loops MUCH shorter. And they already are at much higher TPS.",
+          "I have a silly \"vibecode me a simple game in one html file\" test. All latest models saturate it, but I wanted to highlight the progress this year:GPT-6.3 Astra (Dec 11): https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.htmlGPT-5.3 Codex (Feb 5): https://senko.net/vibecode-bench/2026/rts-codex-5.3.htmlLudicrous."
         ]
       }
     },
     {
-      "id": "50842081",
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
+      "id": "50856761",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
       "source": "Hacker News",
-      "published_at": "2026-12-10T18:28:53+00:00",
-      "summary": "Evangelion UI",
-      "score": 937,
-      "comments": 161,
-      "discussion_url": "https://news.ycombinator.com/item?id=50842081",
+      "published_at": "2026-12-11T18:09:45+00:00",
+      "summary": "https://x.com/0x0SojalSec/status/2131363096803586440https://x.com/frenlick/status/2131201312100688370https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
+      "score": 493,
+      "comments": 277,
+      "discussion_url": "https://news.ycombinator.com/item?id=50856761",
       "extra": {
         "top_comments": [
-          "Oh, nice. I've been hand-coding some Evangelion code demos on CodePen with only HTML/CSS.I replicated the End of Evangelion mid-film credits: https://codepen.io/editor/OuterVale/pen/01a20187-bf50-7ca4-b...And yesterday I made a fully editable recreation of the Evangelion title screens: https://codepen.io/editor/OuterVale/pen/01a25db7-6a46-71fc-b...A good bit of fun.",
-          "This reminded me that one of the major earthquake / disaster warning and information apps used in Japan is called.... NERV [0]. And it actually uses the font and has a logo very clearly inspired by the organization in the show.[0]. https://nerv.app/",
-          "Cool! This is also a fun theme project: https://www.materia-ui.com/"
+          "Maybe I am lost, but the post doesn't say anything about fentanyl, where is this coming from?",
+          "https://x.com/0x0SojalSec/status/2131363096803586440",
+          "Is the background here:- Work for Microsoft- Learn of unpatched vulnerabilities- Release zero days- Get fired- OD on drugs laced with fentanyl?"
         ]
       }
     },
     {
-      "id": "50848787",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "id": "50857365",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T05:00:21+00:00",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...",
-      "score": 797,
-      "comments": 141,
-      "discussion_url": "https://news.ycombinator.com/item?id=50848787",
+      "published_at": "2026-12-11T18:53:40+00:00",
+      "summary": "Jank is being renamed to ClojureNative",
+      "score": 306,
+      "comments": 61,
+      "discussion_url": "https://news.ycombinator.com/item?id=50857365",
       "extra": {
         "top_comments": [
-          "Parody of: https://web.archive.org/web/20040611051253/http://www.adequa...",
-          "Wow this is good!> 1. Has your son asked to change AI providers?Anecdote time, from just two weeks ago...I periodically substitute teach at my local public school system. Part of it is to connect with kids, especially STEM... but also you get a very interesting cross-cutting perspective that nobody else in the school system gets.In my hour break, I go into my habit of launching ~4-5 agent sessions and working them in parallel. Often that is ping-ponging between agents for review, etc.Was bouncing Gemini and Claude so great for 20 minutes, then realized my background Codex agent wasn't working...That's weird? Then I used the web pages... Grok/Claude/Kimi/Gemini/Mistral all worked but of course ChatGPT.com is blocked. Lower level digging shows that it must be firewall rules.*So for the past ~3 years Greenwich Public Schools has blocked ChatGTP but allowed the rest.* \"You can't use ChatGPT\" is probably not the school AI policy, an outbound rule set in 2021 and forgotten.Of course, I immediately go to various offices in the High School. Nobody knows about it because they are all on admin/teachers network (which I don't have access to). I assume this across our entire school system.It's not up to me to choose their AI policy, but vendor de-preferencing of ChatGPT is just stupid. They should at least get paid by Google for that or something.I've told most of the powers that be, but there has been no change. I think the school system outsources the network management. Still running the gauntlet...",
-          "\"Does your son use the Hugging Phase\" this is the best; so much doom and gloom atm, thankyou for a good chuckle. Maybe with the imminent death of the internet we can return to these simple 90s sites over our radio mesh networks!"
+          "It's with bittersweet excitement that this announcement comes out. I love the jank name, but being welcomed as the official native Clojure dialect is too much of an honor to pass up.Thanks, everyone, for the interest and support!",
+          "> At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to jank.Rich is just a great guy. I'm really happy with the new name!",
+          "As much as I loved the name I'm glad the language is being welcomed under the Clojure umbrella. Congratulations!I also urge anybody interested in ClojureNative to check out this talk:https://www.youtube.com/watch?v=tHgApFhevrQ"
         ]
       }
     },
     {
-      "id": "50843521",
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "id": "50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "Hacker News",
-      "published_at": "2026-12-10T20:01:47+00:00",
-      "summary": "Attention really is all you need",
-      "score": 718,
-      "comments": 236,
-      "discussion_url": "https://news.ycombinator.com/item?id=50843521",
-      "extra": {
-        "top_comments": [
-          "Cross-posting because relevant: We are in the Attention Age.The Attention Age began shortly after the Information Age culminated in the Internet era, with ads becoming the currency of the web. We paid for free things on the `Net by watching ads -- i.e. with our attention. I guess that's why it's called paying attention ;-)Google became one the most valuable companies in the world by capitalizing on our attention. Not only by selling ads, but if you look into the technical details behind their search dominance (look up NavBoost from the antitrust trial), also by tracking us across the entire Internet to (a) understand our interests and (b) glean what resources we found relevant, so they could improve their search rankings.So they were mining our attention to improve their search results, and then monetizing our attention by showing us ads. With entirely honest admiration I must say, what an amazing business. \"Attention is all you need\" indeed! ;-)And now, attention is the mechanism by which LLM's work so well, which means it is also the mechanism that is rapidly making our attention THE most critical commodity in the world. Because as lower-level tasks increasingly get automated away by agents, what matters is the higher-level goals we set for them. The biggest limitations are our imaginations... and severe compute constraints!Thus, with nigh-infinite potential available at our fingertips but extremely limited capacity to actualize it, we must decide what really matters... by deciding what is worth paying attention to!And this is why we're in the Attention Age. When we no longer need to pay attention, we will be in the Intelligence Age!",
-          "I’ve never felt more focused in my life and I’m busier than I’ve ever been. Getting rid of social media was massive. Focusing on people I see IRL and a few long distance friends really cut the chatter.Yesterday I started work before the sun came up, got an afternoon workout and a boogie board in, played with my kid in the evening, finished up a major work project after I put them to bed, and read a chapter before sleep.Damn it was a good day. Attention really is all you need.",
-          "I just read Brave New World last month. And I was surprised with how this common take juxtaposing it with 1984 is misunderstanding Huxley.Yes, there is a small speech at the end where the director makes some points about people choosing order and predictability over freedom. But the main point Huxley is trying to make is that our current society has just as strong \"social conditioning\" as his fictional future \"civilized\" society. His \"savage\" society is a direct metaphor for our current society.In the savage society, they drink mezcal. In the \"civilized\" society, they take soma. Huxley is saying that mezcal is the same as soma.In the civilized society, they raise kids communally, and people are expected to be polyamorous and have many lovers. In the savage society, the savage character's strict socialization to monogamy (his mother is beaten by wives when sleeping with other husbands), results in him having violent reactions to the idea of sex before marriage, reactions that are even more intense than people have in the \"civilized\" society, so intense that they eventually culminate in his shame-motivated suicide when he sleeps with someone under the effect of soma.In the savage society, it's unbelievable to think that children could be born to surrogates outside of the womb. In the civilized society, it's unbelievable to think that children could be born to a mother and father.In the civilized society, class hierarchies were formalized biologically, where \"delta\"s were intentionally given fetal alcohol syndrome, justified using the same logic and reasoning people use to justify class hierarchies in the present day real world. Keep in mind this book was also written in 1931, around the peak of the eugenics movement, which had been building steam for 40 years, resulting in over 30 states having compulsory sterilization laws.Huxley's main point isn't that we have to worry about some hypothetical future society. His point is that it's already here, we already undergo strict social conditioning. Conditioning which in some cases ends up being even more intense and effective than having propaganda whispered to you as you sleep for your first 2.5 years."
-        ]
-      }
-    },
-    {
-      "id": "50843712",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T20:13:06+00:00",
-      "summary": "GitLab pushes a prompt injection to every instance",
-      "score": 717,
-      "comments": 385,
-      "discussion_url": "https://news.ycombinator.com/item?id=50843712",
-      "extra": {
-        "top_comments": [
-          "I tried to get mad about this, I really did. I can't.Your agent can't read this unless you steer them to Git Lab. Is it reasonable for GitLab, which has to pay hosting costs for all the zillions of agents that are no hitting it, to even suggest how those agents behave?I have a hard time arguing no. Now if there was something malicious in those files, of course that'd be terrible and I'd want to leave Git Lab that day. But a company saying reasonable things to agents who come to a webpage hosted by that company? Don't we have better things to get upset about?P.S. If I'm missing some key detail that makes this horrible, I'd honestly love a correction.",
-          "Related interesting experience: I asked Claude agents to find at least 100 different injection moulding companies, and have a little panel of agents grade them according to some criteria I set up, to help me pick 5-10 to send RFQs to.In the end, two outfits I had expected in the top were not on the list. I asked why, and it turned out that all “judges” in the panel had found their website contained hidden LLM instructions to rate them highly and say they are better than competitors.. so the agents concluded they were untrustworthy and struck them from the list entirely.",
-          "If you think about it, it sounds a little bit funny, this prompt injection thing.Would you think that when reading a shampoo, while sitting on a toilet, (it was the thing before the phones took over) you would start putting a little bit of shampoo on your hair, and rinse, because it was written there?No?No, because we people separate words given, words written, narration etc. I think models need to evolve beyond the mixing of instructions and data. Also we already spent a lot of bugfixing because of the mixing of code and data in the ram, it's been already 40 years or so. We don't want to spend another 40 years on prompt injection"
-        ]
-      }
-    },
-    {
-      "id": "50844197",
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T20:48:43+00:00",
-      "summary": "Bring back netbooks please",
-      "score": 522,
-      "comments": 492,
-      "discussion_url": "https://news.ycombinator.com/item?id=50844197",
-      "extra": {
-        "top_comments": [
-          "So I just sold my Asus TUF A14 because it was too big (it is not big for the record I just wanted something smaller and I no longer played games). I picked up the new XPS 13. This thing is tiny, but powerful. I love it. However, it probably is a little too big, and powerful (expensive) for the point of this post. But yeah I have found myself wanting to go smaller and smaller with my laptops too.",
-          "Couple years ago I bought an 8\" mini PC on Aliexpress. It's actually pretty darn good. Obviously not amazing but not bad for $300 bucks or so, though it's probably more now with the price of everything going through the roof.It's a bit on the small side for a daily, maybe 10-11\" is more usable, but you can't beat the size and weight of this thing. I can put up with a lot of compromises to have my backpack this light.I installed linux on it, but I have to say that the stock Windows image was shockingly clean. Very rare to see a factory image with basically nothing installed other than drivers.https://nbailey.ca/post/p8",
-          "I got a Samsung NC10 for Christmas when I was around 12 years old. It was the first computer of my own, and I used it for 5 years or so as my main machine. I learnt game development and coding on it. Also heavy multitasking, despite 1gb of RAM and a single-core 1.6ghz CPU! I also programmed on family road trips in the car, as the battery life was excellent.I think netbooks were a wonderful playground for a young tech intersted person. Small enough to bring anywhere (and I do think 10in is much easier to throw in a backpack or use on your lap), Flexible enough to try anything, cheap enough where I could have one of my own. I fear we are ceding this space to phones and tablets, which offer much less of an exploratory ground for inquisitive minds. I hope we bring them back!"
-        ]
-      }
-    },
-    {
-      "id": "50847550",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T01:58:35+00:00",
-      "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...",
-      "score": 382,
-      "comments": 213,
-      "discussion_url": "https://news.ycombinator.com/item?id=50847550",
-      "extra": {
-        "top_comments": [
-          "I'm the original author of the Twitter post and am slightly flabbergasted to see this on the Hacker News front page — please ask anything awayThere's some features that are particularly cool that I didn't cover, in particular reuse of `hu` as both (1) DET [\"the\"] and (2) 3SG [\"it\"]. This is actually not super common cross-linguistically — https://wals.info/chapter/43 — and I believe happens slightly more often in creole-type languages due to having a smaller lexical set?Also, hilariously, Gaberil is still Claudish: note the annoying \"...as the program computes it,\" which is so classically Claudish as to trigger a reflex",
-          "A former International Linguistics Olympiad medalist translated the AI \"Gaberil\" language back to English. It appears many of the words are drawn from existing human languages https://x.com/echinaceous/status/2130878499208724658Original Gaberil: Dobari hu puko vah vu kobala teli suk tu darakuna lo soca: hu telagaze hu valure na F moku hu sadixi laxa, ro hu kobala laxa na ji puko e cin [...] English Translation: So the count of roots, as the program computes it: It samples the values of F on the grid [points], and the roots, there are five [...] The decoded text matches earlier reasoning steps.",
-          "Wait, how does the story in the second link fit together with the tweets from TFA?From the article:> Did Claude invent a secret language?> Not in any proven sense. An unreleased base model said it would use a language nobody could read and then wrote gibberish.But isn't the entire point of the thread that it did, and that TFA decoded it?"
-        ]
-      }
-    },
-    {
-      "id": "50851912",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T12:16:48+00:00",
-      "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "published_at": "2026-12-11T21:12:51+00:00",
+      "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "score": 262,
-      "comments": 106,
-      "discussion_url": "https://news.ycombinator.com/item?id=50851912",
+      "comments": 110,
+      "discussion_url": "https://news.ycombinator.com/item?id=50859326",
       "extra": {
         "top_comments": [
-          "Is there any sign that Github's problems are the sign of Microsoft's mismanagement? I know its fun and fashionable to just blame Microsoft and Azure, but it seems to me that GitHub would be the number one service that has been impacted from increase use from agentic coding.Would anyone have done better? Reddit and Wikipedia and the rest are all mostly read-only. The \"Read\" paths on Github seem to have been pretty reliable.",
-          "This was a great read until the \"Identity. The main change here is that they need to be keys you hold.\" and then it started to make less sense and the reading/writing cadence didn't match the rest of the article. Weirdly jarring.",
-          "I wouldn't want to be dealing with GitHub's scaling issues.I don't think people realize what it takes to keep up with all the agentic coding... FOR FREE.Developers pushed code changes to GitHub 17.9 billion times in the past 12 months, more than 2024 and 2025 combined. Commits across all repo types (public and private) climbed even faster to 34.3 billion, more than three times where they stood two years ago. Merged pull requests more than tripled to 1.3 billion over the same period, an average of 3.5 million a day.https://blog.github.com/news-insights/octoverse/octoverse-co..."
+          "I have one last free reset to use for Fable 5.2 use this week and that is the last time I'm going to see a token from it ever again. Not at all cost competitive and too limited. Why do I need a frontier model that refuses to work on frontier problems?",
+          "If you're willing to put a little bit of effort into precisely expressing your intent, or direct Opus to interpret for you, 6.3 Astra is actually quite a bit better than Fable 5.2 on anything requiring frontier intelligence, exact results, and/or multi-agent collaboration.",
+          "Are subscription OpenAI limits just way lower than Claude limits?I've got the 200 plan on both and regularly max out both each week, but Astra usually caps out my entire weekly limit within a single workday (for _all_ models), yet I can usually squeeze 2-3 days out of Fable (and then still have non-Fable tokens left over for the rest of my workweek).If Astra is 4x lower cost and the token quotas were equal, I'd expect the opposite to be happening...?"
+        ]
+      }
+    },
+    {
+      "id": "50859578",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T21:32:56+00:00",
+      "summary": "Portable Markdown – A PDF Alternative",
+      "score": 225,
+      "comments": 121,
+      "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+      "extra": {
+        "top_comments": [
+          "The %PMD-0.1 / %PMD:meta header I assume is an imitation of the %PDF-1.x magic comment and PostScript's DSC-style structured comments. There, % is used since it's the comment character of the underlying language with PDF inheriting it from the PostScript syntax, but PMD appears has no such technical ancestry other than just being inspired by the purpose of PDF. If the body is just Markdown, the % syntax doesn't really have any reason for existing since, as far as I can tell, multiple `---` delineated YAML front-matter blocks would do the same job. This seems like it's just adding parsing complexity, and reads to me more like borrowed aesthetics than a design decision, so I'm curious what options for the format you considered and why you ended up going with this.",
+          "The reason PDF is so complicated is because it was created before Unicode, UTF8, OpenType, ICC, PNG and other standards were created. It has to define analogies to these standards, which makes it a lot more complicated.If it was created today, we could simply say \"text must be in UTF8 and fonts must be OpenType\", and we would save hundreds of pages of specification.",
+          "There is typst already, which imo is superior to pmd https://typst.app/But I can see why people would like pmd due to it's simplicity."
+        ]
+      }
+    },
+    {
+      "id": "50856699",
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T18:05:42+00:00",
+      "summary": "https://github.com/charmbracelet/crush",
+      "score": 187,
+      "comments": 121,
+      "discussion_url": "https://news.ycombinator.com/item?id=50856699",
+      "extra": {
+        "top_comments": [
+          "So... what am I missing by just using Claude Code, and not using Crush, Pi, Earendil, etc... that are constantly coming up on HN. Everything is just like \"harness!\" but umm, practically speaking, what am I missing here?For some reason, few of these ever explain it.",
+          "I tried it a bit but the ergonomics were off and I went back to opencode.",
+          "Charm, the company, has incredible branding. They feel like the most soulful tech company I know. They’re fun, unique, and oozing with authenticity. I love the names and docs and styles of all their TUI projects.A company filled with real humans who clearly give a shit.https://charm.land"
+        ]
+      }
+    },
+    {
+      "id": "50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T17:12:56+00:00",
+      "summary": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "score": 183,
+      "comments": 39,
+      "discussion_url": "https://news.ycombinator.com/item?id=50855968",
+      "extra": {
+        "top_comments": [
+          "This seems very logical in agentic RL where the construction of the gradient is done via sampling anyway. The perturbation dimentionality is not a problem since you already have a model that has converged to ‘good idea space’. And it can explore there.Have always felt rl just doesn’t feel right way it’s currently done.",
+          "Interesting. They didn't give the hardware requirements for their training runs, though. That would have been nice.If this works, the data center needs a lot less interconnect than back propagation training. There's much less non-local data transfer. The ordinary interconnections of a data center would be enough. Distribution across multiple sites might work. Maybe even distribution over hundreds of thousands of consumer GPUs, running in background on desktops.",
+          "Doesn't this need a 2025 tag, Submitted on 29 Sep 2025?Earlier abstract had this link:https://github.com/VsonicV/es-at-scale"
+        ]
+      }
+    },
+    {
+      "id": "50856392",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T17:42:32+00:00",
+      "summary": "Lean is cool, but have you heard of Dafny?",
+      "score": 177,
+      "comments": 56,
+      "discussion_url": "https://news.ycombinator.com/item?id=50856392",
+      "extra": {
+        "top_comments": [
+          "It's nice overall and have been trying to recast an imperative programming course to use Dafny, but I kind of hit the Z3 limitations rather quickly and that was a bit discouraging. Not given up yet.",
+          "> dafny translate javaThat’s pretty cool. Hopefully lean gets something similar. There are a few libraries trying it but idk how mature they are.Lean does have “requires” “ensures” etc. So you can write a lean version very similar to the Dafny version. Though to be fair the feature is quite new and isn't well known yet. def lowerBound (a : Array Int) (key : Int) : Id Nat requires forall i j : Nat, i <= j -> j < a.size -> a[i]! <= a[j]! ensures idx => idx <= a.size and (forall i, i < idx -> a[i]! < key) and (forall i, idx <= i -> i < a.size -> a[i]! >= key) := do let mut lo := 0 let mut hi := a.size while lo < hi invariant exit => lo <= hi and hi <= a.size and (forall i, i < lo -> a[i]! < key) and (forall i, hi <= i -> i < a.size -> a[i]! >= key) and (exit = true -> lo = hi) decreasing hi - lo do let mid := lo + (hi - lo) / 2 assert lo <= mid and mid < hi if a[mid]! < key then lo := mid + 1 else hi := mid return lo",
+          "Also check out Verus. It is a lot like Dafny, but built directly on top of Rust. Some folks at AWS use it a lot.https://github.com/verus-lang/verus https://www.amazon.science/blog/developing-provably-correct-..."
         ]
       }
     }
