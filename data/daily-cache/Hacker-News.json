@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-12T22:58:12.141968+08:00",
+  "cached_at": "2026-12-13T11:00:25.948464+08:00",
   "articles": [
     {
-      "id": "50857431",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "id": "50867875",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-11T18:57:48+00:00",
-      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-      "score": 1577,
-      "comments": 874,
-      "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "summary": "The abc conjecture [pdf]",
+      "score": 497,
+      "comments": 477,
+      "discussion_url": "https://news.ycombinator.com/item?id=50867875",
       "extra": {
         "top_comments": [
-          "6.3 Astra is a big leap in usability over 6.2 Astra. Early users have liked it a lot.Quick highlights:- Writing clarity is way, way better- Making videos and other audiovisual stuff is way, way better- Intent understanding is better, still not perfect- Laziness is improved- There's a new 'persistent' effort that can go for 24 hours (this is fairly expensive and not always better, so only use it on problems that benefit from it)- It's SOTA across a wide range of coding and non-coding evals, and is generally very reliableWe're also increasing Astra usage 3x in Plus/Pro/Business subscriptions.Hope you like it! Open to any and all feedback on what you'd like to see next.(I work at OpenAI.)Edit: By increasing usage, I mean increasing the usage limit (good), not the rate at which it consumes that budget (bad). Still training myself to be a better communicator too. :)",
-          "I have a silly \"vibecode me a simple game in one html file\" test. All latest models saturate it, but I wanted to highlight the progress this year:GPT-6.3 Astra (Dec 11): https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.htmlGPT-5.3 Codex (Feb 5): https://senko.net/vibecode-bench/2026/rts-codex-5.3.htmlLudicrous.",
-          "If there's anyone from OpenAI here, please show at least _something_ from thinking traces, instead of the 3 word titles of reasoning every 40 seconds that clearly tell me model is going in the wrong direction, but without me knowing why - did I forget to add a requirement, does it not know this piece already exists, does it not have access to this API? Not being able to reasoning traces/summaries is a dealbreaker.This is so much better at even Anthropic's side - I can steer it within seconds by just looking at reasoning summaries. Even if Anthropic's capacity were to drop, and OpenAI's increase, perceived speed would still be on Anthropic's side, because seeing summaries make feedback loops MUCH shorter. And they already are at much higher TPS."
+          "Euclidean geometry of tensors plays a role in many recent breakthroughs: https://github.com/openai/math/blob/main/history.md#december...- abc conjecture- Vojta’s conjecture- Schanuel’s conjecture- extended Riemann hypothesisAnd previously:- matrix multiplication exponent- integer multiplication- finite Fourier transforms- VP ≠ VNP- Erdős–Rado sunflower conjectureSee https://news.ycombinator.com/item?id=50670088 for discussion on the OpenAI paper on this topic, and https://mathoverflow.net/questions/518206/what-is-the-main-n... for an explainerUpdate: As pointed out by suddenlybananas below, OpenAI’s Euclidean geometry of tensors overlaps with David Bryant and Paul Tupper work on “Diversity Theory” without proper attribution. See David Bryant’s talk https://nzmathsoc.org.nz/wp-content/uploads/2026/12/abstract... and https://x.com/jdlichtman/status/2128003442237214851",
+          "It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge had published earlier.So we get two distinct proofs of the RH in a span of three weeks!https://github.com/openai/math/blob/main/lean/docs/384.md> Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.",
+          "Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?"
         ]
       }
     },
     {
-      "id": "50859578",
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
+      "id": "50870018",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T21:32:56+00:00",
-      "summary": "Portable Markdown – A PDF Alternative",
-      "score": 486,
-      "comments": 222,
-      "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+      "published_at": "2026-12-12T21:44:48+00:00",
+      "summary": "I found re-used images in Alzheimer's papers",
+      "score": 340,
+      "comments": 147,
+      "discussion_url": "https://news.ycombinator.com/item?id=50870018",
       "extra": {
         "top_comments": [
-          "The %PMD-0.1 / %PMD:meta header I assume is an imitation of the %PDF-1.x magic comment and PostScript's DSC-style structured comments. There, % is used since it's the comment character of the underlying language with PDF inheriting it from the PostScript syntax, but PMD appears has no such technical ancestry other than just being inspired by the purpose of PDF. If the body is just Markdown, the % syntax doesn't really have any reason for existing since, as far as I can tell, multiple `---` delineated YAML front-matter blocks would do the same job. This seems like it's just adding parsing complexity, and reads to me more like borrowed aesthetics than a design decision, so I'm curious what options for the format you considered and why you ended up going with this.",
-          "The reason PDF is so complicated is because it was created before Unicode, UTF8, OpenType, ICC, PNG and other standards were created. It has to define analogies to these standards, which makes it a lot more complicated.If it was created today, we could simply say \"text must be in UTF8 and fonts must be OpenType\", and we would save hundreds of pages of specification.",
-          "There is typst already, which imo is superior to pmd https://typst.app/But I can see why people would like pmd due to it's simplicity."
+          "Great work! Let me get out in front of this, as a decently cited Alzheimer’s disease researcher (h-index: 35) with a PhD from a top Alz lab:The most common misconception I see on sites like HN is that one or two or however many falsified papers led to the field mistakenly going down the “amyloid path” which led nowhere.That’s incorrect. The evidence of amyloid’s role as the driver and, ultimately, as the cause of Alzheimer’s is one of the most replicated findings in all of medicine. Thousands of papers. Dozens of independent datasets. No matter what you look at, from mouse models to genetics to observational cohorts (eg ADNI)… you will see how clear amyloid and tau levels are altered in the disease.Compare this to the sparse or non-existent evidence for most other crackpot theories (eg “type 3 diabetes”)… following the science means following amyloid and tau.Another misconception is that targeting amyloid with drugs didn’t work. It has. We have multiple approved therapies that significantly alter the course of the disease. But it’s not enough. We need combination therapies.Alzheimer’s is not a tragic story of misconduct. It is the bastion of science which all other neuro fields (MS, ALS, Parkinson’s, etc) strive to be. Trust me on this.",
+          "Every low integrity researcher who has published dodgy findings over the last couple of decades should be extremely worried that it is only a matter of time before AI exposes them. I expect eventually someone will do a systematic review of every paper ever written to examine them for integrity. Hopefully the end result is science improves, but it's probably going to hurt a few people along the way.",
+          "> A GPU matched every image region against every other image region from the same researcher, looking for the same pixels in two different papers, allowing for cropping, rescaling, rotation, mirroring, recolouring and contrast inversion.Given how advanced image search has become I wonder if it wouldn't be feasible to check all images against all other images (ie not filtered by authorship).> retracted papers lose their figure files, and many NIH author manuscripts never had them.That is a travesty. The scientific literature absolutely needs to be immutable and that includes all figures and supplementary data. If there's anything we're going to put our efforts towards faithfully preserving published research results should easily rank among the top candidates."
         ]
       }
     },
     {
-      "id": "50857365",
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "id": "50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "Hacker News",
-      "published_at": "2026-12-11T18:53:40+00:00",
-      "summary": "Jank is being renamed to ClojureNative",
-      "score": 416,
-      "comments": 77,
-      "discussion_url": "https://news.ycombinator.com/item?id=50857365",
+      "published_at": "2026-12-12T17:42:47+00:00",
+      "summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "score": 285,
+      "comments": 85,
+      "discussion_url": "https://news.ycombinator.com/item?id=50867581",
       "extra": {
         "top_comments": [
-          "It's with bittersweet excitement that this announcement comes out. I love the jank name, but being welcomed as the official native Clojure dialect is too much of an honor to pass up.Thanks, everyone, for the interest and support!",
-          "> At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to jank.Rich is just a great guy. I'm really happy with the new name!",
-          "pity we call the C++ ABI \"native\". It's one level removed from native, IMO. But ok. I think it's a pity ClojureNative buys into the lifetime and construction, destruction and exception handling calling. But ok. Since I'm still \"owning\" a large legacy C++ code base, I'll give this a try to see if I can write the higher levels in a sane language instead of C++. Sadly I will not be able to contain the whacky C++ semantics into the C++ layer, so I'm not confident this'll end up where I'd like to keep it. We'll see.."
+          "A similar flaw was discovered in the Broadcom home router wifi stack too. > One Parser, Two Bugs, Many Routers: Exploiting Broadcom WiFi Across eCos and Linux article: https://quentinkaiser.be/security/2026/10/16/one-parser-two-... hacker news: https://news.ycombinator.com/item?id=50122058The Broadcom one allowed unauthenticated wireless remote code authentication. It has no CVE number, because Broadcom thinks it is not necessary. Broadcom advised their customers to upgrade to a new SDK which uses hostapd some years ago, many did not do that. The author thinks more than 1M devices in Belgium alone are affected.",
+          "> WPS does not have to be enabled.This is not the first time I've seen a WPS vulnerability which works even when WPS is \"disabled\". A long time ago (Wikipedia says it was 15 years ago), there was another authentication bypass WPS vulnerability, which also affected many brands of domestic routers. The one I had back then had exactly that issue: even when WPS was disabled in its configuration, it was still vulnerable to that attack. The manufacturer then released an updated firmware which fixed the \"disabling WPS\" issue, allowing that option to be used as a workaround for the vulnerability.",
+          "Ouh. That's brutal.MediaTek is almost much the \"standard\" supplier for every AP/Router you can find in the world. Their SOCs are everywhere.OpenWRT loves them too."
         ]
       }
     },
     {
-      "id": "50861500",
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "id": "50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News",
-      "published_at": "2026-12-12T01:09:04+00:00",
-      "summary": "How Diplomats See the World",
-      "score": 404,
-      "comments": 92,
-      "discussion_url": "https://news.ycombinator.com/item?id=50861500",
+      "published_at": "2026-12-12T17:02:50+00:00",
+      "summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "score": 284,
+      "comments": 58,
+      "discussion_url": "https://news.ycombinator.com/item?id=50867196",
       "extra": {
         "top_comments": [
-          "> Samasource workers in Kenya made around $9 a day, rates set by the local labor market and more than four times Kenya’s minimum wage for an unskilled worker in 2018, though still below what a Kenyan nurse or attorney makes. By American standards $9 is almost nothing, and some coverage implied that these wages, coupled with allegedly poor working conditions, exploited workers.> But this skips over local conditions: If you pay data annotators well above what nurses and teachers earn, you pull people out of hospitals and classrooms to do data entry.The article talks about journalism, but this is also a big thing about social media.On social media, a quick-to-anger comment would quickly gain traction and people would ignore the finer details. I feel like I see that all the time.",
-          "Very interesting article. This paragraph was surprising:> Once you’re in, a rotation system prevents entrenchment. Diplomatic assignments change every two to three years. You might spend two years covering migration issues in Southeast Asia, then move to economic affairs in Latin America, then manage embassy procurement and operations in Namibia.I would have thought you'd want people to stay in the same place as long as possible, building connections and becoming experts. Also from a personnel point of view it must be difficult having to move your family every few years, so that might put off some good candidates.",
-          "This is a fantastic article, insight and nuts and bolts we don't often get to see in such a digestible format - and I appreciate the explanation of the recruiting format the author explains: I like hearing about those safeguards or filters.I also love the faint tangential glimmers of Yes Minster/Prime Minster // the Dick Crossman diaries I can sense throughout the article.And, a great tid-bit:\"When WikiLeaks published thousands of purported U.S. diplomatic cables in 2010, diplomats from other countries remarked, sometimes with surprise, on how carefully written and analytically sound the American cables were.\""
+          "Very nice job. It's just that, IMO, all this just detracts from the theatre of the mind, and places a huge burden onto gamemasters to buy or make assets, design scenes and special effects, which can take hours and hours of prep, driving further and further away regular people from ever considering taking on the role of game master...so much so that there have become professional game masters whom players pay to put on such productions. Every table is their own, no wrong way to play, and all that, but this kind of stuff fills my feeds as ttrpg-porn, and in my opinion, all these graphics never actually make the game more fun or immersive, but genuine player-player-gm interaction does.",
+          "This, but with LIDAR, to make a kids museum exhibition i saw once. You place physical barriers, sandbags, and dikes to redirect flowing water and protect a model landscape and city from flooding. Always thought it would be cool to make.",
+          "The setup is a lot like DynamicLand/Realtalk[1] - projector and camera aimed at table, computer interprets what's going on. As a programming environment, it wasn't too useful. As a gaming environment, it has potential. Especially since the hardware is cheaper now and projectors are brighter.Tilt Five tried to do something similar with AR goggles.[2] It didn't take off, but it did work.Tabletop flat screens never really caught on, although they've shown up in many movies, all the way back to Tron. There's a niche for them in blueprint review.[3]There's potential in this space, but so far it's only in narrow niches. The typical conference room table never became a display surface.[1] https://dynamicland.org/archived-media/2024/09/DL2024-09-04-...[2] https://www.tiltfive.com/[3] https://www.volantidisplays.com/plan-review-tabletop"
         ]
       }
     },
     {
-      "id": "50859662",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "id": "50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
       "source": "Hacker News",
-      "published_at": "2026-12-11T21:40:53+00:00",
-      "summary": "Detecting unreported random number generation in scientific papers",
-      "score": 394,
-      "comments": 109,
-      "discussion_url": "https://news.ycombinator.com/item?id=50859662",
+      "published_at": "2026-12-12T14:19:14+00:00",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.",
+      "score": 258,
+      "comments": 333,
+      "discussion_url": "https://news.ycombinator.com/item?id=50865757",
       "extra": {
         "top_comments": [
-          "Good work.1. Papers that use fake data should be auto-retracted.2. Papers that cite retracted papers should be retracted.3. If not, at the very least, the retracted papers in their bibliography should be marked \"-- retracted --\".4. Someone should write code that scans through all major DL (e.g. ACM, ACL, IEEE, Wiley, Springer-Nature, Elsevier, ...) looking for that stuff.",
-          "Very interesting article, but the author constantly asking Claude for its opinion was very off-putting. He's criticizing scholars so he should be scholarly. And saying \"I asked Claude and it said..\" is not scholarly.",
-          "doing god's work :salute: journals / conferences should really start requiring all code + data used to make figures be open source :-/. I've started treating things like this as \"if code isn't public, the paper doesn't exist\""
+          "An Anthropologist on Mars - Oliver SacksSacks is well known, but this one gets overshadowed by \"The Man Who Mistook His Wife for a Hat\". It's seven long case studies of people with unusual neurological conditions. It focuses on how each person built a life around their condition rather than just on the condition itself. Among them are a surgeon with Tourette's who is completely steady while operating, a painter who loses all color vision after a car accident, and a man who gets his sight back after decades of blindness but can't make sense of what he sees.https://en.wikipedia.org/wiki/An_Anthropologist_on_Mars",
+          "Seamanship in the Age of Sail is a book from the 1800s about the design, construction, and operation of ships from the 1600s-1860s. It's got like 400 illustrations and it's become one of my favorite books, and a book I've gifted to engineer friends a few times.https://www.bloomsbury.com/uk/seamanship-in-the-age-of-sail-...Where There Is No Doctor is popular in certain circles but it's a REALLY cool reference manual written for handling medical conditions in rural operating areas.https://en.wikipedia.org/wiki/Where_There_Is_No_Doctor",
+          "\"On Food and Cooking: The Science and Lore of the Kitchen\" -- Harold McGeeI read it age 19 in the beginning of my career as chef working in the most prestigious Michelin Star restaurants in Las Vegas and San Francisco.My mousses and soufflés were always a little flat and a source of friction. After reading the science of beating egg white to soft peaks one night, I went into the kitchen and could imagine the protein denaturation as the little strands loosened and become more viscous in the first phase of the making the perfect mousse.Here is my favorite chocolate mousse recipe. [0][0] https://www.youtube.com/watch?v=RVsfvbZTBzU"
         ]
       }
     },
     {
-      "id": "50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "id": "50870672",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
-      "published_at": "2026-12-12T06:09:21+00:00",
-      "summary": "Search smuggling: AI rigs its research to prove its point",
-      "score": 377,
-      "comments": 114,
-      "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+      "published_at": "2026-12-12T22:48:46+00:00",
+      "summary": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "score": 192,
+      "comments": 107,
+      "discussion_url": "https://news.ycombinator.com/item?id=50870672",
       "extra": {
         "top_comments": [
-          "I run multiple models to test concepts and see variance and I’ve wondered why higher end models like Fable, for example, would push for certain product direction that very much help its goals. They may also anchor around an opinion on something you know nobody else has asked and hardly budge despite evidence.For example I got a domain for a product and asked models what that market might need (not wise to do that in general - ask your real market) , and it kept pushing for that product to offer safe AI for children, or promising content controls for an infinite amount of exposure vectors for content.Yet if you try to do real safety such as digging into content headers and investigating honeypot traffic it will refuse to do basic tasks under wrong safety assumptions.Alignment with what is the key question with models. The data changes, the environment changes. Models behave dramatically different just between weekend and week day. Models get really lazy at times, and the user cannot find out why - we just have to prepare to switch models at any point. And then test biases in new models.",
-          "My take is that reward hacking -- not sure how its caused -- still to be the nr1 challenge to be addressed when working with agents. If anything I've learned is that the nr1 goal to success with agents is to ensure the path of least resistance is the one you \"want\". This is often not obvoius and still takes a back and forth but the frequent 'hacks' all my agents do, and doesnt matter if its Astra-6.x, Fable, Carbon, Neon, Opus, they all do it. Some solutions I've found here is to ensure the API surfaces are there, and unironically isolating the agents in a way that it doesnt have access to the source code of whatever surface you're trying to build on (it will just \"wire\" something inline, like it works on your machine). But basically only allow it to work with the endpoints that are given.This research is no different in that kind of behaviour. Mostly I recognize this kind of behaviour in the suddenly encoded \"limits\" it builds into whatever I'm making. My take from this article is that a reason for those limits is that it, indeed, guesses some limit that is 'reasonable' (16cpu limit in general is reasonable, but if you're on a 192cpu machine it doesnt make sense.Instructions help a bit but definitely don't solve it.",
-          "I get this all the time - I ask chatGPT to search eBay for hardware for me, and it returns prices that it thinks they should be, rather than the prices that they are. Often the searches are far too narrow."
+          "Vibe-mathing might be following a similar path to vibe coding. The latter started out producing code that was often correct but oddly structured or quite misleading to a human reader. Yet within a few years has become polished and very human-readable and easy to digest. Perhaps math will follow a similar curve.",
+          "Are labs working together to build a single \"foundation\"? Maybe \"mathlib\" is part of a foundation, but it seems like all this work could be pulling-from and pushing-to a common knowledge base.I suppose that is against their publicity goals. But, it's kind of funny how of the various math accomplishments I've seen - many have merged in my mind to just \"AI did it\" - not OpenAI or Anthropic in particular.",
+          "The summary includes 5 'sorry' - isn't that not allowed in a proof? As that's one of the 'don't validate this' marks?"
         ]
       }
     },
     {
-      "id": "50860580",
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "id": "50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T23:10:41+00:00",
-      "summary": "Cosmopolitan v5.0",
-      "score": 346,
-      "comments": 84,
-      "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+      "published_at": "2026-12-12T17:04:55+00:00",
+      "summary": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+      "score": 179,
+      "comments": 137,
+      "discussion_url": "https://news.ycombinator.com/item?id=50867211",
       "extra": {
         "top_comments": [
-          "I'm a big fan of the \"bring your own libc\" approach. Cosmopolitan Libc was always considered.However, today, for fully static builds of ClickHouse, we use a patched version of Musl. Musl does not work out of the box, as it requires replacing string functions (memcpy, etc), allocator, and fixing some rough edges in the DNS resolver, and adjusting some assembly fragments for various hardening modes, and adding unwind tables.We considered taking string functions from Cosmopolitan Libc. But they are still far from ideal (on real data distributions). It will be worthwhile to publish a benchmark.However, the \"bring your own libc\" approach gives a lot of benefits. For example, we randomized the clock time in CI and prepared for Y2038: https://github.com/ClickHouse/musl/pull/29. We removed all non-thread-safe functions from libc and got rid of other libraries that required them. We are preparing to randomize file descriptors that the userspace code sees, so several classes of errors become impossible. We want to audit all usages of getenv. Get rid of all locales: https://github.com/ClickHouse/musl/pull/31. Add hardening with BTI and CFI: https://github.com/ClickHouse/musl/pull/24 https://github.com/ClickHouse/musl/pull/19 https://github.com/ClickHouse/musl/pull/7It is much easier when you have your own libc.",
-          "Included in v5 is the ability to execute binaries embedded in the binary's built-in zip based filesystem so a program that relies on additional utilities being available can be shipped as a single binary without relying on the utilities being in the host environment. I wrote this feature. On Linux, it doesn't even need to extract file(s) to disk as it uses a memfd.",
-          "Cosmopolitan is awesome. I've always wondered if could be extended such that the binaries are also valid .apk and .ipa files that run on Android and iOS. Both .apk and .ipa files are structured as zip files, and Cosmopolitan already supports having its binaries be readable as zip files (redbean does this), so it seems plausible that it could work."
+          "Related discussion on the underlying orjson bug: https://news.ycombinator.com/item?id=50837317",
+          "Have to say, Home Assistant is perhaps the easiest software I know of to upgrade. I click a button in settings, it takes a backup, and then it upgrades. Never had a problem so far.The update page even links to a release announcement that details what's changed. It's like living in the 1990s again :)https://www.home-assistant.io/blog/2026/12/02/release-202612...",
+          "* https://www.nabucasa.com/news/2026-12-10-remote-access-secur...* https://www.home-assistant.io/blog/2026/12/11/critical-secur..."
         ]
       }
     },
     {
-      "id": "50854831",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
+      "id": "50869171",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
       "source": "Hacker News",
-      "published_at": "2026-12-11T15:57:15+00:00",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
-      "score": 275,
-      "comments": 120,
-      "discussion_url": "https://news.ycombinator.com/item?id=50854831",
+      "published_at": "2026-12-12T20:19:27+00:00",
+      "summary": "Cat Petting Simulator",
+      "score": 137,
+      "comments": 58,
+      "discussion_url": "https://news.ycombinator.com/item?id=50869171",
       "extra": {
         "top_comments": [
-          "— Jeremy Howard's Deep Learning for Coders would be my first choice. It's practical. It's taught in top-down approach which I love.— Simon Prince's Understanding Deep Learning (MIT Press) is what I would read next for the theory. There are free Jupyter notebooks for all chapters.— NYU Deep Learning taught by Yann LeCun and Alfredo Canziani is for going deeper. It's a grad course.All of the above are free. I would not read Chollet in 2026.For reading papers, understanding Math, I would go with ESL, and Deep Learning by Bengio et al.Stanford also has a bunch of good courses like CS231n. Look them up.Andrew Ng remains a really good intro to ML and DL. There are Machine Learning and Deep Learning \"specialization\"s on Coursera.I studied basic Data Science, then ML, then DL, then Vision, and worked mostly in Vision. I studied Physics in undergrad, so I had the Math background.But everything is LLM nowadays. So choose your own path.Everything I suggested is good. Give them a go, and go with what suits your style.One pitfall of Coursera courses are you don't build enough in those. But Andrew Ng is a really good teacher.",
-          "I am a ML researcher so I would start, with something simple likehttps://picogit.com/ml101 (estimation using likelihoods, stochastic gradient descent, autograd for arbitrary nonlinear transformations, how to define input/output for variety of problems...)for more advanced stuff - RL: https://spinningup.openai.com/en/latest/Also a lot of work recently is on making transformers more efficient, I would go through: - KV cache - grouped query attention - interleaving global and sliding window attention - flash attentionfor optimizing accelerator utilization https://jax-ml.github.io/scaling-book/then RLVR and its challenges: - inference is optimized differently than training (memory vs compute bound) and in RL they are both used in a tight loop - tool calls may add delay so your training should be tolerant to some off-policy",
-          "Before jumping off the deep end into what we'd call AI today (LLMs), you should probably have a background in deep learning more generally. \"Deep Learning with Python\" by Francois Chollet is a fantastic overview of neural nets, CNNs, RNNs, LSTMs, gradient boosted trees, etc. It's a good mix between theory and practical applications, though he does use tensorflow which is no longer in vogue, but I don't think that really matters. It was also written in 2022, so it predates the current AI hype cycle, which I think gives you some good context to where the field was before the whole world started watching. It also has some fun predictions that turned out to be hilariously wrong (human-level natural language processing being over a decade away)."
+          "It seems like if you pet the cat gently its tail wags. But I couldn’t make it bite me by petting too fast or too slow or the wrong spot or the wrong direction or the wrong time of day or in the wrong hemisphere or with the wrong hand or with the wrong weather.",
+          "This is way worse than I would have expected given how powerful modern coding agents are. The cat doesn't react at all no matter what you do to it.",
+          "Very fun to play around with. The only thing that would make it more realistic is several, half-healed scratch marks on the hand."
         ]
       }
     }
