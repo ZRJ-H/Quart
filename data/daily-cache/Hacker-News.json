@@ -1,24 +1,6 @@
 {
-  "cached_at": "2026-12-13T11:00:25.948464+08:00",
+  "cached_at": "2026-12-13T21:42:41.377893+08:00",
   "articles": [
-    {
-      "id": "50867875",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T18:11:14+00:00",
-      "summary": "The abc conjecture [pdf]",
-      "score": 497,
-      "comments": 477,
-      "discussion_url": "https://news.ycombinator.com/item?id=50867875",
-      "extra": {
-        "top_comments": [
-          "Euclidean geometry of tensors plays a role in many recent breakthroughs: https://github.com/openai/math/blob/main/history.md#december...- abc conjecture- Vojta’s conjecture- Schanuel’s conjecture- extended Riemann hypothesisAnd previously:- matrix multiplication exponent- integer multiplication- finite Fourier transforms- VP ≠ VNP- Erdős–Rado sunflower conjectureSee https://news.ycombinator.com/item?id=50670088 for discussion on the OpenAI paper on this topic, and https://mathoverflow.net/questions/518206/what-is-the-main-n... for an explainerUpdate: As pointed out by suddenlybananas below, OpenAI’s Euclidean geometry of tensors overlaps with David Bryant and Paul Tupper work on “Diversity Theory” without proper attribution. See David Bryant’s talk https://nzmathsoc.org.nz/wp-content/uploads/2026/12/abstract... and https://x.com/jdlichtman/status/2128003442237214851",
-          "It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge had published earlier.So we get two distinct proofs of the RH in a span of three weeks!https://github.com/openai/math/blob/main/lean/docs/384.md> Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.",
-          "Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?"
-        ]
-      }
-    },
     {
       "id": "50870018",
       "title": "I found re-used images in Alzheimer's papers",
@@ -26,104 +8,50 @@
       "source": "Hacker News",
       "published_at": "2026-12-12T21:44:48+00:00",
       "summary": "I found re-used images in Alzheimer's papers",
-      "score": 340,
-      "comments": 147,
+      "score": 587,
+      "comments": 268,
       "discussion_url": "https://news.ycombinator.com/item?id=50870018",
       "extra": {
         "top_comments": [
-          "Great work! Let me get out in front of this, as a decently cited Alzheimer’s disease researcher (h-index: 35) with a PhD from a top Alz lab:The most common misconception I see on sites like HN is that one or two or however many falsified papers led to the field mistakenly going down the “amyloid path” which led nowhere.That’s incorrect. The evidence of amyloid’s role as the driver and, ultimately, as the cause of Alzheimer’s is one of the most replicated findings in all of medicine. Thousands of papers. Dozens of independent datasets. No matter what you look at, from mouse models to genetics to observational cohorts (eg ADNI)… you will see how clear amyloid and tau levels are altered in the disease.Compare this to the sparse or non-existent evidence for most other crackpot theories (eg “type 3 diabetes”)… following the science means following amyloid and tau.Another misconception is that targeting amyloid with drugs didn’t work. It has. We have multiple approved therapies that significantly alter the course of the disease. But it’s not enough. We need combination therapies.Alzheimer’s is not a tragic story of misconduct. It is the bastion of science which all other neuro fields (MS, ALS, Parkinson’s, etc) strive to be. Trust me on this.",
-          "Every low integrity researcher who has published dodgy findings over the last couple of decades should be extremely worried that it is only a matter of time before AI exposes them. I expect eventually someone will do a systematic review of every paper ever written to examine them for integrity. Hopefully the end result is science improves, but it's probably going to hurt a few people along the way.",
-          "> A GPU matched every image region against every other image region from the same researcher, looking for the same pixels in two different papers, allowing for cropping, rescaling, rotation, mirroring, recolouring and contrast inversion.Given how advanced image search has become I wonder if it wouldn't be feasible to check all images against all other images (ie not filtered by authorship).> retracted papers lose their figure files, and many NIH author manuscripts never had them.That is a travesty. The scientific literature absolutely needs to be immutable and that includes all figures and supplementary data. If there's anything we're going to put our efforts towards faithfully preserving published research results should easily rank among the top candidates."
+          "The author reports that fraud was detected in 0.1% of the literature examined. Obviously this will be an undercount as 1) not all fraud will involve image duplication, and 2) only the most prominent researchers were selected for investigation. However it is not a \"catastrophic\" level of fraud; the most egregious cases such as Masliah are rare.As a researcher in this field, I am also unsurprised that experiments conducted on amyloid are the most commonly associated with fraud. The amyloid as etiological agent hypothesis remains popular even though straightforward direct tests of the hypothesis have failed in mice, e.g. expressing amyloidogenic mutant APP in mice does not cause neuronal death despite increased Abeta production. It has also performed poorly in clinical trials, e.g. lecanemab. Yet it is the cornerstone of the approach undertaken by many labs, and there will strong pressure to \"refine\" experimental outcomes...",
+          "> A GPU matched every image region against every other image region from the same researcher, looking for the same pixels in two different papers, allowing for cropping, rescaling, rotation, mirroring, recolouring and contrast inversion.Given how advanced image search has become I wonder if it wouldn't be feasible to check all images against all other images (ie not filtered by authorship).> retracted papers lose their figure files, and many NIH author manuscripts never had them.That is a travesty. The scientific literature absolutely needs to be immutable and that includes all figures and supplementary data. If there's anything we're going to put our efforts towards faithfully preserving published research results should easily rank among the top candidates.",
+          "Casey Handmer is a very good writer, so I'm sad to see him relying on AI to write this. It's useful and valuable work but reading it is a slog once it hits you."
         ]
       }
     },
     {
-      "id": "50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "id": "50867875",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-12T17:42:47+00:00",
-      "summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "score": 285,
-      "comments": 85,
-      "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "summary": "The abc conjecture [pdf]",
+      "score": 580,
+      "comments": 537,
+      "discussion_url": "https://news.ycombinator.com/item?id=50867875",
       "extra": {
         "top_comments": [
-          "A similar flaw was discovered in the Broadcom home router wifi stack too. > One Parser, Two Bugs, Many Routers: Exploiting Broadcom WiFi Across eCos and Linux article: https://quentinkaiser.be/security/2026/10/16/one-parser-two-... hacker news: https://news.ycombinator.com/item?id=50122058The Broadcom one allowed unauthenticated wireless remote code authentication. It has no CVE number, because Broadcom thinks it is not necessary. Broadcom advised their customers to upgrade to a new SDK which uses hostapd some years ago, many did not do that. The author thinks more than 1M devices in Belgium alone are affected.",
-          "> WPS does not have to be enabled.This is not the first time I've seen a WPS vulnerability which works even when WPS is \"disabled\". A long time ago (Wikipedia says it was 15 years ago), there was another authentication bypass WPS vulnerability, which also affected many brands of domestic routers. The one I had back then had exactly that issue: even when WPS was disabled in its configuration, it was still vulnerable to that attack. The manufacturer then released an updated firmware which fixed the \"disabling WPS\" issue, allowing that option to be used as a workaround for the vulnerability.",
-          "Ouh. That's brutal.MediaTek is almost much the \"standard\" supplier for every AP/Router you can find in the world. Their SOCs are everywhere.OpenWRT loves them too."
-        ]
-      }
-    },
-    {
-      "id": "50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T17:02:50+00:00",
-      "summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "score": 284,
-      "comments": 58,
-      "discussion_url": "https://news.ycombinator.com/item?id=50867196",
-      "extra": {
-        "top_comments": [
-          "Very nice job. It's just that, IMO, all this just detracts from the theatre of the mind, and places a huge burden onto gamemasters to buy or make assets, design scenes and special effects, which can take hours and hours of prep, driving further and further away regular people from ever considering taking on the role of game master...so much so that there have become professional game masters whom players pay to put on such productions. Every table is their own, no wrong way to play, and all that, but this kind of stuff fills my feeds as ttrpg-porn, and in my opinion, all these graphics never actually make the game more fun or immersive, but genuine player-player-gm interaction does.",
-          "This, but with LIDAR, to make a kids museum exhibition i saw once. You place physical barriers, sandbags, and dikes to redirect flowing water and protect a model landscape and city from flooding. Always thought it would be cool to make.",
-          "The setup is a lot like DynamicLand/Realtalk[1] - projector and camera aimed at table, computer interprets what's going on. As a programming environment, it wasn't too useful. As a gaming environment, it has potential. Especially since the hardware is cheaper now and projectors are brighter.Tilt Five tried to do something similar with AR goggles.[2] It didn't take off, but it did work.Tabletop flat screens never really caught on, although they've shown up in many movies, all the way back to Tron. There's a niche for them in blueprint review.[3]There's potential in this space, but so far it's only in narrow niches. The typical conference room table never became a display surface.[1] https://dynamicland.org/archived-media/2024/09/DL2024-09-04-...[2] https://www.tiltfive.com/[3] https://www.volantidisplays.com/plan-review-tabletop"
-        ]
-      }
-    },
-    {
-      "id": "50865757",
-      "title": "Ask HN: What are your favorite niche books?",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T14:19:14+00:00",
-      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.",
-      "score": 258,
-      "comments": 333,
-      "discussion_url": "https://news.ycombinator.com/item?id=50865757",
-      "extra": {
-        "top_comments": [
-          "An Anthropologist on Mars - Oliver SacksSacks is well known, but this one gets overshadowed by \"The Man Who Mistook His Wife for a Hat\". It's seven long case studies of people with unusual neurological conditions. It focuses on how each person built a life around their condition rather than just on the condition itself. Among them are a surgeon with Tourette's who is completely steady while operating, a painter who loses all color vision after a car accident, and a man who gets his sight back after decades of blindness but can't make sense of what he sees.https://en.wikipedia.org/wiki/An_Anthropologist_on_Mars",
-          "Seamanship in the Age of Sail is a book from the 1800s about the design, construction, and operation of ships from the 1600s-1860s. It's got like 400 illustrations and it's become one of my favorite books, and a book I've gifted to engineer friends a few times.https://www.bloomsbury.com/uk/seamanship-in-the-age-of-sail-...Where There Is No Doctor is popular in certain circles but it's a REALLY cool reference manual written for handling medical conditions in rural operating areas.https://en.wikipedia.org/wiki/Where_There_Is_No_Doctor",
-          "\"On Food and Cooking: The Science and Lore of the Kitchen\" -- Harold McGeeI read it age 19 in the beginning of my career as chef working in the most prestigious Michelin Star restaurants in Las Vegas and San Francisco.My mousses and soufflés were always a little flat and a source of friction. After reading the science of beating egg white to soft peaks one night, I went into the kitchen and could imagine the protein denaturation as the little strands loosened and become more viscous in the first phase of the making the perfect mousse.Here is my favorite chocolate mousse recipe. [0][0] https://www.youtube.com/watch?v=RVsfvbZTBzU"
+          "It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge had published earlier.So we get two distinct proofs of the RH in a span of three weeks!https://github.com/openai/math/blob/main/lean/docs/384.md> Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.",
+          "Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?",
+          "Question - if one of these Frontier labs discovered a massive leap in some category like Energy Generation or Storage with near immediate massive impact, what is the path of releasing something like that look like?Do they funnel it through the Government for first looks? Do they partner with other parties to capitalize on an opportunity before releasing findings? All this to say, perhaps some giant findings in other realms are simply due to government policy or they are setting up commercially viable projects"
         ]
       }
     },
     {
       "id": "50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "The extended Riemann hypothesis",
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
       "published_at": "2026-12-12T22:48:46+00:00",
-      "summary": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 192,
-      "comments": 107,
+      "summary": "The extended Riemann hypothesis",
+      "score": 407,
+      "comments": 223,
       "discussion_url": "https://news.ycombinator.com/item?id=50870672",
       "extra": {
         "top_comments": [
           "Vibe-mathing might be following a similar path to vibe coding. The latter started out producing code that was often correct but oddly structured or quite misleading to a human reader. Yet within a few years has become polished and very human-readable and easy to digest. Perhaps math will follow a similar curve.",
-          "Are labs working together to build a single \"foundation\"? Maybe \"mathlib\" is part of a foundation, but it seems like all this work could be pulling-from and pushing-to a common knowledge base.I suppose that is against their publicity goals. But, it's kind of funny how of the various math accomplishments I've seen - many have merged in my mind to just \"AI did it\" - not OpenAI or Anthropic in particular.",
-          "The summary includes 5 'sorry' - isn't that not allowed in a proof? As that's one of the 'don't validate this' marks?"
-        ]
-      }
-    },
-    {
-      "id": "50867211",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T17:04:55+00:00",
-      "summary": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
-      "score": 179,
-      "comments": 137,
-      "discussion_url": "https://news.ycombinator.com/item?id=50867211",
-      "extra": {
-        "top_comments": [
-          "Related discussion on the underlying orjson bug: https://news.ycombinator.com/item?id=50837317",
-          "Have to say, Home Assistant is perhaps the easiest software I know of to upgrade. I click a button in settings, it takes a backup, and then it upgrades. Never had a problem so far.The update page even links to a release announcement that details what's changed. It's like living in the 1990s again :)https://www.home-assistant.io/blog/2026/12/02/release-202612...",
-          "* https://www.nabucasa.com/news/2026-12-10-remote-access-secur...* https://www.home-assistant.io/blog/2026/12/11/critical-secur..."
+          "I do wonder if these proofs of long-unproven theorems hold any value in the sense that previous math proofs did.Previously, any proof of a math theorem led to a few layers of understanding:- At a minimum, the person or team trying to do the proof would learn the problem itself- If they decided to pursue a proof, they'd first learn the state of the art in trying to prove the thing- If they were particularly persistent, they may find a clever new mechanism to advance the state of the art in proofs for that problem- If they were successful, well, then they and all the collaborators along the way would be that much more familiar with the problem (and its solutions, and how their solution differs, and why it works) for it.In a recent-ish video (from shortly after the hyperscalers published a proof of Navier-Stokes), Hank Green brought up this framework that articulates a problem I've never been able to state quite as plainly. In most industries, like in programming, utility is the end goal (or, at a minimum, tends to be just one step removed from profit, which is usually the actual end goal). Conversely, in much of academia, pursuit of understanding is the end goal, and utility is incidental to many discoveries; the often-unspoken contract is that many of the things coming out of academia will eventually be made into something with utility, that can then be commercialized.This really quantifies a strong ick I've been getting as these hyperscalers just pour money and compute into basically brute-forcing some areas of academia. We have, for thousands of years, cultivated a culture where not just knowing, but understanding things matters; where is that going? What are we doing with that? Can we really claim to understand things when the proofs are millions of lines of Lean code? Even if the newer generations of model produce more refined proofs; do we really care about understanding anymore when we can just extrude a proof in a few wall-time hours for a few hundred thousand dollars, or when dozens of these problems are being solved every week, considerably faster than much of the scientific community can actually build up an understanding?It always felt difficult for me to argue about this when it affected programming, since (a) it's my own hobby and work domain, and I'm very far from being unbiased, and (b) ultimately, it's a lot closer to the commercial side of things than the pure-science side of things, but now that it's hitting the industry of understanding things itself, it feels a lot more interesting to discuss and interrogate.",
+          "Are labs working together to build a single \"foundation\"? Maybe \"mathlib\" is part of a foundation, but it seems like all this work could be pulling-from and pushing-to a common knowledge base.I suppose that is against their publicity goals. But, it's kind of funny how of the various math accomplishments I've seen - many have merged in my mind to just \"AI did it\" - not OpenAI or Anthropic in particular."
         ]
       }
     },
@@ -134,14 +62,86 @@
       "source": "Hacker News",
       "published_at": "2026-12-12T20:19:27+00:00",
       "summary": "Cat Petting Simulator",
-      "score": 137,
-      "comments": 58,
+      "score": 361,
+      "comments": 115,
       "discussion_url": "https://news.ycombinator.com/item?id=50869171",
       "extra": {
         "top_comments": [
           "It seems like if you pet the cat gently its tail wags. But I couldn’t make it bite me by petting too fast or too slow or the wrong spot or the wrong direction or the wrong time of day or in the wrong hemisphere or with the wrong hand or with the wrong weather.",
           "This is way worse than I would have expected given how powerful modern coding agents are. The cat doesn't react at all no matter what you do to it.",
-          "Very fun to play around with. The only thing that would make it more realistic is several, half-healed scratch marks on the hand."
+          "The author also has a horse riding simulator! https://ride-the-horse.pages.dev/"
+        ]
+      }
+    },
+    {
+      "id": "50872798",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T04:16:47+00:00",
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+      "score": 282,
+      "comments": 577,
+      "discussion_url": "https://news.ycombinator.com/item?id=50872798",
+      "extra": {
+        "top_comments": [
+          "Local AI.Just a few months ago running anything of marginal use required me to connect my two laptops via Llama.cpp RPC for a combined 14GB of VRAM.Now I have Qwen4 running on Strata at 40+ tok/s and 500k of context and it's noticeably smarter than anything that would barely run on my hardware back then.It's not in the same league as frontier models, but it's good enough and I'm still amazed this runs on what amounts to a gaming laptop.On the image generation front MOSS-Image blows out of the water anything available two years ago and runs on a proverbial potato.",
+          "A cure for my blood cancer. I feel like I’m one of the last people to die from it or one of the first to be cured from it based on how fast things have developed in the last 5 years. Huge strides.I’d love to be involved in that journey but have been having trouble finding out how",
+          "De-digitalization and de-globalization of culture. I think that with everything inevitably getting swamped by AI content factories, a significant number of people will crave interactions with real people and their idiosyncrasies, which will become increasingly hard to find online.A bit like the Arts and Crafts movement in reaction to the Industrial Revolution."
+        ]
+      }
+    },
+    {
+      "id": "50871407",
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T00:21:40+00:00",
+      "summary": "Installing PWA just became way easier",
+      "score": 231,
+      "comments": 101,
+      "discussion_url": "https://news.ycombinator.com/item?id=50871407",
+      "extra": {
+        "top_comments": [
+          "Apple doesn't look like they will ever implement this. They simply closed the standards position issue https://github.com/WebKit/standards-positions/issues/463 and then pointed at https://github.com/WebKit/standards-positions/issues/619.This quote from the post just sums it up: \"They can't answer that because it's actually about app store revenue. We all know it. It's the only logical reason for allowing native app promotion while preventing pwa installation promotion.But they could never say that. Maybe they want to. But working for this employer might be too important for them. Hell, they might even have signed an nda.So they closed the install-element issue without any reasonable explanation. They could not say anything more, because it might actually have solve all of their claims, god forbid. So they pretend it has all the same flaws. They pretend that all the hard work of the people who care just didn't happen.\"",
+          "This blog post links to an open source project (https://awesome-app.com/ redirects to https://yap.town, source at https://github.com/yaptown/yap).1. The linked app doesn't actually implement the functionality Microsoft is talking about.2. It looks like it might've at one time, before the authors removed it. The HTML includes: 3. Hey, yaptown@github, you have the opportunity for one of the best pranks ever.",
+          "I like web apps and they're especially nice on GrapheneOS because a few regular apps, like ~10% of banking apps, block GrapheneOS. But also they're just more private because native apps get a lot of access and can refuse to work properly without invasive permissions.I've been working on an Android app blocker and for a while one of the main features of it was blocking the system web browser. This is a bit crude, because just as most apps are not distracting and don't need to be blocked, there's plenty of productive websites.I wondered if you could block websites in the browser using device policy controller APIs. And it turns out you can (in chromium-based browsers).So I added a browser allowlist feature which blocks all sites by default and then you can add exceptions and it's one of my favorite features yet.Given the option, I think most people would allowlist some websites. So perhaps I should deprioritize browser blocking in the UI somehow now that there's the browser allowlist.."
+        ]
+      }
+    },
+    {
+      "id": "50873078",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T05:21:47+00:00",
+      "summary": "Memory safe C and C++, checked at compile time",
+      "score": 226,
+      "comments": 122,
+      "discussion_url": "https://news.ycombinator.com/item?id=50873078",
+      "extra": {
+        "top_comments": [
+          "There are many such efforts and this one also just builds on some of the others. The problem for us trying to work on safety in the C world was always two things:1. Existing feature were not used a lot, so it was always hard to justify improving or extending them. For example, GCC has an \"access\" attribute for a long time which enables bounds checking on parameters (and more).(Apple's more recent work on bounds checking got a bit more attention.) Variably-modified types in C are also massively underused. More aggressive warnings were often seen as annoyance. Etc.2. Despite memory safety now suddenly being considered very important, there is virtually no industry support for improving it on the compiler or language level, despite many obvious things that could easily be done with even very moderate effort.",
+          "This is a very cool project because it allows easily mixing unsafe legacy code with checked new code. Maintaining bindings between a C++ legacy core and a Rust codebase and maintaining two toolchains is a nogo for most projects.",
+          "https://youtube.com/shorts/KiM3BJpbV8I?si=9l5cE1vezxFwPAFb"
+        ]
+      }
+    },
+    {
+      "id": "50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T04:34:55+00:00",
+      "summary": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "score": 131,
+      "comments": 13,
+      "discussion_url": "https://news.ycombinator.com/item?id=50872883",
+      "extra": {
+        "top_comments": [
+          "Oh my old EMFI work! I recommend this one too: https://itmeetsot.eu/posts/2023-12-12-siemens_logo/",
+          "I always flick through these to see if there is a fun and easy system for fault injection.Chip whisperer etc is too pricey practically.A friend of mine many years ago, did have a coil hooked up to those keep HV generators which seems to be intended for DIY tasers.And he did cause mayhem with that. He could also get some arcade machines to register a coin insertion.Iirc it was a 9V battery the high voltage generator (which claimed 20kV or something absurd) and a thick coil all duct taped up.Probably the \"best\" thing was if he did it near some types of lightening they would flash and stop working.",
+          "Some devices physically sever the debug interface (burn-through) though. I wonder if these are secure from these kinds of hacks."
         ]
       }
     }
