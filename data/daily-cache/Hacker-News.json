@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-13T21:42:41.377893+08:00",
+  "cached_at": "2026-12-14T22:40:10.368727+08:00",
   "articles": [
     {
-      "id": "50870018",
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "id": "50888574",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
       "source": "Hacker News",
-      "published_at": "2026-12-12T21:44:48+00:00",
-      "summary": "I found re-used images in Alzheimer's papers",
-      "score": 587,
-      "comments": 268,
-      "discussion_url": "https://news.ycombinator.com/item?id=50870018",
+      "published_at": "2026-12-14T11:52:31+00:00",
+      "summary": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "score": 733,
+      "comments": 108,
+      "discussion_url": "https://news.ycombinator.com/item?id=50888574",
       "extra": {
         "top_comments": [
-          "The author reports that fraud was detected in 0.1% of the literature examined. Obviously this will be an undercount as 1) not all fraud will involve image duplication, and 2) only the most prominent researchers were selected for investigation. However it is not a \"catastrophic\" level of fraud; the most egregious cases such as Masliah are rare.As a researcher in this field, I am also unsurprised that experiments conducted on amyloid are the most commonly associated with fraud. The amyloid as etiological agent hypothesis remains popular even though straightforward direct tests of the hypothesis have failed in mice, e.g. expressing amyloidogenic mutant APP in mice does not cause neuronal death despite increased Abeta production. It has also performed poorly in clinical trials, e.g. lecanemab. Yet it is the cornerstone of the approach undertaken by many labs, and there will strong pressure to \"refine\" experimental outcomes...",
-          "> A GPU matched every image region against every other image region from the same researcher, looking for the same pixels in two different papers, allowing for cropping, rescaling, rotation, mirroring, recolouring and contrast inversion.Given how advanced image search has become I wonder if it wouldn't be feasible to check all images against all other images (ie not filtered by authorship).> retracted papers lose their figure files, and many NIH author manuscripts never had them.That is a travesty. The scientific literature absolutely needs to be immutable and that includes all figures and supplementary data. If there's anything we're going to put our efforts towards faithfully preserving published research results should easily rank among the top candidates.",
-          "Casey Handmer is a very good writer, so I'm sad to see him relying on AI to write this. It's useful and valuable work but reading it is a slog once it hits you."
+          "People deserve interest on those late payouts. Money delayed is stolen in proportion to what you could have made investing it.",
+          "Crazy. I used to promote this as an ethical way to make money in open source.",
+          "When they immediately came back with a very low number of people affected it was a bit suspiciously quick."
         ]
       }
     },
     {
-      "id": "50867875",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "id": "50880229",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
-      "published_at": "2026-12-12T18:11:14+00:00",
-      "summary": "The abc conjecture [pdf]",
-      "score": 580,
-      "comments": 537,
-      "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+      "published_at": "2026-12-13T19:39:58+00:00",
+      "summary": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 628,
+      "comments": 303,
+      "discussion_url": "https://news.ycombinator.com/item?id=50880229",
       "extra": {
         "top_comments": [
-          "It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge had published earlier.So we get two distinct proofs of the RH in a span of three weeks!https://github.com/openai/math/blob/main/lean/docs/384.md> Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.",
-          "Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?",
-          "Question - if one of these Frontier labs discovered a massive leap in some category like Energy Generation or Storage with near immediate massive impact, what is the path of releasing something like that look like?Do they funnel it through the Government for first looks? Do they partner with other parties to capitalize on an opportunity before releasing findings? All this to say, perhaps some giant findings in other realms are simply due to government policy or they are setting up commercially viable projects"
+          "I'm fine with AI assisted software/hardware engineering. But to be honest I don't feel comfortable with this kind of attitude toward engineering. I will stick with Asahi Linux for their integrity.https://news.ycombinator.com/item?id=50403241",
+          "I took a look and I think Gravity’s audio path is dramatically superior to Asahi’s.Asahi’s speakersafetyd is an out of bound monitor that reads sense data and shuts off the audio (or attenuates or otherwise takes corrective action) if the speaker is at risk. This always struck me as an unnecessarily limiting and unsafe design.Gravity’s beatdropd appears to be an actual inline DSP. It processes the output samples and monitors the sense data. If it stops forwarding samples, then there is no output! And it has much more direct feedback from sense to output. (This is how any standard commercial audio plugin would work.)I’ll take correctly architected LLM output over less well architected artisanal human generated code.",
+          "This is awesome, and puts Apple hardware on the map as far as I am concerned. I wouldn't want to run the stock system with an Apple account etc. But Apple does make some nice hardware. The MacBook Neo would be interesting as an everyday device with a fully FOSS system on it. One of the biggest payoffs of AI has truly been to liberate us from proprietary software and opaque systems that constrain the user.It does seem however that it is not possible to fully remove MacOS."
         ]
       }
     },
     {
-      "id": "50870672",
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "id": "50876802",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "source": "Hacker News",
-      "published_at": "2026-12-12T22:48:46+00:00",
-      "summary": "The extended Riemann hypothesis",
-      "score": 407,
-      "comments": 223,
-      "discussion_url": "https://news.ycombinator.com/item?id=50870672",
+      "published_at": "2026-12-13T14:28:14+00:00",
+      "summary": "First steps on a new server",
+      "score": 590,
+      "comments": 279,
+      "discussion_url": "https://news.ycombinator.com/item?id=50876802",
       "extra": {
         "top_comments": [
-          "Vibe-mathing might be following a similar path to vibe coding. The latter started out producing code that was often correct but oddly structured or quite misleading to a human reader. Yet within a few years has become polished and very human-readable and easy to digest. Perhaps math will follow a similar curve.",
-          "I do wonder if these proofs of long-unproven theorems hold any value in the sense that previous math proofs did.Previously, any proof of a math theorem led to a few layers of understanding:- At a minimum, the person or team trying to do the proof would learn the problem itself- If they decided to pursue a proof, they'd first learn the state of the art in trying to prove the thing- If they were particularly persistent, they may find a clever new mechanism to advance the state of the art in proofs for that problem- If they were successful, well, then they and all the collaborators along the way would be that much more familiar with the problem (and its solutions, and how their solution differs, and why it works) for it.In a recent-ish video (from shortly after the hyperscalers published a proof of Navier-Stokes), Hank Green brought up this framework that articulates a problem I've never been able to state quite as plainly. In most industries, like in programming, utility is the end goal (or, at a minimum, tends to be just one step removed from profit, which is usually the actual end goal). Conversely, in much of academia, pursuit of understanding is the end goal, and utility is incidental to many discoveries; the often-unspoken contract is that many of the things coming out of academia will eventually be made into something with utility, that can then be commercialized.This really quantifies a strong ick I've been getting as these hyperscalers just pour money and compute into basically brute-forcing some areas of academia. We have, for thousands of years, cultivated a culture where not just knowing, but understanding things matters; where is that going? What are we doing with that? Can we really claim to understand things when the proofs are millions of lines of Lean code? Even if the newer generations of model produce more refined proofs; do we really care about understanding anymore when we can just extrude a proof in a few wall-time hours for a few hundred thousand dollars, or when dozens of these problems are being solved every week, considerably faster than much of the scientific community can actually build up an understanding?It always felt difficult for me to argue about this when it affected programming, since (a) it's my own hobby and work domain, and I'm very far from being unbiased, and (b) ultimately, it's a lot closer to the commercial side of things than the pure-science side of things, but now that it's hitting the industry of understanding things itself, it feels a lot more interesting to discuss and interrogate.",
-          "Are labs working together to build a single \"foundation\"? Maybe \"mathlib\" is part of a foundation, but it seems like all this work could be pulling-from and pushing-to a common knowledge base.I suppose that is against their publicity goals. But, it's kind of funny how of the various math accomplishments I've seen - many have merged in my mind to just \"AI did it\" - not OpenAI or Anthropic in particular."
+          "Leave off the timezone changing. UTC for system time is fine and recommended in general. If you think it's not, you're very likely mistaken.Applications that need to display user-meaningful times will have timezone as a configuration setting, and that's the correct place to tweak it, not system-wide where it may affect arbitrary things including logging and event timestamps, which then become tricky to collate and compare.If your local timezone observes DST, that makes local time in messages/logs even more problematic.Furthermore, for times displayed in/by internet-facing services, your local time means nothing. Some such services will default to the system timezone.What you think is a convenience easily becomes an administration boondoggle.",
+          "I've found Ansible better then a sheet of commands to run for this. Run `ansible-playbook` and the new server is ready to go. AI makes it easier then ever to put together the playbooks.It also gives you the flexibility to use something newer then Debian because re-installs are not such a big event anymore. I can drop a Fedora Cloud image, cloud-init to get the initial updates, SSH keys set and then Ansible gets me up and running in a few minutes.> Once that’s working, disable password auth at least for root.In the current environment I don't see how you can safely allow login to any account with a password over web exposed SSH anymore.",
+          "And if it fits your needs, enable Wireguard (or Tailscale). I've even put SSH behind Wireguard, so that any machine that is not one of mine can't even try to brute force a session, or exploit any future flaws in OpenSSH. Same for Immich, LanguageTools, and other self-hosted software. If things go wrong, my cloud provider gives me a recovery console from the web UI.And one of the cool properties of Wireguard is that it's UDP based, and designed in such a way that if you fail authentication you don't get any response. So it doesn't even show up on port scans. In the age of daily critical CVEs, reducing attack surface area makes me sleep better at night. You can also add a shared symmetric key, in addition to the public keys, for quantum resistance."
         ]
       }
     },
     {
-      "id": "50869171",
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
+      "id": "50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
-      "published_at": "2026-12-12T20:19:27+00:00",
-      "summary": "Cat Petting Simulator",
-      "score": 361,
-      "comments": 115,
-      "discussion_url": "https://news.ycombinator.com/item?id=50869171",
+      "published_at": "2026-12-14T12:40:17+00:00",
+      "summary": "DeepSeek-v4.1-Flash-1214",
+      "score": 581,
+      "comments": 277,
+      "discussion_url": "https://news.ycombinator.com/item?id=50889013",
       "extra": {
         "top_comments": [
-          "It seems like if you pet the cat gently its tail wags. But I couldn’t make it bite me by petting too fast or too slow or the wrong spot or the wrong direction or the wrong time of day or in the wrong hemisphere or with the wrong hand or with the wrong weather.",
-          "This is way worse than I would have expected given how powerful modern coding agents are. The cat doesn't react at all no matter what you do to it.",
-          "The author also has a horse riding simulator! https://ride-the-horse.pages.dev/"
+          "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it launched.Edit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model.Here's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...",
+          "SWE-sweep DeepSeek-V4.1-Flash-1214 13.1% GPT-6.2 Sol 11.6% MiniMax M4 3.9% Claude Opus 5.5 3.6% Claude Sonnet 5.5 3.1% Kimi K3.1 Pro 2.9% Terminal-Bench 4.1 Kimi K3.1 Pro 68.2% GPT-6.3 Astra 66.7% (xhigh) Claude Opus 5.5 65.8% Claude Fable 5.2 65.8% Claude Sonnet 5.5 63.9% GPT-6.2 Sol 61.5% DeepSeek-V4.1-Flash-1214 61.1% MiniMax M4 56.6% Terminal-Bench Science 0.1 GPT-6.3 Astra 78.9% Claude Fable 5.2 74.6% Claude Opus 5.5 58.7% DeepSeek-V4.1-Flash-1214 46.5% MiniMax M4 42.9% Kimi K3.1 Pro 38.1% OSWorld v2.1 Claude Fable 5.2 89.3% DeepSeek-V4.1-Flash-1214 83.3% Claude Opus 5.5 81.8% Claude Sonnet 5.5 80.1% MiniMax M4 80.0% Kimi K3.1 Pro 79.6%",
+          "In testing on a vision benchmark I maintain, https://dorrit.pairsys.ai, there was a significant performance increase compared to Flash 1017. F1 went from 0.43 to 0.61. Model Rank F1 Prec. Recall --------------------------------------------- Flash 1214 37 0.6139 0.6108 0.6169 Flash 1017 63 0.4280 0.4656 0.3960 Original Flash 71 0.3274 0.3624 0.2985"
         ]
       }
     },
     {
-      "id": "50872798",
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
+      "id": "50882876",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
-      "published_at": "2026-12-13T04:16:47+00:00",
-      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
-      "score": 282,
-      "comments": 577,
-      "discussion_url": "https://news.ycombinator.com/item?id=50872798",
+      "published_at": "2026-12-13T23:31:19+00:00",
+      "summary": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "score": 548,
+      "comments": 146,
+      "discussion_url": "https://news.ycombinator.com/item?id=50882876",
       "extra": {
         "top_comments": [
-          "Local AI.Just a few months ago running anything of marginal use required me to connect my two laptops via Llama.cpp RPC for a combined 14GB of VRAM.Now I have Qwen4 running on Strata at 40+ tok/s and 500k of context and it's noticeably smarter than anything that would barely run on my hardware back then.It's not in the same league as frontier models, but it's good enough and I'm still amazed this runs on what amounts to a gaming laptop.On the image generation front MOSS-Image blows out of the water anything available two years ago and runs on a proverbial potato.",
-          "A cure for my blood cancer. I feel like I’m one of the last people to die from it or one of the first to be cured from it based on how fast things have developed in the last 5 years. Huge strides.I’d love to be involved in that journey but have been having trouble finding out how",
-          "De-digitalization and de-globalization of culture. I think that with everything inevitably getting swamped by AI content factories, a significant number of people will crave interactions with real people and their idiosyncrasies, which will become increasingly hard to find online.A bit like the Arts and Crafts movement in reaction to the Industrial Revolution."
+          "Wish you luck. Helping people here in Asia has given me a lot of satisfaction. It has been some time ago, ans hardly saw recognition (which is always the case with teaching). Take prtidfe in how you develop others and make them succesful; similar to how (you and I) worked as a manager. Get the best out of people and provide them with the means to be successful and grow",
+          "I wish him luck. I would love to see Africa realize its potential.His story reminds me of Apple's old documentation crew. They were really sharp. Quite a few Ph.Ds. I used to love reading Apple documentation; something I can't say about other companies.",
+          "It's not clear to me if these documentation practices related more to internal docs or public docs (so that I could see them more in practice). But I'm also very curious about the authors views on LLMs writing docs. For example the team I'm in has historically been very bad at documentation, and when I joined (which was before the team's uptake of LLMs) my passion for good documentation drove me to want to change that.However, the struggle now is there's still a similar lack of care in the team for good docs, despite the team's awareness of needing it, so the current state of affairs is to write docs using LLMs with very little oversight, and I get a lot of pushback for wanting to improve this. With the usual response being to just use an LLM to read the docs instead."
         ]
       }
     },
     {
-      "id": "50871407",
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "id": "50876124",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
       "source": "Hacker News",
-      "published_at": "2026-12-13T00:21:40+00:00",
-      "summary": "Installing PWA just became way easier",
-      "score": 231,
-      "comments": 101,
-      "discussion_url": "https://news.ycombinator.com/item?id=50871407",
+      "published_at": "2026-12-13T13:22:22+00:00",
+      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+      "score": 424,
+      "comments": 471,
+      "discussion_url": "https://news.ycombinator.com/item?id=50876124",
       "extra": {
         "top_comments": [
-          "Apple doesn't look like they will ever implement this. They simply closed the standards position issue https://github.com/WebKit/standards-positions/issues/463 and then pointed at https://github.com/WebKit/standards-positions/issues/619.This quote from the post just sums it up: \"They can't answer that because it's actually about app store revenue. We all know it. It's the only logical reason for allowing native app promotion while preventing pwa installation promotion.But they could never say that. Maybe they want to. But working for this employer might be too important for them. Hell, they might even have signed an nda.So they closed the install-element issue without any reasonable explanation. They could not say anything more, because it might actually have solve all of their claims, god forbid. So they pretend it has all the same flaws. They pretend that all the hard work of the people who care just didn't happen.\"",
-          "This blog post links to an open source project (https://awesome-app.com/ redirects to https://yap.town, source at https://github.com/yaptown/yap).1. The linked app doesn't actually implement the functionality Microsoft is talking about.2. It looks like it might've at one time, before the authors removed it. The HTML includes: 3. Hey, yaptown@github, you have the opportunity for one of the best pranks ever.",
-          "I like web apps and they're especially nice on GrapheneOS because a few regular apps, like ~10% of banking apps, block GrapheneOS. But also they're just more private because native apps get a lot of access and can refuse to work properly without invasive permissions.I've been working on an Android app blocker and for a while one of the main features of it was blocking the system web browser. This is a bit crude, because just as most apps are not distracting and don't need to be blocked, there's plenty of productive websites.I wondered if you could block websites in the browser using device policy controller APIs. And it turns out you can (in chromium-based browsers).So I added a browser allowlist feature which blocks all sites by default and then you can add exceptions and it's one of my favorite features yet.Given the option, I think most people would allowlist some websites. So perhaps I should deprioritize browser blocking in the UI somehow now that there's the browser allowlist.."
+          "- Late Night Linux. https://latenightlinux.com/ Late Night Linux is a family of podcasts about Linux, open source software, systems administration, development, and cloud. Typically episodes are 30 minutes or less of fairly focused discussion on news and community topics.- Radio War Nerd. https://www.patreon.com/cw/radiowarnerd focusing on military history, geopolitics, elections, and the weirder corners of conflict.- Irish History Podcast. https://www.irishhistorypodcast.ie/ covers everything from the Norman invasion and the Great Famine to the War of Independence and the Troubles.- In Our Time. https://www.bbc.co.uk/programmes/b006qykl/episodes/downloads In Our Time explores the ideas, people and discoveries that have shaped our world, spanning history, philosophy, religion, science, literature, art and culture. Guests are almost always aching academics and specialists in their field.- Behind the News. https://www.leftbusinessobserver.com/Radio.html A long-running radio show and podcast hosted by economic journalist Doug Henwood, focusing on the overlap between economics and politics from local to global levels",
+          "This year, Robin Pearson finished his 1000-year long epoch The History of Byzantium: https://thehistoryofbyzantium.com/The entire podcast is extremely detailed and well narrated, and unlike its older sister The History of Rome it does not peter out towards the end. The outstanding narrative arcs are the ones with the first bout of the Justinianic Plague, the last Romano-Persian war, the Seljuk conquest of Anatolia and the civil war after Manzikert, the entirety of the Crusades and the sack of Constantinople, the 14th century Palaiologan civil war, and of course the Ottoman conquest of Constantinople.I extremely recommend it if you like history or uni-person podcasts with long narratives and an acceptably low amount of humour, regardless of whether you listened to The History of Rome or not.",
+          "History of Philosophy without any gaps (https://historyofphilosophy.net/) is one of my all-time favorites. Recently, they added a Philosophy in China series (https://historyofphilosophy.net/podcast/china) that I've been enjoying."
         ]
       }
     },
     {
-      "id": "50873078",
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
+      "id": "50880426",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News",
-      "published_at": "2026-12-13T05:21:47+00:00",
-      "summary": "Memory safe C and C++, checked at compile time",
-      "score": 226,
-      "comments": 122,
-      "discussion_url": "https://news.ycombinator.com/item?id=50873078",
+      "published_at": "2026-12-13T19:58:37+00:00",
+      "summary": "What are you working on? What have you been curious about lately?",
+      "score": 340,
+      "comments": 1123,
+      "discussion_url": "https://news.ycombinator.com/item?id=50880426",
       "extra": {
         "top_comments": [
-          "There are many such efforts and this one also just builds on some of the others. The problem for us trying to work on safety in the C world was always two things:1. Existing feature were not used a lot, so it was always hard to justify improving or extending them. For example, GCC has an \"access\" attribute for a long time which enables bounds checking on parameters (and more).(Apple's more recent work on bounds checking got a bit more attention.) Variably-modified types in C are also massively underused. More aggressive warnings were often seen as annoyance. Etc.2. Despite memory safety now suddenly being considered very important, there is virtually no industry support for improving it on the compiler or language level, despite many obvious things that could easily be done with even very moderate effort.",
-          "This is a very cool project because it allows easily mixing unsafe legacy code with checked new code. Maintaining bindings between a C++ legacy core and a Rust codebase and maintaining two toolchains is a nogo for most projects.",
-          "https://youtube.com/shorts/KiM3BJpbV8I?si=9l5cE1vezxFwPAFb"
+          "Ik working on a couple of things, one of these is my reporting stack: https://erdesigns.be/reporting. I'm also working on a companion for document ingestion, which will see a first release this month.It's not something completely new, but rather something I've been working on for quite a few years now, where I built the first version in Pascal (Delphi). This is probably the 5th or 6th rewrite - where I used the learnings and failures from earlier ones to build what is there now.That is also the reason it's closed source - I spent a'lot of time, and also money (buying hardware, buying spec documents).",
+          "I've been working on Personal Reach which is a major passion project of mine, both in terms of its business value and giving back to the community/world.Recently, I launched my first consumer-facing MCP product, which includes pay-gated (credit-based) features and agentic payment support, which I'm super excited about because it's obviously core in the emerging future we're in: 1) Payment is outcome-based; 2) Fully agentic means you don't have to open the app or even create an account - you can stay in your preferred agent end to end.For the curious souls interested in checking that out: https://www.personalreach.ai/job-contact-connectorDocs: https://www.personalreach.ai/job-contact-connector/docsAnd of course, feedback is most appreciated!",
+          "Recently added an MCP to SkaldMaps, my location intelligence platform that gives you 400+ attributes (with a ton of custom KPIs, since there's endless ACS wrappers already) per ZIP/place to find a place to move to/invest in: https://skaldmaps.com/mcp/It's a pretty neat use case for LLMs. It lets you ask natural language questions about places, like \"What's Sandy Springs, GA like\" or form a full query to get a custom list of places based on your requirements and preferences, without having to use the web UI (it stores results there, so you can always do so later).Since SkaldMaps has percentiles for each attribute (state and nationwide), you can really nerd out with the robot a bit. For me, it usually starts by listing attributes + percentiles and then comes up with (again, natural language) conclusions."
         ]
       }
     },
     {
-      "id": "50872883",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "id": "50888073",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
       "source": "Hacker News",
-      "published_at": "2026-12-13T04:34:55+00:00",
-      "summary": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 131,
-      "comments": 13,
-      "discussion_url": "https://news.ycombinator.com/item?id=50872883",
+      "published_at": "2026-12-14T10:40:24+00:00",
+      "summary": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "score": 188,
+      "comments": 95,
+      "discussion_url": "https://news.ycombinator.com/item?id=50888073",
       "extra": {
         "top_comments": [
-          "Oh my old EMFI work! I recommend this one too: https://itmeetsot.eu/posts/2023-12-12-siemens_logo/",
-          "I always flick through these to see if there is a fun and easy system for fault injection.Chip whisperer etc is too pricey practically.A friend of mine many years ago, did have a coil hooked up to those keep HV generators which seems to be intended for DIY tasers.And he did cause mayhem with that. He could also get some arcade machines to register a coin insertion.Iirc it was a 9V battery the high voltage generator (which claimed 20kV or something absurd) and a thick coil all duct taped up.Probably the \"best\" thing was if he did it near some types of lightening they would flash and stop working.",
-          "Some devices physically sever the debug interface (burn-through) though. I wonder if these are secure from these kinds of hacks."
+          "It’s crazy. I still try to review all the output of agents. When I got into opensource I learned to love code reviews. They always allowed me to grow by reading other people’s coding styles, data structures, abstractions, memory management and much more.For vibe-coded output that felt right at first a while ago. I treated the LLM like a beginner that could implement the boring parts quickly.Nowadays I can’t stand modern frontier LLMs. I feel a lot more productive though but my mental load shifted from solving problems to dealing with stubborn LLMs. The latter being more exhausting while achieving goals, getting projects done still feels good.Noticing that all these harnesses are vibe-coded without much focus on quality makes me question whether I should drop out entirely. If the tools are not well-maintained we may very well bootstrap our computers from a prompt in Open Firmware one day but that future feels like it leaves no room for human creativity.",
+          "Par for the course unfortunately. Here's Codex:https://github.com/openai/codex/issues/28224Note the calculations about SSD wear",
+          "For a great workflow with agents locally using pi with herdr app has been a game changer. If you are someone who's a long time tmux user and likes using terminals, herdr is the one of the few that seem to fully reproduce the exact terminal experience so all your TUI key bindings, UX behaviors from pi extension that you love from terminal are preserved. This is why it wins over most other pi \"emulators\". Herdr is very useful over Tmux because it provides great bindings of environment variables to terminal shell processes and a great CLI to let your agent control the panes. You can get browser use using open code's browser plugin.There is no bloat, no regressions, no super heavy VMs and data logging in the background. I run pi inside a v86 like VM(or gondolin if you are pi fan) that manages all the I/O requests using access rule code on the host."
         ]
       }
     }
