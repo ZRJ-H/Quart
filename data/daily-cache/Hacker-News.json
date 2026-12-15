@@ -1,147 +1,145 @@
 {
-  "cached_at": "2026-12-14T22:40:10.368727+08:00",
+  "cached_at": "2026-12-16T03:44:10.578548+08:00",
   "articles": [
     {
-      "id": "50888574",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "id": "50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News",
-      "published_at": "2026-12-14T11:52:31+00:00",
-      "summary": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "score": 733,
-      "comments": 108,
-      "discussion_url": "https://news.ycombinator.com/item?id=50888574",
+      "published_at": "2026-12-15T16:03:32+00:00",
+      "summary": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 1037,
+      "comments": 489,
+      "discussion_url": "https://news.ycombinator.com/item?id=50906571",
       "extra": {
         "top_comments": [
-          "People deserve interest on those late payouts. Money delayed is stolen in proportion to what you could have made investing it.",
-          "Crazy. I used to promote this as an ethical way to make money in open source.",
-          "When they immediately came back with a very low number of people affected it was a bit suspiciously quick."
+          "Their notes to Apple below.-----I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.I found and reported this vulnerability on 24/07/2026, that's FIVE months ago! Since then it looks like nothing has happened, the report hasn't moved and the Fall 2026 fix estimate just disappeared one day.I have not shared this exploit with anyone, yet at least two different people also have it in hand. I wanted to just get a bounty and go down the good path, but I cannot do that anymore. I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it.If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn't be forced to drop it as a 0 day.",
+          "The Apple we all know would put this person on some list and ignore all reports from them forever.In my experience with reporting serious bugs (not security vulnerabilities), Apple takes its own time to act. It may not even act on some bugs for years. Once you file a bug report, it goes into some black hole. In some odd circumstances, there may be a vague “fix planned for a future OS release” comment. But that future release could be several months or years away.I don’t like the fact that Apple spends hardly any time on QA and worse still, doesn’t even act on free labor provided by external users when issues are reported.The highly secretive and isolated nature of teams within Apple make maintaining quality a lot harder. And we see evidence of that more and more often. With AI making it easier than before to find vulnerabilities, Apple may become inundated with reports and become totally paralyzed, because the company was not geared to attend to issue reports even before AI.",
+          "Apple really needs to shake things up with their software division. There are resources mismanagement from the Top."
         ]
       }
     },
     {
-      "id": "50880229",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "id": "50906074",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "Hacker News",
-      "published_at": "2026-12-13T19:39:58+00:00",
-      "summary": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "score": 628,
-      "comments": 303,
-      "discussion_url": "https://news.ycombinator.com/item?id=50880229",
+      "published_at": "2026-12-15T15:26:14+00:00",
+      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information",
+      "score": 342,
+      "comments": 269,
+      "discussion_url": "https://news.ycombinator.com/item?id=50906074",
       "extra": {
         "top_comments": [
-          "I'm fine with AI assisted software/hardware engineering. But to be honest I don't feel comfortable with this kind of attitude toward engineering. I will stick with Asahi Linux for their integrity.https://news.ycombinator.com/item?id=50403241",
-          "I took a look and I think Gravity’s audio path is dramatically superior to Asahi’s.Asahi’s speakersafetyd is an out of bound monitor that reads sense data and shuts off the audio (or attenuates or otherwise takes corrective action) if the speaker is at risk. This always struck me as an unnecessarily limiting and unsafe design.Gravity’s beatdropd appears to be an actual inline DSP. It processes the output samples and monitors the sense data. If it stops forwarding samples, then there is no output! And it has much more direct feedback from sense to output. (This is how any standard commercial audio plugin would work.)I’ll take correctly architected LLM output over less well architected artisanal human generated code.",
-          "This is awesome, and puts Apple hardware on the map as far as I am concerned. I wouldn't want to run the stock system with an Apple account etc. But Apple does make some nice hardware. The MacBook Neo would be interesting as an everyday device with a fully FOSS system on it. One of the biggest payoffs of AI has truly been to liberate us from proprietary software and opaque systems that constrain the user.It does seem however that it is not possible to fully remove MacOS."
+          "Stay curious.One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.)",
+          "It's hard because there is a conflict between the following:1. If you don't spend any time actually doing the work you can't really understand what's going on (classic problem of people management). Thus you probably should spend some time manually coding/building.2. When you work on heavily-vibed AI codebases it can be quite challenging as a human to understand and it feels unsatisfying to make changes when you know some agent is going to radically change everything 5 min later anyway. Thus you have low motivation to do #1.3. Because AI is likely to get better at this, it's not clear what the work will look like in 1, 2, 5 years. We just had a radical shift the past year from AI as coding assistant to actually doing almost all the coding itself. We could have another radical shift in the next few years, or maybe we will plateau and stay at this level longer. Since we don't know this we can't really tell what skills are valuable longer term, so #1 might not even matter.",
+          "This is exactly what happened when calculators became a thing, then personal computers, etc.Probably abacuses (abaci?), as well.Learn to use the new tools. Your brain is a powerful, flexible organ that no AI has even the remotest chance of beating, but it has limitations that are patched by the AI.Let the AI become an extension of your brain. Make it a force multiplier. Your brain, running AI, will beat the pants off the folks that just let the AI do all their thinking for them.That's what we meatbags have been doing for thousands of years, and will probably continue to do, for thousands more.Good luck, and Godspeed. Onward and upward."
         ]
       }
     },
     {
-      "id": "50876802",
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "id": "50906148",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
       "source": "Hacker News",
-      "published_at": "2026-12-13T14:28:14+00:00",
-      "summary": "First steps on a new server",
-      "score": 590,
-      "comments": 279,
-      "discussion_url": "https://news.ycombinator.com/item?id=50876802",
+      "published_at": "2026-12-15T15:31:05+00:00",
+      "summary": "ZRuby: A Ruby Implementation in Zig",
+      "score": 112,
+      "comments": 21,
+      "discussion_url": "https://news.ycombinator.com/item?id=50906148",
       "extra": {
         "top_comments": [
-          "Leave off the timezone changing. UTC for system time is fine and recommended in general. If you think it's not, you're very likely mistaken.Applications that need to display user-meaningful times will have timezone as a configuration setting, and that's the correct place to tweak it, not system-wide where it may affect arbitrary things including logging and event timestamps, which then become tricky to collate and compare.If your local timezone observes DST, that makes local time in messages/logs even more problematic.Furthermore, for times displayed in/by internet-facing services, your local time means nothing. Some such services will default to the system timezone.What you think is a convenience easily becomes an administration boondoggle.",
-          "I've found Ansible better then a sheet of commands to run for this. Run `ansible-playbook` and the new server is ready to go. AI makes it easier then ever to put together the playbooks.It also gives you the flexibility to use something newer then Debian because re-installs are not such a big event anymore. I can drop a Fedora Cloud image, cloud-init to get the initial updates, SSH keys set and then Ansible gets me up and running in a few minutes.> Once that’s working, disable password auth at least for root.In the current environment I don't see how you can safely allow login to any account with a password over web exposed SSH anymore.",
-          "And if it fits your needs, enable Wireguard (or Tailscale). I've even put SSH behind Wireguard, so that any machine that is not one of mine can't even try to brute force a session, or exploit any future flaws in OpenSSH. Same for Immich, LanguageTools, and other self-hosted software. If things go wrong, my cloud provider gives me a recovery console from the web UI.And one of the cool properties of Wireguard is that it's UDP based, and designed in such a way that if you fail authentication you don't get any response. So it doesn't even show up on port scans. In the age of daily critical CVEs, reducing attack surface area makes me sleep better at night. You can also add a shared symmetric key, in addition to the public keys, for quantum resistance."
+          "I can see the following strategy working out:* 1. A new Ruby implementation that supports something like 95-99% of Ruby features, leaving out the slowest offenders* 2. Have a faster alternative for most of these left out slow features, with a clear map and explanation of how to port existing code* 3. Offer something analogous to patch-package in the JavaScript ecosystem, specifically for ZRuby.* 4. Run an AI agent to port the codebase to new ZRuby",
+          "Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum:https://ziggit.dev/t/zruby-aaron-patterson-tenderlove-is-wri...I'll write in more depth over the holiday break (this project is a hobby project).",
+          "so its a Zig implementation but the parser is C and the garbage collector is in Rust? what a mix! I myself have been recently contributing to the pure-Rust mruby/edge VM ( https://github.com/mrubyedge/mrubyedge ) and vibecoded a pure-Rust ruby compiler to accompany it ( https://github.com/Dahrkael/carnelian-compiler ) to use them in a WASM targeted game engine I'm making (so I don't have to deal with emscripten).always good to have ruby news"
         ]
       }
     },
     {
-      "id": "50889013",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "id": "50906936",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "source": "Hacker News",
-      "published_at": "2026-12-14T12:40:17+00:00",
-      "summary": "DeepSeek-v4.1-Flash-1214",
-      "score": 581,
-      "comments": 277,
-      "discussion_url": "https://news.ycombinator.com/item?id=50889013",
+      "published_at": "2026-12-15T16:30:49+00:00",
+      "summary": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "score": 97,
+      "comments": 65,
+      "discussion_url": "https://news.ycombinator.com/item?id=50906936",
       "extra": {
         "top_comments": [
-          "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it launched.Edit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model.Here's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...",
-          "SWE-sweep DeepSeek-V4.1-Flash-1214 13.1% GPT-6.2 Sol 11.6% MiniMax M4 3.9% Claude Opus 5.5 3.6% Claude Sonnet 5.5 3.1% Kimi K3.1 Pro 2.9% Terminal-Bench 4.1 Kimi K3.1 Pro 68.2% GPT-6.3 Astra 66.7% (xhigh) Claude Opus 5.5 65.8% Claude Fable 5.2 65.8% Claude Sonnet 5.5 63.9% GPT-6.2 Sol 61.5% DeepSeek-V4.1-Flash-1214 61.1% MiniMax M4 56.6% Terminal-Bench Science 0.1 GPT-6.3 Astra 78.9% Claude Fable 5.2 74.6% Claude Opus 5.5 58.7% DeepSeek-V4.1-Flash-1214 46.5% MiniMax M4 42.9% Kimi K3.1 Pro 38.1% OSWorld v2.1 Claude Fable 5.2 89.3% DeepSeek-V4.1-Flash-1214 83.3% Claude Opus 5.5 81.8% Claude Sonnet 5.5 80.1% MiniMax M4 80.0% Kimi K3.1 Pro 79.6%",
-          "In testing on a vision benchmark I maintain, https://dorrit.pairsys.ai, there was a significant performance increase compared to Flash 1017. F1 went from 0.43 to 0.61. Model Rank F1 Prec. Recall --------------------------------------------- Flash 1214 37 0.6139 0.6108 0.6169 Flash 1017 63 0.4280 0.4656 0.3960 Original Flash 71 0.3274 0.3624 0.2985"
+          "I am upset regarding this. I understand that it makes sense for them to do it, as people can abuse the web interface and connect it to github and use an unreasonable amount of tokens. I imagine I'd make the same decision were I in their shoes.But it destroys an entire class of use for me. I used ChatGPT as a research tool, a search tool, and answering random questions that come to me. But if given the choice between that and Codex, I'm going to choose Codex and drop my use of the website to near 0.Except if given the choice between a degraded ChatGPT sub and Anthropic, I think Anthropic have better models. I had two ChatGPT plus accounts which I've now cancelled over this. I'm taking that money and increasing the amount I spend with Anthropic.There's an interesting psychological phenomenon here because Anthropic never offered separate usage buckets, but some how it feels worse to have something taken away than to never have had it at all. I'm just going to move over to using Gemini for the things I was using ChatGPT for.",
+          "It's harder to use a gorillion tokens in the Chat web interfaces than agent harnesses, but you can, and they continue to push the limits of what you can create in the web apps. So in that regard it makes sense.But my actual usage, where I do all my work in an agent harness, and the Chat interfaces have largely replaced web search, make it really awkward to just suddenly have my normal web search gone every time my agent is limited. Claude has done this forever and it has meant I default to ChatGPT instead of Claude for normal searches. Which is not my preference.With ChatGPT also doing it, idunno, I guess I'll use Gemini for web search type work, if it's any good? They'll probably do it too at some point.I am still a happy Kagi subscriber for ACTUAL web searches. So maybe I should just use their LLM offering for that stuff.",
+          "The bistromathics continue.After over a year the balance is: some weeks you don’t do a lot and burn through credits like it’s nothing. Other weeks you work your ass off with dozens of tasks and projects and it only eats 20% and have three resets nearing expiry.Overall full time office usage for the 200 euro plan has been sort of steady in getting through a week, all the other stuff around it exists."
         ]
       }
     },
     {
-      "id": "50882876",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
+      "id": "50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
-      "published_at": "2026-12-13T23:31:19+00:00",
-      "summary": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "score": 548,
-      "comments": 146,
-      "discussion_url": "https://news.ycombinator.com/item?id=50882876",
+      "published_at": "2026-12-15T16:19:24+00:00",
+      "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "score": 96,
+      "comments": 35,
+      "discussion_url": "https://news.ycombinator.com/item?id=50906767",
       "extra": {
         "top_comments": [
-          "Wish you luck. Helping people here in Asia has given me a lot of satisfaction. It has been some time ago, ans hardly saw recognition (which is always the case with teaching). Take prtidfe in how you develop others and make them succesful; similar to how (you and I) worked as a manager. Get the best out of people and provide them with the means to be successful and grow",
-          "I wish him luck. I would love to see Africa realize its potential.His story reminds me of Apple's old documentation crew. They were really sharp. Quite a few Ph.Ds. I used to love reading Apple documentation; something I can't say about other companies.",
-          "It's not clear to me if these documentation practices related more to internal docs or public docs (so that I could see them more in practice). But I'm also very curious about the authors views on LLMs writing docs. For example the team I'm in has historically been very bad at documentation, and when I joined (which was before the team's uptake of LLMs) my passion for good documentation drove me to want to change that.However, the struggle now is there's still a similar lack of care in the team for good docs, despite the team's awareness of needing it, so the current state of affairs is to write docs using LLMs with very little oversight, and I get a lot of pushback for wanting to improve this. With the usual response being to just use an LLM to read the docs instead."
+          "On a similar note, idle ChatGPT or Claude tabs take up around half a GB each i my browser... Something about vibecoding culture seems to cause people to not care about bloat and resource usage.",
+          "FWIW the Juggler code agent is also a Go desktop app, including both of those SDKs (plus Gemini and many more annoying bloated SDKs and dependencies...) but I managed to keep the download size for all the platforms down at around 30MB: [https://github.com/juggler-ai/juggler/releases/]I did hit the same issue, and it turned out that 'html/template' was only one of four things disabling method pruning. Others were gRPC's 'x/net/trace' (dragged in by Google's genai SDK), our GUI framework's reflection-based method binding, and worst offender: genai ships its test record/replay client in non-'_test.go' files. The package-level go-cmp comparers call 'reflect.Type.Method', so just importing genai keeps most of the OpenAI and Anthropic SDKs' unused methods in your binary. After getting rid of all this, the juggler binary went from >120 MB to 80 MB",
+          "Hey, I’d really recommend not using the SDK. I built an agent harness in Go, and just using the api directly (including streaming) for seven providers took only 4,331 lines.Looks like it adds just 0.2 mb to the binary. You probably can have AI one shot this and you can also use my open source code as well"
         ]
       }
     },
     {
-      "id": "50876124",
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
+      "id": "50907779",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
       "source": "Hacker News",
-      "published_at": "2026-12-13T13:22:22+00:00",
-      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
-      "score": 424,
-      "comments": 471,
-      "discussion_url": "https://news.ycombinator.com/item?id=50876124",
+      "published_at": "2026-12-15T17:26:23+00:00",
+      "summary": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "score": 80,
+      "comments": 20,
+      "discussion_url": "https://news.ycombinator.com/item?id=50907779",
       "extra": {
         "top_comments": [
-          "- Late Night Linux. https://latenightlinux.com/ Late Night Linux is a family of podcasts about Linux, open source software, systems administration, development, and cloud. Typically episodes are 30 minutes or less of fairly focused discussion on news and community topics.- Radio War Nerd. https://www.patreon.com/cw/radiowarnerd focusing on military history, geopolitics, elections, and the weirder corners of conflict.- Irish History Podcast. https://www.irishhistorypodcast.ie/ covers everything from the Norman invasion and the Great Famine to the War of Independence and the Troubles.- In Our Time. https://www.bbc.co.uk/programmes/b006qykl/episodes/downloads In Our Time explores the ideas, people and discoveries that have shaped our world, spanning history, philosophy, religion, science, literature, art and culture. Guests are almost always aching academics and specialists in their field.- Behind the News. https://www.leftbusinessobserver.com/Radio.html A long-running radio show and podcast hosted by economic journalist Doug Henwood, focusing on the overlap between economics and politics from local to global levels",
-          "This year, Robin Pearson finished his 1000-year long epoch The History of Byzantium: https://thehistoryofbyzantium.com/The entire podcast is extremely detailed and well narrated, and unlike its older sister The History of Rome it does not peter out towards the end. The outstanding narrative arcs are the ones with the first bout of the Justinianic Plague, the last Romano-Persian war, the Seljuk conquest of Anatolia and the civil war after Manzikert, the entirety of the Crusades and the sack of Constantinople, the 14th century Palaiologan civil war, and of course the Ottoman conquest of Constantinople.I extremely recommend it if you like history or uni-person podcasts with long narratives and an acceptably low amount of humour, regardless of whether you listened to The History of Rome or not.",
-          "History of Philosophy without any gaps (https://historyofphilosophy.net/) is one of my all-time favorites. Recently, they added a Philosophy in China series (https://historyofphilosophy.net/podcast/china) that I've been enjoying."
+          "\"fast\" always comes at the cost of fragmentation, when you split a block you found quickly instead of looking for a better sized block elsewhere.But on the other hand, fragmentation is not an issue for short-lived alloc/free cycles, which is where you need a fast alloc.For the author, what would be great would be to publish a wastage % at a block size and run it past a distribution of alloc sizes you're optimized to.There's a particular shape each allocator does really well in, jemalloc for lots of threads or Hoard for efficiency or talloc for zero-copy copies.In my youth, I spent several weeks adding padding[1] to an allocator to make it faster but worse at utilizing all the memory.[1] - https://notmysock.org/blog/php/apc-and-40bytes",
+          "\"for game engines, servers and compute workers with predictable memory demand\"This reminds me of the time we had some research project's C code with such bad malloc patterns that I wrote a custom malloc specifically optimized for that use case. But this one is way more general.",
+          "TCMalloc benchmark is faster 13/18 times - explain what you mean by 50-90% faster?"
         ]
       }
     },
     {
-      "id": "50880426",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
+      "id": "50905672",
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
       "source": "Hacker News",
-      "published_at": "2026-12-13T19:58:37+00:00",
-      "summary": "What are you working on? What have you been curious about lately?",
-      "score": 340,
-      "comments": 1123,
-      "discussion_url": "https://news.ycombinator.com/item?id=50880426",
+      "published_at": "2026-12-15T14:54:02+00:00",
+      "summary": "This Weight Does Not Spark Joy",
+      "score": 78,
+      "comments": 8,
+      "discussion_url": "https://news.ycombinator.com/item?id=50905672",
       "extra": {
         "top_comments": [
-          "Ik working on a couple of things, one of these is my reporting stack: https://erdesigns.be/reporting. I'm also working on a companion for document ingestion, which will see a first release this month.It's not something completely new, but rather something I've been working on for quite a few years now, where I built the first version in Pascal (Delphi). This is probably the 5th or 6th rewrite - where I used the learnings and failures from earlier ones to build what is there now.That is also the reason it's closed source - I spent a'lot of time, and also money (buying hardware, buying spec documents).",
-          "I've been working on Personal Reach which is a major passion project of mine, both in terms of its business value and giving back to the community/world.Recently, I launched my first consumer-facing MCP product, which includes pay-gated (credit-based) features and agentic payment support, which I'm super excited about because it's obviously core in the emerging future we're in: 1) Payment is outcome-based; 2) Fully agentic means you don't have to open the app or even create an account - you can stay in your preferred agent end to end.For the curious souls interested in checking that out: https://www.personalreach.ai/job-contact-connectorDocs: https://www.personalreach.ai/job-contact-connector/docsAnd of course, feedback is most appreciated!",
-          "Recently added an MCP to SkaldMaps, my location intelligence platform that gives you 400+ attributes (with a ton of custom KPIs, since there's endless ACS wrappers already) per ZIP/place to find a place to move to/invest in: https://skaldmaps.com/mcp/It's a pretty neat use case for LLMs. It lets you ask natural language questions about places, like \"What's Sandy Springs, GA like\" or form a full query to get a custom list of places based on your requirements and preferences, without having to use the web UI (it stores results there, so you can always do so later).Since SkaldMaps has percentiles for each attribute (state and nationwide), you can really nerd out with the robot a bit. For me, it usually starts by listing attributes + percentiles and then comes up with (again, natural language) conclusions."
+          "The author’s discussion of gated activations misses the most commonly used gated activation these days which is SwiGLU. Nobody uses sigmoid activations any more because the gradients saturate making learning difficult. SwiGLU kinda learns a gate and a value function, but the output is the product so in a sense they’re both value.",
+          "Not an LLM researcher, so take the following opinion with a grain of salt. Reading all these inside-baseball discussions about parameters and weights, it strikes me that the people building these LLMs are less like scientists and more like witchdoctors, tweaking this and tweaking that. The models sometimes work surprisingly well given enough compute, and they're raising a lot of money, but their makers don't seem to understand how these parameters and weights are producing certain characteristics. As a result, it's hard for me to take their discussions seriously.It's not just me; some AI insiders are also skeptical. Prof. Rodney Brooks writes: [1]:A common element [...] is the use of massive amounts of data for machine learning to drive promised products. They are less engineered in a traditional way. Rather they are given lots of data and the black-box machine learning algorithms learn billions of weights in a network and that is where the intelligence of the systems is expected to lie. Interpreting those weights is something that is being researched, but is not well understood. It is less like designing a high performance automobile with lots of engineering, and more like buying a random horse and training it, hoping that it will be well behaved and do what you want it to do. I call this the era of big learning. As with all eras in all technologies this one will eventually be replaced with something else at some point.[1] https://www.robust.ai/news/rodney-brooks-on-parallels-betwee..."
         ]
       }
     },
     {
-      "id": "50888073",
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "id": "50905922",
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "source": "Hacker News",
-      "published_at": "2026-12-14T10:40:24+00:00",
-      "summary": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "score": 188,
-      "comments": 95,
-      "discussion_url": "https://news.ycombinator.com/item?id=50888073",
+      "published_at": "2026-12-15T15:13:59+00:00",
+      "summary": "Perplexity: The Browser in the Agent API",
+      "score": 67,
+      "comments": 40,
+      "discussion_url": "https://news.ycombinator.com/item?id=50905922",
       "extra": {
         "top_comments": [
-          "It’s crazy. I still try to review all the output of agents. When I got into opensource I learned to love code reviews. They always allowed me to grow by reading other people’s coding styles, data structures, abstractions, memory management and much more.For vibe-coded output that felt right at first a while ago. I treated the LLM like a beginner that could implement the boring parts quickly.Nowadays I can’t stand modern frontier LLMs. I feel a lot more productive though but my mental load shifted from solving problems to dealing with stubborn LLMs. The latter being more exhausting while achieving goals, getting projects done still feels good.Noticing that all these harnesses are vibe-coded without much focus on quality makes me question whether I should drop out entirely. If the tools are not well-maintained we may very well bootstrap our computers from a prompt in Open Firmware one day but that future feels like it leaves no room for human creativity.",
-          "Par for the course unfortunately. Here's Codex:https://github.com/openai/codex/issues/28224Note the calculations about SSD wear",
-          "For a great workflow with agents locally using pi with herdr app has been a game changer. If you are someone who's a long time tmux user and likes using terminals, herdr is the one of the few that seem to fully reproduce the exact terminal experience so all your TUI key bindings, UX behaviors from pi extension that you love from terminal are preserved. This is why it wins over most other pi \"emulators\". Herdr is very useful over Tmux because it provides great bindings of environment variables to terminal shell processes and a great CLI to let your agent control the panes. You can get browser use using open code's browser plugin.There is no bloat, no regressions, no super heavy VMs and data logging in the background. I run pi inside a v86 like VM(or gondolin if you are pi fan) that manages all the I/O requests using access rule code on the host."
+          "I'm building something similar called REL (https://rel.me), a browser for AI agents that runs locally on your Mac, with a native macOS frontend and a Rust backend.It's built on a patched version of Chromium and supports persistent, isolated sessions, each with its own proxy and fingerprinting protections. You can connect your existing agents via MCP, the CLI, or Python.",
+          "I've installed ketch in pi and I'm not sure why I'd need more."
         ]
       }
     }
