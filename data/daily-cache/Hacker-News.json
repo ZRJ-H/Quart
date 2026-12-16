@@ -1,145 +1,147 @@
 {
-  "cached_at": "2026-12-16T03:44:10.578548+08:00",
+  "cached_at": "2026-12-16T19:51:06.326790+08:00",
   "articles": [
     {
-      "id": "50906571",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "id": "50909348",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T16:03:32+00:00",
-      "summary": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 1037,
-      "comments": 489,
-      "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+      "published_at": "2026-12-15T19:14:36+00:00",
+      "summary": "OpenPilot 1.0",
+      "score": 917,
+      "comments": 319,
+      "discussion_url": "https://news.ycombinator.com/item?id=50909348",
       "extra": {
         "top_comments": [
-          "Their notes to Apple below.-----I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.I found and reported this vulnerability on 24/07/2026, that's FIVE months ago! Since then it looks like nothing has happened, the report hasn't moved and the Fall 2026 fix estimate just disappeared one day.I have not shared this exploit with anyone, yet at least two different people also have it in hand. I wanted to just get a bounty and go down the good path, but I cannot do that anymore. I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it.If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn't be forced to drop it as a 0 day.",
-          "The Apple we all know would put this person on some list and ignore all reports from them forever.In my experience with reporting serious bugs (not security vulnerabilities), Apple takes its own time to act. It may not even act on some bugs for years. Once you file a bug report, it goes into some black hole. In some odd circumstances, there may be a vague “fix planned for a future OS release” comment. But that future release could be several months or years away.I don’t like the fact that Apple spends hardly any time on QA and worse still, doesn’t even act on free labor provided by external users when issues are reported.The highly secretive and isolated nature of teams within Apple make maintaining quality a lot harder. And we see evidence of that more and more often. With AI making it easier than before to find vulnerabilities, Apple may become inundated with reports and become totally paralyzed, because the company was not geared to attend to issue reports even before AI.",
-          "Apple really needs to shake things up with their software division. There are resources mismanagement from the Top."
+          "I got a comma earlier this year since my commute changed to stop-and-go on the freeway, and my car's lanekeep is unpleasant [1] and its adaptive cruise control puts itself on hold every time it comes to a complete stop, requiring button pushing to go again [2].The comma is probably the single-best quality-of-life improvement [3] I've ever had, for the cost.[1] It's more of a \"don't leave the lane\" than a \"keep in the middle of the lane\", so it ping-pongs horrifyingly between edges until I cancel it.[2] At time of writing, I'm using the SunnyPilot fork, which has an override for my specific car for this specific thing.[3] I have no interest in comma, commercial or otherwise. It just improved my day enough that I felt the urge to write this.",
+          "I'm much more worried about their safety record. They've been involved in at least 2 crashes and 3 fatalities so far. [1][1] https://static.nhtsa.gov/odi/inv/2026/INOA-PE26007-17274.pdf",
+          "> Learned end-to-end from 10 Million Minutes of human driving.10M minutes doesn't seem like a lot.This is a cool project and I'm a big fan of Comma.ai and George Hotz but I think comma really needs to figure out a way to exponentially increase the training data set.The edge cases are in the exceptions and 10M minutes wont cover enough edge cases."
         ]
       }
     },
     {
-      "id": "50906074",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
+      "id": "50913048",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T15:26:14+00:00",
-      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information",
-      "score": 342,
-      "comments": 269,
-      "discussion_url": "https://news.ycombinator.com/item?id=50906074",
+      "published_at": "2026-12-16T00:36:57+00:00",
+      "summary": "https://web.archive.org/web/20261216004833/https://openintel...",
+      "score": 870,
+      "comments": 294,
+      "discussion_url": "https://news.ycombinator.com/item?id=50913048",
       "extra": {
         "top_comments": [
-          "Stay curious.One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.)",
-          "It's hard because there is a conflict between the following:1. If you don't spend any time actually doing the work you can't really understand what's going on (classic problem of people management). Thus you probably should spend some time manually coding/building.2. When you work on heavily-vibed AI codebases it can be quite challenging as a human to understand and it feels unsatisfying to make changes when you know some agent is going to radically change everything 5 min later anyway. Thus you have low motivation to do #1.3. Because AI is likely to get better at this, it's not clear what the work will look like in 1, 2, 5 years. We just had a radical shift the past year from AI as coding assistant to actually doing almost all the coding itself. We could have another radical shift in the next few years, or maybe we will plateau and stay at this level longer. Since we don't know this we can't really tell what skills are valuable longer term, so #1 might not even matter.",
-          "This is exactly what happened when calculators became a thing, then personal computers, etc.Probably abacuses (abaci?), as well.Learn to use the new tools. Your brain is a powerful, flexible organ that no AI has even the remotest chance of beating, but it has limitations that are patched by the AI.Let the AI become an extension of your brain. Make it a force multiplier. Your brain, running AI, will beat the pants off the folks that just let the AI do all their thinking for them.That's what we meatbags have been doing for thousands of years, and will probably continue to do, for thousands more.Good luck, and Godspeed. Onward and upward."
+          "It's kinda working well as is, similar to (and better than) copyright - you get some level of exclusively for your efforts but eventually you get distilled and contribute to the public domain (which is the source of all the training data anyway)",
+          "Open models are great! but so far there are only a handful of companies whose incentives align with open weight models.- Nvidia (more GPU sales) - Thinking Machines (more posttraining of models through them) - Baseten, Modal etc. (more infernce spend)but none of them are \"frontier labs\" or creators in the league of Deepseek or Alibaba. unfortunately, Meta, AWS, Microsoft are all lagging behind by a lot. hopefully there's more push from the leaders in those orgs for open models.",
+          "Were it me, I'd wait until after January to approach congress. There will be a much higher likelihood of something actually getting done."
         ]
       }
     },
     {
-      "id": "50906148",
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
+      "id": "50912948",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "Hacker News",
-      "published_at": "2026-12-15T15:31:05+00:00",
-      "summary": "ZRuby: A Ruby Implementation in Zig",
-      "score": 112,
-      "comments": 21,
-      "discussion_url": "https://news.ycombinator.com/item?id=50906148",
+      "published_at": "2026-12-16T00:26:59+00:00",
+      "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 746,
+      "comments": 200,
+      "discussion_url": "https://news.ycombinator.com/item?id=50912948",
       "extra": {
         "top_comments": [
-          "I can see the following strategy working out:* 1. A new Ruby implementation that supports something like 95-99% of Ruby features, leaving out the slowest offenders* 2. Have a faster alternative for most of these left out slow features, with a clear map and explanation of how to port existing code* 3. Offer something analogous to patch-package in the JavaScript ecosystem, specifically for ZRuby.* 4. Run an AI agent to port the codebase to new ZRuby",
-          "Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum:https://ziggit.dev/t/zruby-aaron-patterson-tenderlove-is-wri...I'll write in more depth over the holiday break (this project is a hobby project).",
-          "so its a Zig implementation but the parser is C and the garbage collector is in Rust? what a mix! I myself have been recently contributing to the pure-Rust mruby/edge VM ( https://github.com/mrubyedge/mrubyedge ) and vibecoded a pure-Rust ruby compiler to accompany it ( https://github.com/Dahrkael/carnelian-compiler ) to use them in a WASM targeted game engine I'm making (so I don't have to deal with emscripten).always good to have ruby news"
+          "> Update: LG got back to us> LG informed us that they had issued a firmware update (version 43.22.38) on December 1st. We tested it and this update does now appear to fix judder when playing real-world content. The judder function within this firmware also no longer references RTINGS. The SDR brightness and white balance functions in the firmware do still reference RTINGS. We will perform a retest for judder on these affected TVs and update the reviews accordingly.> Also, for full context and transparency, we have been in contact with LG since May 2026 regarding their TVs' poor judder performance, with our standard practice being to retest a product if a firmware fix is issued. Their firmware updates had not resolved judder issues with real-world content up to version 43.21.62.> Here is their official statement:> \"At LG Electronics, our top priority is delivering a superior and consistent picture quality experience to consumers. To achieve this, we continuously develop picture-quality technologies designed for diverse content and real-world viewing environments. Evaluations and feedback from specialized testing organizations such as RTINGS serve as important reference points in this product improvement process.> The RTINGS-related code names identified in this review were also used while incorporating improvements identified during the evaluation process into our technical development; these names do not indicate features designed to operate solely in specific test environments or exclusively to produce favorable evaluation results. The related picture-quality enhancement technologies also apply to ordinary consumer viewing environments and are intended to optimize motion, color reproduction, and brightness to provide clearer and more vivid picture quality when watching real-world content.> The ultimate goal of LG Electronics' picture-quality improvements is not to raise specific evaluation scores, but to enhance the tangible picture-quality value that consumers experience in their everyday viewing environments. Moving forward, we will continue to respect the objective evaluations of specialized testing organizations and reflect them in our ongoing R&D and product improvements to deliver an even more reliable picture quality experience to consumers.\" — LG Electronics, statement to RTINGS, December 14, 2026",
+          "Well this be considered fraud or do the manufacturers have wiggle room that they technically never made claim to what the third party benchmarks discover?Few cheats will ever rise to Dieselgate notoriety, but now I have to wonder just how many metrics have been secretly gamed over the years.",
+          "Do these tests actually make sense or is it more like they are gaming a bad test because they dont want to lose points on the benchmarks but the benchmarks are really stupid.I dont know about the judder thing, but expecting tvs to detect 480p content that was upscaled to 4k, downscale it to 480p and reupscale it to 4k with a different algorithm sounds absolutely insane to me."
         ]
       }
     },
     {
-      "id": "50906936",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "id": "50911482",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T16:30:49+00:00",
-      "summary": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "score": 97,
-      "comments": 65,
-      "discussion_url": "https://news.ycombinator.com/item?id=50906936",
+      "published_at": "2026-12-15T22:07:20+00:00",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+      "score": 455,
+      "comments": 138,
+      "discussion_url": "https://news.ycombinator.com/item?id=50911482",
       "extra": {
         "top_comments": [
-          "I am upset regarding this. I understand that it makes sense for them to do it, as people can abuse the web interface and connect it to github and use an unreasonable amount of tokens. I imagine I'd make the same decision were I in their shoes.But it destroys an entire class of use for me. I used ChatGPT as a research tool, a search tool, and answering random questions that come to me. But if given the choice between that and Codex, I'm going to choose Codex and drop my use of the website to near 0.Except if given the choice between a degraded ChatGPT sub and Anthropic, I think Anthropic have better models. I had two ChatGPT plus accounts which I've now cancelled over this. I'm taking that money and increasing the amount I spend with Anthropic.There's an interesting psychological phenomenon here because Anthropic never offered separate usage buckets, but some how it feels worse to have something taken away than to never have had it at all. I'm just going to move over to using Gemini for the things I was using ChatGPT for.",
-          "It's harder to use a gorillion tokens in the Chat web interfaces than agent harnesses, but you can, and they continue to push the limits of what you can create in the web apps. So in that regard it makes sense.But my actual usage, where I do all my work in an agent harness, and the Chat interfaces have largely replaced web search, make it really awkward to just suddenly have my normal web search gone every time my agent is limited. Claude has done this forever and it has meant I default to ChatGPT instead of Claude for normal searches. Which is not my preference.With ChatGPT also doing it, idunno, I guess I'll use Gemini for web search type work, if it's any good? They'll probably do it too at some point.I am still a happy Kagi subscriber for ACTUAL web searches. So maybe I should just use their LLM offering for that stuff.",
-          "The bistromathics continue.After over a year the balance is: some weeks you don’t do a lot and burn through credits like it’s nothing. Other weeks you work your ass off with dozens of tasks and projects and it only eats 20% and have three resets nearing expiry.Overall full time office usage for the 200 euro plan has been sort of steady in getting through a week, all the other stuff around it exists."
+          "Decision models are really interesting because you need to look for \"decision-model-shaped problems\" to really utilize them.The problem has been, at least for me, that since Jev is (very probably) Qwen 3.5 (https://modaic.dev/blog/latency-doesnt-lie) and Qwen is (very probably) heavily benchmaxxed, Jev has not performed well on the out-of-distribution tasks I have thought of for it.But with google, I feel that they focus a lot more on model fundamentals, have a great pre-training team, and often wins in the out-of-distribution tasks.So I really have faith that Google will end up winning in the system one model wars.",
+          "One of my projects is a Latin language audio book site[0] where I get my Latin tutor to record some of my favorite 19th-century readers, and then enrich the underlying text with a bunch of linguistic metadata.As part of this enrichment, I attempt to determine why a particular word is in a given grammatical case. Like exactly what kind of ablative are we dealing with -- means, manner, accompaniment, agent, separation, comparison, time, etc.I have some benchmarks around this task with an accepted rubric, that I would test various frontier LLMs on, trying to find the sweet spot between price and performance. Ultimately I ended up paying more for performance.I got an idea that decision models could do this much faster and much cheaper, so ever since gemini-decision-1 dropped, I've been keeping score.Results by grammatical case (higher is better) Case GD2 JEV GD1 Luna ----------------------------------------- Genitive 78.12 25.00 5.88 13.33 Dative 100.00 33.33 13.79 40.00 Accusative 85.71 50.52 18.75 10.17 Ablative 88.66 45.10 22.02 14.71 ----------------------------------------- Overall 86.61 45.25 17.73 12.44 I might end up replacing Argon, as GD2 is now pretty competitive, and much faster and cheaper. Case Argon DeepSeek GD2 ------------------------------------- Genitive 90.62 75.00 78.12 Dative 92.31 95.83 100.00 Accusative 96.24 91.80 85.71 Ablative 100.00 96.94 88.66 ------------------------------------- Overall 96.47 91.99 86.61 Cost $7.23 $2.18 $1.17 [0]: fabulae.orbilii.com",
+          "Google's models remain the only ones that do really well on my personal image extraction \"what type / year coin is this\" thing. This one nailed the coins I checked individually, so I ran it across a larger dataset and it got about 93% accuracy for both year and type. I may have used it a little wrong - I sent a list of 130 possible years and had it assign one. But far better than anything else of comparable cost.The one drawback is that it still cost about 2x what gemini-2.5-flash-lite did, though I could probably get it to be the same if I were smarter about that year list. On the other hand, 188 images cost me all of $0.05, so we're not talking insane amounts here."
         ]
       }
     },
     {
-      "id": "50906767",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "id": "50915069",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "source": "Hacker News",
-      "published_at": "2026-12-15T16:19:24+00:00",
-      "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "score": 96,
-      "comments": 35,
-      "discussion_url": "https://news.ycombinator.com/item?id=50906767",
+      "published_at": "2026-12-16T04:54:00+00:00",
+      "summary": "I figured out how to handle cell phones in my classroom",
+      "score": 389,
+      "comments": 307,
+      "discussion_url": "https://news.ycombinator.com/item?id=50915069",
       "extra": {
         "top_comments": [
-          "On a similar note, idle ChatGPT or Claude tabs take up around half a GB each i my browser... Something about vibecoding culture seems to cause people to not care about bloat and resource usage.",
-          "FWIW the Juggler code agent is also a Go desktop app, including both of those SDKs (plus Gemini and many more annoying bloated SDKs and dependencies...) but I managed to keep the download size for all the platforms down at around 30MB: [https://github.com/juggler-ai/juggler/releases/]I did hit the same issue, and it turned out that 'html/template' was only one of four things disabling method pruning. Others were gRPC's 'x/net/trace' (dragged in by Google's genai SDK), our GUI framework's reflection-based method binding, and worst offender: genai ships its test record/replay client in non-'_test.go' files. The package-level go-cmp comparers call 'reflect.Type.Method', so just importing genai keeps most of the OpenAI and Anthropic SDKs' unused methods in your binary. After getting rid of all this, the juggler binary went from >120 MB to 80 MB",
-          "Hey, I’d really recommend not using the SDK. I built an agent harness in Go, and just using the api directly (including streaming) for seven providers took only 4,331 lines.Looks like it adds just 0.2 mb to the binary. You probably can have AI one shot this and you can also use my open source code as well"
+          "It’s really curious and surprising how different peoples experiences (or memories) of high-school (or thereabouts) are.There’s tons of people who are surprised by this article in a “why couldn’t the teacher just ban them outright in the first place” way, and I’m surprised that they thought this was ever viable?Did people in your classes not do a tons of things that were disallowed/discouraged by teachers? Nobody was gossiping? Nobody was passing notes? Covertly listening to music during boring classes? Nobody just idly doodled in their notebook? Read other books? Do homework for other classes? Did they actually stop when called out? No “pretend to listen for five minutes then stop paying attention again soon”?Phones are (probably, maybe, irrelevant to the point I’m trying to make) worse than all of those, but I’m surprised that people are suggesting “the teacher should just tell them to stop” as an actual “solution”.",
+          "> Apparently, what they needed most was a speech that said “do what I do,” not just “do what I say.”I also have this with management. I respect them way more when they do that",
+          "I love it how you got buy in from the youngsters. It is a smart and powerful way to solve this problem.Let's not forget the real issue. We, the parents, should not give our children smart phones. We know the dangers, we are the addicts, and yet we give our children the phones that are cool.When my children grew up we used a simple measure. The first phone, we bought for them. It was the cheapest, simplest, least cool device we could get. They would get it when they were 12 and had to bike longer distances to school (NL). If they wanted a cool phone, they had to find a job and save the money for it themselves.The result? They are now adults, don't care much about their phones, and use it as utility, not as a lifeline."
         ]
       }
     },
     {
-      "id": "50907779",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
+      "id": "50910525",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
       "source": "Hacker News",
-      "published_at": "2026-12-15T17:26:23+00:00",
-      "summary": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "score": 80,
-      "comments": 20,
-      "discussion_url": "https://news.ycombinator.com/item?id=50907779",
+      "published_at": "2026-12-15T20:48:44+00:00",
+      "summary": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "score": 375,
+      "comments": 107,
+      "discussion_url": "https://news.ycombinator.com/item?id=50910525",
       "extra": {
         "top_comments": [
-          "\"fast\" always comes at the cost of fragmentation, when you split a block you found quickly instead of looking for a better sized block elsewhere.But on the other hand, fragmentation is not an issue for short-lived alloc/free cycles, which is where you need a fast alloc.For the author, what would be great would be to publish a wastage % at a block size and run it past a distribution of alloc sizes you're optimized to.There's a particular shape each allocator does really well in, jemalloc for lots of threads or Hoard for efficiency or talloc for zero-copy copies.In my youth, I spent several weeks adding padding[1] to an allocator to make it faster but worse at utilizing all the memory.[1] - https://notmysock.org/blog/php/apc-and-40bytes",
-          "\"for game engines, servers and compute workers with predictable memory demand\"This reminds me of the time we had some research project's C code with such bad malloc patterns that I wrote a custom malloc specifically optimized for that use case. But this one is way more general.",
-          "TCMalloc benchmark is faster 13/18 times - explain what you mean by 50-90% faster?"
+          "I skimmed and searched but it seems like: 1. They sell the ads based on personal data if you agree to allow it. 2. They train ai models on anonymized data. (Which is not really possible to do thoroughly)If this is correct then, it could be worse. It is not great though, and i have no idea how clear or pushy the \"let us sell ads based on your hemeroids\" permission request is. Definitely worth watching out about.",
+          "I don’t understand how anyone needs an app. My doctor sends the prescription to a CVS location. They text me when it’s ready for pick up. I arrive at the store, type in my name and birthdate and collect my meds. A few months later CVS texts me again that the refill is also ready for pickup. Repeat. I have never installed the CVS app; in fact it didn’t occur to me that there is an app. What features of the app am I missing?",
+          "> If you do not agree, do not use the PHR Services.> We will not engage in any sales, sharing, or targeted advertising involving your Personal Information unless you provide consent."
         ]
       }
     },
     {
-      "id": "50905672",
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "id": "50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T14:54:02+00:00",
-      "summary": "This Weight Does Not Spark Joy",
-      "score": 78,
-      "comments": 8,
-      "discussion_url": "https://news.ycombinator.com/item?id=50905672",
+      "published_at": "2026-12-15T21:57:34+00:00",
+      "summary": "AI was cheap until we couldn't work without it",
+      "score": 274,
+      "comments": 310,
+      "discussion_url": "https://news.ycombinator.com/item?id=50911359",
       "extra": {
         "top_comments": [
-          "The author’s discussion of gated activations misses the most commonly used gated activation these days which is SwiGLU. Nobody uses sigmoid activations any more because the gradients saturate making learning difficult. SwiGLU kinda learns a gate and a value function, but the output is the product so in a sense they’re both value.",
-          "Not an LLM researcher, so take the following opinion with a grain of salt. Reading all these inside-baseball discussions about parameters and weights, it strikes me that the people building these LLMs are less like scientists and more like witchdoctors, tweaking this and tweaking that. The models sometimes work surprisingly well given enough compute, and they're raising a lot of money, but their makers don't seem to understand how these parameters and weights are producing certain characteristics. As a result, it's hard for me to take their discussions seriously.It's not just me; some AI insiders are also skeptical. Prof. Rodney Brooks writes: [1]:A common element [...] is the use of massive amounts of data for machine learning to drive promised products. They are less engineered in a traditional way. Rather they are given lots of data and the black-box machine learning algorithms learn billions of weights in a network and that is where the intelligence of the systems is expected to lie. Interpreting those weights is something that is being researched, but is not well understood. It is less like designing a high performance automobile with lots of engineering, and more like buying a random horse and training it, hoping that it will be well behaved and do what you want it to do. I call this the era of big learning. As with all eras in all technologies this one will eventually be replaced with something else at some point.[1] https://www.robust.ai/news/rodney-brooks-on-parallels-betwee..."
+          "AI looked cheap when we thought that we could spend $10 and produce something worth $100. It doesn’t look so cheap once we realized that anyone can produce that thing for $5 now so it’s not worth $100 anymore.",
+          "I'm not too worried, dollar per token will continue to fall as intelligence per token continues to rise. This is too useful of a technology, too easy to provide as a utility, and costs will asymptotically approach the cost of the electricity and hardware used to provide it. Intelligence is going to be plentiful and dirt cheap. We are still in the early days.",
+          "I think this is just an example of Jevons paradox. AI got hugely less expensive per task, so we're using it for many more or bigger tasks, with the effect of spending more money in total."
         ]
       }
     },
     {
-      "id": "50905922",
-      "title": "Perplexity: The Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "id": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T15:13:59+00:00",
-      "summary": "Perplexity: The Browser in the Agent API",
-      "score": 67,
-      "comments": 40,
-      "discussion_url": "https://news.ycombinator.com/item?id=50905922",
+      "published_at": "2026-12-16T03:26:39+00:00",
+      "summary": "AI attack tools are making margin calls on tech debt",
+      "score": 255,
+      "comments": 177,
+      "discussion_url": "https://news.ycombinator.com/item?id=50914441",
       "extra": {
         "top_comments": [
-          "I'm building something similar called REL (https://rel.me), a browser for AI agents that runs locally on your Mac, with a native macOS frontend and a Rust backend.It's built on a patched version of Chromium and supports persistent, isolated sessions, each with its own proxy and fingerprinting protections. You can connect your existing agents via MCP, the CLI, or Python.",
-          "I've installed ketch in pi and I'm not sure why I'd need more."
+          "It’s hard to see a long-term solution to these AI tools dramatically expanding the surface area for attacks while keeping the internet open and connected.Is reducing internet exposure the only way to stay secure 5 years from now? Airgap everything sensitive and go on-prem? Stop trusting cloud or third-party solutions? Little to no IoT connected devices?",
+          "This most likely tried hitting us last weekend:https://x.com/GruPiotr/status/2133158760432492814 https://x.com/GruPiotr/status/2132800531013738819 https://x.com/GruPiotr/status/2132451869427450197",
+          "There is one good point which is highlighted in the article: while AI attack tools or AI attackers have tools which are automated and can think of the next vulnerability on the basis of feedback from the last one, the responses to those tools are still pretty much manual which is causing a lot of chaos.In my org as well, we had to spend a good amount of time firefighting a few such instances."
         ]
       }
     }
