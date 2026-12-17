@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-16T19:51:06.326790+08:00",
+  "cached_at": "2026-12-17T14:19:47.332416+08:00",
   "articles": [
     {
-      "id": "50909348",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
+      "id": "50924202",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T19:14:36+00:00",
-      "summary": "OpenPilot 1.0",
-      "score": 917,
-      "comments": 319,
-      "discussion_url": "https://news.ycombinator.com/item?id=50909348",
+      "published_at": "2026-12-16T18:58:40+00:00",
+      "summary": "The end of Anna's Archive",
+      "score": 2778,
+      "comments": 681,
+      "discussion_url": "https://news.ycombinator.com/item?id=50924202",
       "extra": {
         "top_comments": [
-          "I got a comma earlier this year since my commute changed to stop-and-go on the freeway, and my car's lanekeep is unpleasant [1] and its adaptive cruise control puts itself on hold every time it comes to a complete stop, requiring button pushing to go again [2].The comma is probably the single-best quality-of-life improvement [3] I've ever had, for the cost.[1] It's more of a \"don't leave the lane\" than a \"keep in the middle of the lane\", so it ping-pongs horrifyingly between edges until I cancel it.[2] At time of writing, I'm using the SunnyPilot fork, which has an override for my specific car for this specific thing.[3] I have no interest in comma, commercial or otherwise. It just improved my day enough that I felt the urge to write this.",
-          "I'm much more worried about their safety record. They've been involved in at least 2 crashes and 3 fatalities so far. [1][1] https://static.nhtsa.gov/odi/inv/2026/INOA-PE26007-17274.pdf",
-          "> Learned end-to-end from 10 Million Minutes of human driving.10M minutes doesn't seem like a lot.This is a cool project and I'm a big fan of Comma.ai and George Hotz but I think comma really needs to figure out a way to exponentially increase the training data set.The edge cases are in the exceptions and 10M minutes wont cover enough edge cases."
+          "Sad news indeed, as it was a hugely valued resource for numerous groups of people, from researchers to the general public.Unfortunately, I don't think that many people are hosting those torrents. If more people thought like me at the time, one frustration I've had with their torrenting system (and which prevented me from contributing/sharing) what that torrents were not categorised sufficiently; I had no intention to host old porn magazines and manga-like materials and it seemed a pain to select only the books / categories / genres I'd be interested in - even if just to help others. But this is essentially what keeps alive even the oldest torrents today: people are doing it because they share an interest beyond the act of file-sharing itself, they care about that file or that digital artefact.Either way, truly a loss for the internet and us all.",
+          "I had the bright idea this time last year after reading one of Anna's blog posts to but 2nd hand server hardware to download and seed some of Anna's archive.I spent about 11,000 euro on a dell r740xd2 with 18 22tb drives.I downloaded all of scihub, ziblib, all the magazines from libgen and some assorted files from annas archive.the server makes a lot of noise and costs about 100 a month in electricity. I'm glad I did it now that it's gone but copies of the data still exist and are being seeded.I just released that i'm not sure if I downloaded their source code! so I'm very slowly getting it to my laptop via the weblink provided.",
+          "For anyone who needs this service, I recommend visiting this site.https://open-slum.org/Z-library and Libgen has most of what Anna's Archive offered, at least for me."
         ]
       }
     },
     {
-      "id": "50913048",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
+      "id": "50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
       "source": "Hacker News",
-      "published_at": "2026-12-16T00:36:57+00:00",
-      "summary": "https://web.archive.org/web/20261216004833/https://openintel...",
-      "score": 870,
-      "comments": 294,
-      "discussion_url": "https://news.ycombinator.com/item?id=50913048",
+      "published_at": "2026-12-16T23:44:46+00:00",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.The bill was opposed by all opposing parties in Canada’s legislature.https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 1034,
+      "comments": 418,
+      "discussion_url": "https://news.ycombinator.com/item?id=50927980",
       "extra": {
         "top_comments": [
-          "It's kinda working well as is, similar to (and better than) copyright - you get some level of exclusively for your efforts but eventually you get distilled and contribute to the public domain (which is the source of all the training data anyway)",
-          "Open models are great! but so far there are only a handful of companies whose incentives align with open weight models.- Nvidia (more GPU sales) - Thinking Machines (more posttraining of models through them) - Baseten, Modal etc. (more infernce spend)but none of them are \"frontier labs\" or creators in the league of Deepseek or Alibaba. unfortunately, Meta, AWS, Microsoft are all lagging behind by a lot. hopefully there's more push from the leaders in those orgs for open models.",
-          "Were it me, I'd wait until after January to approach congress. There will be a much higher likelihood of something actually getting done."
+          "The last paragraph from Windscribe really sums it up. I've emailed my MP. Please do the same. The last couple of years have seen a huge rise in legislation that erodes your privacy and freedom. While you’re busy working to pay bills and afford groceries for your family, the government is fast-tracking new laws that make you less free in your own country. Laws to cut people off from the internet (C-8) and criminalize more speech (C-9) already passed in June 2026. On the horizon are bills to require age verification (likely through face scans and government ID checks) to access social media (C-34) and adult content (S-209). You’re being tracked more and more, and soon enough, you won’t be able to sneeze without the government knowing about it. We urge you to stay informed, write to your representatives, and vote in accordance with your beliefs. We didn’t want to leave, but it’s the only way to stand by our values. We have to leave Canada in order to protect Canadians.",
+          "Yegor from Windscribe here.The saddest part about this whole thing, is that C-22 was tabled in March of this year, and made its rounds through the House and Senate in virtual silence from the media, and the public. People only woke up today, when its all too late.Biggest take away: Follow what your government is doing, and raise alarms early. We tried, but its hard to make people care until the problem is right in front of them. Canadian media also makes amplifying anti-government stances nearly impossible.",
+          "Section 8 of the Charter of Rights and Freedoms states, \"Everyone has the right to be secure against unreasonable search or seizure.\"The worst parts of the bill will likely see Charter challenges. https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/chec..."
         ]
       }
     },
     {
-      "id": "50912948",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "id": "50925154",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
       "source": "Hacker News",
-      "published_at": "2026-12-16T00:26:59+00:00",
-      "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 746,
-      "comments": 200,
-      "discussion_url": "https://news.ycombinator.com/item?id=50912948",
+      "published_at": "2026-12-16T19:58:25+00:00",
+      "summary": "Own Your Phone",
+      "score": 947,
+      "comments": 267,
+      "discussion_url": "https://news.ycombinator.com/item?id=50925154",
       "extra": {
         "top_comments": [
-          "> Update: LG got back to us> LG informed us that they had issued a firmware update (version 43.22.38) on December 1st. We tested it and this update does now appear to fix judder when playing real-world content. The judder function within this firmware also no longer references RTINGS. The SDR brightness and white balance functions in the firmware do still reference RTINGS. We will perform a retest for judder on these affected TVs and update the reviews accordingly.> Also, for full context and transparency, we have been in contact with LG since May 2026 regarding their TVs' poor judder performance, with our standard practice being to retest a product if a firmware fix is issued. Their firmware updates had not resolved judder issues with real-world content up to version 43.21.62.> Here is their official statement:> \"At LG Electronics, our top priority is delivering a superior and consistent picture quality experience to consumers. To achieve this, we continuously develop picture-quality technologies designed for diverse content and real-world viewing environments. Evaluations and feedback from specialized testing organizations such as RTINGS serve as important reference points in this product improvement process.> The RTINGS-related code names identified in this review were also used while incorporating improvements identified during the evaluation process into our technical development; these names do not indicate features designed to operate solely in specific test environments or exclusively to produce favorable evaluation results. The related picture-quality enhancement technologies also apply to ordinary consumer viewing environments and are intended to optimize motion, color reproduction, and brightness to provide clearer and more vivid picture quality when watching real-world content.> The ultimate goal of LG Electronics' picture-quality improvements is not to raise specific evaluation scores, but to enhance the tangible picture-quality value that consumers experience in their everyday viewing environments. Moving forward, we will continue to respect the objective evaluations of specialized testing organizations and reflect them in our ongoing R&D and product improvements to deliver an even more reliable picture quality experience to consumers.\" — LG Electronics, statement to RTINGS, December 14, 2026",
-          "Well this be considered fraud or do the manufacturers have wiggle room that they technically never made claim to what the third party benchmarks discover?Few cheats will ever rise to Dieselgate notoriety, but now I have to wonder just how many metrics have been secretly gamed over the years.",
-          "Do these tests actually make sense or is it more like they are gaming a bad test because they dont want to lose points on the benchmarks but the benchmarks are really stupid.I dont know about the judder thing, but expecting tvs to detect 480p content that was upscaled to 4k, downscale it to 480p and reupscale it to 4k with a different algorithm sounds absolutely insane to me."
+          "Isn’t the reason why bank applications block such “custom” phones is to prevent scams? Where someone can customize the hell out of the phone and it’s unique IDs and possibly stolen cookies and so on? Why bank needs that risk? They would just block such users even at expense of legitimate privacy freaks.",
+          "Amazing!With Anna's Archive closing today I expected to be in a sad mood. This new thing brightened my day again!Overall, the most important ideas are power symmetry (the end user should have equal or more control over code execution post-sale than the manufacturer, never less) and non-discrimination (the choice to wield the power obtained through the first point should be protected from discrimination by apps and services)I'm so glad all this stuff is being taken seriously now!",
+          "Really hope they can make this happen!"
         ]
       }
     },
     {
-      "id": "50911482",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "id": "50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T22:07:20+00:00",
-      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-      "score": 455,
-      "comments": 138,
-      "discussion_url": "https://news.ycombinator.com/item?id=50911482",
+      "published_at": "2026-12-16T19:19:40+00:00",
+      "summary": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 403,
+      "comments": 116,
+      "discussion_url": "https://news.ycombinator.com/item?id=50924548",
       "extra": {
         "top_comments": [
-          "Decision models are really interesting because you need to look for \"decision-model-shaped problems\" to really utilize them.The problem has been, at least for me, that since Jev is (very probably) Qwen 3.5 (https://modaic.dev/blog/latency-doesnt-lie) and Qwen is (very probably) heavily benchmaxxed, Jev has not performed well on the out-of-distribution tasks I have thought of for it.But with google, I feel that they focus a lot more on model fundamentals, have a great pre-training team, and often wins in the out-of-distribution tasks.So I really have faith that Google will end up winning in the system one model wars.",
-          "One of my projects is a Latin language audio book site[0] where I get my Latin tutor to record some of my favorite 19th-century readers, and then enrich the underlying text with a bunch of linguistic metadata.As part of this enrichment, I attempt to determine why a particular word is in a given grammatical case. Like exactly what kind of ablative are we dealing with -- means, manner, accompaniment, agent, separation, comparison, time, etc.I have some benchmarks around this task with an accepted rubric, that I would test various frontier LLMs on, trying to find the sweet spot between price and performance. Ultimately I ended up paying more for performance.I got an idea that decision models could do this much faster and much cheaper, so ever since gemini-decision-1 dropped, I've been keeping score.Results by grammatical case (higher is better) Case GD2 JEV GD1 Luna ----------------------------------------- Genitive 78.12 25.00 5.88 13.33 Dative 100.00 33.33 13.79 40.00 Accusative 85.71 50.52 18.75 10.17 Ablative 88.66 45.10 22.02 14.71 ----------------------------------------- Overall 86.61 45.25 17.73 12.44 I might end up replacing Argon, as GD2 is now pretty competitive, and much faster and cheaper. Case Argon DeepSeek GD2 ------------------------------------- Genitive 90.62 75.00 78.12 Dative 92.31 95.83 100.00 Accusative 96.24 91.80 85.71 Ablative 100.00 96.94 88.66 ------------------------------------- Overall 96.47 91.99 86.61 Cost $7.23 $2.18 $1.17 [0]: fabulae.orbilii.com",
-          "Google's models remain the only ones that do really well on my personal image extraction \"what type / year coin is this\" thing. This one nailed the coins I checked individually, so I ran it across a larger dataset and it got about 93% accuracy for both year and type. I may have used it a little wrong - I sent a list of 130 possible years and had it assign one. But far better than anything else of comparable cost.The one drawback is that it still cost about 2x what gemini-2.5-flash-lite did, though I could probably get it to be the same if I were smarter about that year list. On the other hand, 188 images cost me all of $0.05, so we're not talking insane amounts here."
+          "If you ever put a Time Limit on the Camera app, you'll see that regardless of whether that limit is up, the green dot on the upper right hand corner still appears.When I worked at Apple on the FaceTime team, that privilege or whatever was required to show the green dot, was at the control and helm of whatever app was using the camera. Any process at that level of access (like FaceTime processes) could access the camera, green dot be dammed.I'm sure things have changed, but it might shed light on how these things are really \"enforced\".",
+          "Floored that the camera indicator is not hardware driven, apparently only the iPhone 18 and Duo enforce it...https://security.apple.com/blog/secure-exclaves",
+          "I feel like this should be more up-front in the article:> Apple fixed CVE-2026-86990 on 26 October 2026 in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, macOS 27.2 and 26.7.2, and visionOS 27.2."
         ]
       }
     },
     {
-      "id": "50915069",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "id": "50923985",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "source": "Hacker News",
-      "published_at": "2026-12-16T04:54:00+00:00",
-      "summary": "I figured out how to handle cell phones in my classroom",
-      "score": 389,
-      "comments": 307,
-      "discussion_url": "https://news.ycombinator.com/item?id=50915069",
+      "published_at": "2026-12-16T18:45:47+00:00",
+      "summary": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 321,
+      "comments": 85,
+      "discussion_url": "https://news.ycombinator.com/item?id=50923985",
       "extra": {
         "top_comments": [
-          "It’s really curious and surprising how different peoples experiences (or memories) of high-school (or thereabouts) are.There’s tons of people who are surprised by this article in a “why couldn’t the teacher just ban them outright in the first place” way, and I’m surprised that they thought this was ever viable?Did people in your classes not do a tons of things that were disallowed/discouraged by teachers? Nobody was gossiping? Nobody was passing notes? Covertly listening to music during boring classes? Nobody just idly doodled in their notebook? Read other books? Do homework for other classes? Did they actually stop when called out? No “pretend to listen for five minutes then stop paying attention again soon”?Phones are (probably, maybe, irrelevant to the point I’m trying to make) worse than all of those, but I’m surprised that people are suggesting “the teacher should just tell them to stop” as an actual “solution”.",
-          "> Apparently, what they needed most was a speech that said “do what I do,” not just “do what I say.”I also have this with management. I respect them way more when they do that",
-          "I love it how you got buy in from the youngsters. It is a smart and powerful way to solve this problem.Let's not forget the real issue. We, the parents, should not give our children smart phones. We know the dangers, we are the addicts, and yet we give our children the phones that are cool.When my children grew up we used a simple measure. The first phone, we bought for them. It was the cheapest, simplest, least cool device we could get. They would get it when they were 12 and had to bike longer distances to school (NL). If they wanted a cool phone, they had to find a job and save the money for it themselves.The result? They are now adults, don't care much about their phones, and use it as utility, not as a lifeline."
+          "The 8.4 MiB size of the exfiltration has me wondering if there’s a new dimension of permissions we need for need for access keys: quantityJust like we split out read vs write, restrict tokens to hours or minutes, or even more fine grained, many access patterns already know approximately how much data they will be reading.There’s no reason a temporary access token to be able to download all of history if the intent was fetching some small subset. This is likely more complicated to implement as it involves tracking state at the token level, but may be worthwhile as further defense in depth.",
+          "This should be the level of clarity and transparency when dealing with security incidents. Hashicorp (or better, IBM) take note.",
+          "I thought MB was a typo."
         ]
       }
     },
     {
-      "id": "50910525",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
+      "id": "50925298",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Hacker News",
-      "published_at": "2026-12-15T20:48:44+00:00",
-      "summary": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "score": 375,
-      "comments": 107,
-      "discussion_url": "https://news.ycombinator.com/item?id=50910525",
+      "published_at": "2026-12-16T20:07:25+00:00",
+      "summary": "Gemini Live 1 and Gemini Live Duplex 1",
+      "score": 281,
+      "comments": 110,
+      "discussion_url": "https://news.ycombinator.com/item?id=50925298",
       "extra": {
         "top_comments": [
-          "I skimmed and searched but it seems like: 1. They sell the ads based on personal data if you agree to allow it. 2. They train ai models on anonymized data. (Which is not really possible to do thoroughly)If this is correct then, it could be worse. It is not great though, and i have no idea how clear or pushy the \"let us sell ads based on your hemeroids\" permission request is. Definitely worth watching out about.",
-          "I don’t understand how anyone needs an app. My doctor sends the prescription to a CVS location. They text me when it’s ready for pick up. I arrive at the store, type in my name and birthdate and collect my meds. A few months later CVS texts me again that the refill is also ready for pickup. Repeat. I have never installed the CVS app; in fact it didn’t occur to me that there is an app. What features of the app am I missing?",
-          "> If you do not agree, do not use the PHR Services.> We will not engage in any sales, sharing, or targeted advertising involving your Personal Information unless you provide consent."
+          ">Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding.>Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1). View the developer docs, full model comparison guide, and pricing.>Try Gemini Live 1 in the Gemini app: Experience the updated Gemini Live on mobile in the Gemini app, rolling out now. 1>Deploy with developer platforms: Build and ship voice agents faster using Agora, Fishjam, LiveKit, Pipecat, Stream Agents, and Vercel, which integrate the Gemini Live API and handle real-time media streaming infrastructure out of the box.They should have a simple demo on the page for people ot try out",
+          "I tried a short conversation with https://aistudio.google.com/live?model=gemini-live-duplex-1 and after a couple of minutes, the audio started lagging. The text transcript on the screen was always up to date, but I could read the transcript a couple of sentences ahead of what I was hearing. It felt really weird, because I was responding to what I was reading, and what I was hearing was constantly on the previous thought.Really weird. I hope that's a UI problem in AI Studio, and not an issue with the model.Separately, I wish it were easy to calculate how much the model would cost to run a call for 30 mins or 60 mins.It's really hard to estimate, because:- the base bill is per token, not per minute, and- there's an extra charge for 'background thinking' and tool callsSo I guess you can't figure it out unless you run some sample calls all the way through. Because the context will build up over time, you can't just do a 5 minute call and multiply by 12 to know how much a 60 minute call would cost.",
+          "This, plus Gemini Titanium and Neon, is the Google sleeping giant waking up?"
         ]
       }
     },
     {
-      "id": "50911359",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "id": "50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "Hacker News",
-      "published_at": "2026-12-15T21:57:34+00:00",
-      "summary": "AI was cheap until we couldn't work without it",
-      "score": 274,
-      "comments": 310,
-      "discussion_url": "https://news.ycombinator.com/item?id=50911359",
+      "published_at": "2026-12-17T00:04:32+00:00",
+      "summary": "https://agus.red/DirtyWrap",
+      "score": 278,
+      "comments": 99,
+      "discussion_url": "https://news.ycombinator.com/item?id=50928210",
       "extra": {
         "top_comments": [
-          "AI looked cheap when we thought that we could spend $10 and produce something worth $100. It doesn’t look so cheap once we realized that anyone can produce that thing for $5 now so it’s not worth $100 anymore.",
-          "I'm not too worried, dollar per token will continue to fall as intelligence per token continues to rise. This is too useful of a technology, too easy to provide as a utility, and costs will asymptotically approach the cost of the electricity and hardware used to provide it. Intelligence is going to be plentiful and dirt cheap. We are still in the early days.",
-          "I think this is just an example of Jevons paradox. AI got hugely less expensive per task, so we're using it for many more or bigger tasks, with the effect of spending more money in total."
+          "Majority of these exploits have happened via the network stack. It is high time someone does something to separate out the network stack from kernel space to the user space. Like why does the tls module need or even get to change the write permission on a read-only page cache?One can argue that, it is the very bug thats being exploited, but my question is why even allow that possibility?",
+          "The original writeup is quite a good read: https://agus.red/DirtyWrap",
+          "Author says he was able to escape a docker container through this vulnerability.\"I used it to escape a default Docker container, with no mounts and no added capabilities, to root on the host, on Ubuntu 22.04 and 24.04.\"But I fail to understand how. You can't reach the suid binaries of the host from a docker container.Does someone has an hint on this?"
         ]
       }
     },
     {
-      "id": "50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "id": "50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "source": "Hacker News",
-      "published_at": "2026-12-16T03:26:39+00:00",
-      "summary": "AI attack tools are making margin calls on tech debt",
-      "score": 255,
-      "comments": 177,
-      "discussion_url": "https://news.ycombinator.com/item?id=50914441",
+      "published_at": "2026-12-16T22:05:48+00:00",
+      "summary": "Windscribe Is Leaving Canada",
+      "score": 273,
+      "comments": 36,
+      "discussion_url": "https://news.ycombinator.com/item?id=50926931",
       "extra": {
         "top_comments": [
-          "It’s hard to see a long-term solution to these AI tools dramatically expanding the surface area for attacks while keeping the internet open and connected.Is reducing internet exposure the only way to stay secure 5 years from now? Airgap everything sensitive and go on-prem? Stop trusting cloud or third-party solutions? Little to no IoT connected devices?",
-          "This most likely tried hitting us last weekend:https://x.com/GruPiotr/status/2133158760432492814 https://x.com/GruPiotr/status/2132800531013738819 https://x.com/GruPiotr/status/2132451869427450197",
-          "There is one good point which is highlighted in the article: while AI attack tools or AI attackers have tools which are automated and can think of the next vulnerability on the basis of feedback from the last one, the responses to those tools are still pretty much manual which is causing a lot of chaos.In my org as well, we had to spend a good amount of time firefighting a few such instances."
+          "You probably shouldn't be using Windscribe (or at least not their app) https://gergelykalman.com/why-you-shouldnt-use-a-commercial-...",
+          "In what jurisdiction can they move? Is there a place that has some strong guarantees to allow protecting use privacy and annonimity in the future?",
+          "Does relocating the corporate entity avoid Bill C-22 entirely, or will they eventually have to pull their Canadian exit nodes too if local hosts get served orders?"
         ]
       }
     }
