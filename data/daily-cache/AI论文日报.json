@@ -1,139 +1,116 @@
 {
-  "cached_at": "2026-12-17T14:19:47.332416+08:00",
+  "cached_at": "2026-12-18T13:43:25.221361+08:00",
   "articles": [
     {
-      "id": "2612.27231",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://arxiv.org/abs/2612.27231v1",
+      "id": "2612.29450",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450v1",
       "source": "arXiv",
-      "published_at": "2026-12-16T18:59:56+00:00",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+      "published_at": "2026-12-17T18:59:59+00:00",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc dimensionality reduction techniques in text embedding models.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Shilong Zhang",
-          "Shoufa Chen",
-          "Yatai Ji",
-          "Hui Ding",
-          "Wei Peng",
-          "Fanny Yang",
-          "Lu Guo",
-          "Mindi Yuan",
-          "Wei Liu",
-          "Ping Luo"
+          "Konstantinos Kalyfommatos",
+          "Andrianos Michail",
+          "Marius Huber",
+          "Bill Psomas",
+          "Simon Clematide",
+          "Juri Opitz"
         ],
         "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.MM"
+          "cs.CL",
+          "cs.IR"
         ]
       }
     },
     {
-      "id": "2612.27227",
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "url": "https://arxiv.org/abs/2612.27227v1",
+      "id": "2612.29447",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2612.29447v1",
       "source": "arXiv",
-      "published_at": "2026-12-16T18:59:34+00:00",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token sampling. In test-time scaling experiments on code and math benchmarks, weight-space sampling reaches similar accuracy to token-space sampling, solving largely the same problems. Finally, we show that perturbing only the normalization layers, which hold less than 0.01% of the parameters in the models we study, recovers most of the variation achieved by perturbing the entire model, giving a parameter-efficient path towards weight-space sampling at test time. With this work, we recast language model sampling from being a choice among tokens to a choice among nearby models.",
+      "published_at": "2026-12-17T18:59:58+00:00",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Akshat Gupta",
-          "Alexander Lu",
-          "Janice May Lin",
-          "Marquita Ellis",
-          "Leshem Choshen",
-          "Gopala Anumanchipalli",
-          "Chun-Liang Li"
+          "Shravan Venkatraman",
+          "Abdelrahman Shaker",
+          "Rao Muhammad Anwer",
+          "Salman Khan",
+          "Fahad Khan"
         ],
         "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "2612.29444",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "source": "arXiv",
+      "published_at": "2026-12-17T18:59:57+00:00",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Umair Nawaz",
+          "Ufaq Khan",
+          "Abdelrahman M. Shaker",
+          "Muhammad Haris Khan",
+          "Salman Khan",
+          "Fahad Shahbaz Khan"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2612.29437",
+      "title": "Joint Discrete Diffusion",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "source": "arXiv",
+      "published_at": "2026-12-17T18:59:35+00:00",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Andreas Bjerregaard",
+          "Ole Winther"
+        ],
+        "categories": [
+          "cs.LG",
           "cs.AI",
           "cs.CL"
         ]
       }
     },
     {
-      "id": "2612.27226",
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.27226v1",
+      "id": "2612.29435",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "url": "https://arxiv.org/abs/2612.29435v1",
       "source": "arXiv",
-      "published_at": "2026-12-16T18:59:31+00:00",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+      "published_at": "2026-12-17T18:59:19+00:00",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Tingyi Yang",
-          "Yinghua Zhou",
-          "Hao Gu",
-          "Hao Dong",
-          "Maulik Bhatt",
-          "Thang Vu",
-          "Charles Ochoa",
-          "Rowan McAllister",
-          "Igor Vasiljevic",
-          "Vitor Guizilini",
-          "Junjie Ye",
-          "Yue Wang"
-        ],
-        "categories": [
-          "cs.RO",
-          "cs.AI",
-          "cs.CV"
-        ]
-      }
-    },
-    {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://arxiv.org/abs/2612.27220v1",
-      "source": "arXiv",
-      "published_at": "2026-12-16T18:59:00+00:00",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Or Tal",
-          "Yossi Adi"
-        ],
-        "categories": [
-          "cs.SD",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "2612.27215",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "url": "https://arxiv.org/abs/2612.27215v1",
-      "source": "arXiv",
-      "published_at": "2026-12-16T18:58:10+00:00",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Chao Liu",
-          "Ying Shen",
-          "Shaowei Liu",
-          "Julius Berner",
-          "Amirmojtaba Sabour",
-          "Liyuan Zhu",
-          "Alex Trevithick",
-          "Rafał Karp",
-          "Enting Liu",
-          "Shalini De Mello",
-          "Ismini Lourentzou",
-          "Arash Vahdat"
+          "Zehao Chen",
+          "Guojun Liu"
         ],
         "categories": [
           "cs.CV",
