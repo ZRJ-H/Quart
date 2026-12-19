@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-18T13:43:25.221361+08:00",
+  "cached_at": "2026-12-19T13:33:11.169616+08:00",
   "articles": [
     {
-      "id": "50936183",
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "id": "50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T14:24:52+00:00",
-      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931",
-      "score": 1394,
-      "comments": 389,
-      "discussion_url": "https://news.ycombinator.com/item?id=50936183",
+      "published_at": "2026-12-18T18:06:01+00:00",
+      "summary": "Anna's Archive Torrent Swarm Triage",
+      "score": 984,
+      "comments": 292,
+      "discussion_url": "https://news.ycombinator.com/item?id=50955002",
       "extra": {
         "top_comments": [
-          "If you're reading this and feeling frustrated or despondent that a bill like this passed, I want to provide a small word of consolation and encouragement.In my experience, legislative overreach like this often provokes the strongest incentive to organize, coordinate and fight back. It was the passing of the Communications Decency Act in the US that started the growth of original digital rights movement, including EFF. The wave of organizing in Europe in the mid-2000s came from the passing by the EU of the Data Retention Directive. Both laws were seen as inevitable and permanent: both were ultimately defeated by the groups that grew to fight back after they passed.I've been involved in both of those waves, and (much to my own surprise tbh), I found myself starting another digital rights org in November (https://terminalvalues.org ) because I felt that we were about to face another wave of repressive laws and that the mood of shock and resignation felt like it was beginning to shift again. Maybe it's because I've been paying more attention, but since then I've seen an notable rise in activity online to organize and oppose those trends. A lot of it has been centered on the US bills proposing restrictions on open weight models -- both https://osaidefense.org/ and https://projectctrl.org/why-were-launching-project-ctrl/ sprang up more-or-less in the last week. I suspect that Bill C-32, and even the shutdown of Anna's Archive may well signal similar spikes in organizing. Companies, and existing civil liberties groups are all stepping up their own commitments in response to this.So, if you've felt isolated because you've been worried about all of this, but haven't seen any one else feeling the same way, I'd recommend checking out what's happening now. I think the fastest way to find more people is to step up: they really are out there, and they're out looking for each other as I write.(This isn't a Show HN, so I apologise for the plug, but I will try and keep you informed of this new activity if you sign up at https://terminalvalues.org/ or https://www.youtube.com/@Terminal-Values ). Here's my bona fides: https://libertyh.com/bio.html",
-          "There is still time to oppose C-34, which has attracted less attention but will have a significant impact on online privacy and AI. For example, it imposes certain safety reporting and retention requirements that may result in making \"zero data retention\" AI models unavailable in Canada.Of particular note, the definition of \"chatbot service\" in C-34 extends basically to any AI system, even if deployed internally by a business, because of how it's drafted (\"chatbot service means an artificial intelligence system that (a) communicates over the Internet; (b) is made available on a website...\"). There's also language that brings in AI systems made available through a publicly available application, presumably to cover phone apps downloaded via publicly available app stores.C-34 also regulates a potentially broad swath of online services, defined as \"a website or application, other than a social media service or a chatbot service, that is accessible in Canada over the Internet and that allows users of the website or application to interact with the website or application\" with various ambiguous duties, such as a legal duty to \"act responsibly\". If you've seen similar Australian legislation, they seem to have followed Canada's approach on this, just with slightly different verbiage. But Australian media seems to have been much more vocal in criticizing it.",
-          "Is there a sober analysis of this bill somewhere that specifically pulls out the parts of the text that are a concern and explains what they permit that they shouldn't?I'm reading the comments and there is a lot of allegations and seemingly catastrophizing, but little substance beyond linking to other people or companies also making claims without anything really pointing at the text in the bill that supports their claims.(FWIW it is going to be hard to convince an MP there is a real problem without this. I can see why when faced with the kinds of comments in this thread as feedback they just turn back to whatever advice they're getting from their advisors instead.)"
+          "The \"dead\" category of torrents should urgently be renamed to something like \"partially available\" / \"unseeded\" / \"sleeping\" (ideally with the largest completed percentage a leecher reports, but that costs a lot of connections). Not a name that suggests a irreversible state.An unseeded torrent could very well be 99% available. In a 'linux iso' or movie torrent that would indeed mean the torrent is dead, but as these torrents consist of many individually readable small files, it's pretty viable to use them, and a seeder might turn up later anyway.",
+          "Not a novel idea, but I built a small Go CLI that complements ATor by connecting directly to Transmission. It checks what you're already seeding, accounts for pending downloads and available disk space, then selects the most endangered torrents that fit.Designed to be run repeatedly on a seedbox. Single binary, seems to be working ok, sharing in case others are interested and had the same idea.https://github.com/edwinavalos/seedkeeper",
+          "This fork is likely to be more up to date: https://matrixmanatyrservice.github.io/ATor/I changed it to read from a bucket, then I wrote a script that updates that bucket every 15 minutes."
         ]
       }
     },
     {
-      "id": "50940325",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "id": "50953587",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T18:33:57+00:00",
-      "summary": "Mistral 5 Nano and Flash",
-      "score": 1154,
-      "comments": 314,
-      "discussion_url": "https://news.ycombinator.com/item?id=50940325",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "summary": "Gemini Helium",
+      "score": 646,
+      "comments": 537,
+      "discussion_url": "https://news.ycombinator.com/item?id=50953587",
       "extra": {
         "top_comments": [
-          "Nano scoring so high on the cybersecurity benchmarks makes it very useful in the context of always-on security scanning/auditing. Cheap and fast enough to run on every commit, smart enough to catch the stuff a lot of attackers are using Kimi K3.1 to find (both score 64 on the AA cyber index). It's also locally runnable on relatively modest hardware; a DGX Spark or a Strix Halo can run a 5-bit or 6-bit quantization very comfortably and with a big context (though I assume it loses a little intelligence at the smaller quantizations).",
-          "Wow, they are back. Mistral 5 Flash landed on our pareto frontier in our data analytics exam [1]. Joins the honor roll in getting 41/43 questions correct (an A).Marginally better than other models in its price class like Haiku 5.5 (B), DeepSeek V4.1 Flash (A-), Muse Ember 1.1 (B+).Biggest story feels like how much of a huge improvement this release is over their previous generations. Mistral Large 4 was a \"C\" student and Nemotron 3.5 Super VL was a \"D+\" student. Both of these were released just 2 months ago in October!Veeery cheap too. This class of models is almost 100x cheaper than the models on the other end of the spectrum. Only cost $0.40 to finish the 43 question exam, compared to $35 for models like Fable.[1] https://plotly.com/blog/mistral-5-flash-plotly-data-analytic...",
-          "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Prev...Nano is benchmarking very well compared to Qwen 3.8 FN in their testing. Hopefully the benchmarks reflect real life usage. Mistral have been lagging a bit and it would be amazing to see them more competitive."
+          "I think Google has a really bad branding problem on their hands.Gemini's models are actually fairly competitive, and for some tasks actually represent an amazing value. Their desktop experience is starting to catch up to Claude.But most casual conversations I have, people love to dunk on Gemini particularly. Almost always from a perception they have acquired from either Google's current search product or their personal assistant product.Even in conversations with executives at our company (which uses Gemini Enterprise!) there's this perception that Claude is the \"cool, hip, powerful model for tech companies\" and Gemini is an unserious toy. When in reality for 90% of general business work they are mostly interchangeable (or Gemini even has an edge).They should have enforced separate names between their LLM products and the consumer facing implementations. They are going to be stuck in a brand confusion hell for a while.",
+          "I don't understand the naming for Gemini models and it makes me struggle with mentally comparing google models to other providers.",
+          "On our multi-agent long time horizon benchmark [1] that we run in Minecraft, we found Helium to be the best performing Google model. Its mix of speed and intelligence are well suited for latency sensitive work.[1] KradleBench: https://www.kradle.ai/bench/gemini-4-helium"
         ]
       }
     },
     {
-      "id": "50936753",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
+      "id": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
-      "published_at": "2026-12-17T15:01:06+00:00",
-      "summary": "Goodbye Electron: Native desktop and web on Rune",
-      "score": 878,
-      "comments": 508,
-      "discussion_url": "https://news.ycombinator.com/item?id=50936753",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "summary": "Anthropic's Rattle Language",
+      "score": 614,
+      "comments": 371,
+      "discussion_url": "https://news.ycombinator.com/item?id=50953345",
       "extra": {
         "top_comments": [
-          "I went looking for the evidence of 100x speedup. The best I could find is a data on first paint and input ready between Electron and Rust: Windows warm startup Electron Rune Speedup First paint/frame 556 ms 38.1 ms 14.6x Editable/input ready 597 ms 40.0 ms 14.9x Source PRs Electron: https://github.com/anomalyco/opencode/pull/50327 Rust: https://github.com/anomalyco/opencode-rune/pull/905 It seems reasonable that some metrics actually do speed up 100x, though I can't find the actual evidence in github.To test whether ~500ms on Electron is a reasonable baseline, I just tested the timing for Agent Duel, which is a similar Electron app, except we run two agents in a blind battle (https://github.com/bottomless/agent-duel). The timing is actually abysmal! 1237ms for first paint and 1563ms for accepting first edit. Perhaps we need to rewrite in Rust, too. FWIW, the UX was forked off of Paseo.Edit: I timed Paseo itself, first paint is 1195ms, composer accepting input is 1441ms, so we aren't dramatically slowing it down, and the opencode electron baseline looks good in comparison.",
-          "I LOVE Rust. One of my open source projects qqqa was written in Rust entirely. Or for internal company work I wrote a bullet-proof task scheduler that is 5MB compiled and uses 7MB of RAM.But here is two issues I couldn't really make work for me with Rust:1. Rust compilation requires a ton of disk space 2. Rust compilation is super slowTo make compilation faster, you need more caching. Which makes 1. even worse.I haven't found a real solution yet. Partly have I moved to Go because of that, it feels like a better compromise overall, when using AI to code.Any ideas?",
-          "One great thing of this AI boom and causing memory to increase in price significantly is a resurgence of developers caring about memory usage. RAM has become so cheap that I think the tradeoffs of including a full browser engine in your desktop application was worth it for the convenience.There is absolutely no reason why these harnesses needed to be built with electron, I could understand Discord but the move to memomery safe and memory efficient languages has been awesome."
+          "Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin...",
+          "hey all! ben driscoll (https://benjamindriscoll.com/), rohan yadav (https://rohany.github.io/), and I created rattle, and we're happy to answer questions here.we're sharing this early as a research artifact to share the ideas and seek feedback on the language.and, of course, if you're interested in working with our team, please email me at @anthropic.com :)",
+          "When attempting to evaluate the refinement theorem one gets a few levels deeps in the readmes to this point:https://github.com/anthropics/rattle/blob/main/rattle/compil...Here I was hoping to get a reasonable description of assumptions (e.g. what actual notion of fairness is assumed, strong, weak?) but instead it just has a pile of one off examples of what’s not supported which makes the applicability of the verification hard to evaluate.In their defense other similar project like CompCert have theorems with subtle limitations (trace based properties only, etc) but those have general descriptions and a coherent story that has been set out in literature pretty clearly as a downstream effect of peer review. Notably compcert doesn’t support concurrency because that turns out to be hard to do without making things very complicated.I love seeing projects like this but taking it seriously will be some work because the guarantees provided by the compiler verification are afaict not well articulated."
         ]
       }
     },
     {
-      "id": "50936177",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
+      "id": "50957517",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "source": "Hacker News",
-      "published_at": "2026-12-17T14:24:41+00:00",
-      "summary": "Hey,Long time lurker here.I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.This account was subscribed to Gemini (google one or whatever they call it).Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on XIs google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness",
-      "score": 667,
-      "comments": 260,
-      "discussion_url": "https://news.ycombinator.com/item?id=50936177",
+      "published_at": "2026-12-18T21:24:54+00:00",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "score": 428,
+      "comments": 133,
+      "discussion_url": "https://news.ycombinator.com/item?id=50957517",
       "extra": {
         "top_comments": [
-          "This should be illegal.It just shows though that nobody who actually uses a gmail address for anything even remotely important, should ever consider signing up for any of Google's AI products. It is highly dangerous to do so and the risk can never be justified.Now I saw a few days ago even proton mails do this kind of shenanigans https://www.reddit.com/r/ProtonMail/comments/1ybjbfs/just_sa...",
-          "As of January 1, 2027, all large businesses in California must provide live human customer service by phone.22627. (a) During at least a large private business’s regular business hours, a large private business shall provide customers who require customer assistance with goods or services offered by or provided from the large private business with a simple customer service feature on all platforms through which the large private business provides customer service, including online chatbot customer service and telephonic customer service platforms, that allows customers to request to connect to a customer service agent. A large private business satisfies this subdivision if its customer service platform enables a customer to request a customer service agent through commonly understood commands, prompts, menu selections, or verbal requests during the customer interaction.(b) (1) A large private business shall make a good faith effort to provide a customer who requests to connect to a customer service agent through the feature described in subdivision (a) with one of the following:(A) Connection to a customer service agent within 15 minutes of the request.(B) A specific appointment time within one business day of the request at which a customer service agent will call or connect with the customer.(2) A large private business subject to Section 1707.2 of Title 16 of the California Code of Regulations may satisfy the requirements in paragraph (1) by returning a phone call within one business hour.(c) A large private business shall make a good faith effort to ensure a customer is not placed on hold or made to wait for more than 15 minutes at any time after connection with a customer service agent, and that cumulative hold or wait times or escalation queues do not exceed more than one hour total.(d) Large private businesses who provide goods and services to customers in California through online platforms and who have a telephonic customer service platform shall post their telephonic customer service telephone number clearly and conspicuously on their internet website.(e) This section does not require a large private business to do any of the following:(1) To connect or respond within 15 minutes if the request or connection is made via electronic mail, web-based contact form, or voicemail message.(2) To offer customer service through a communication platform that the business has not otherwise made available to customers as of January 1, 2027.It's going to be interesting to see what happens with this.[1] https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml...",
-          "This is why I completely avoid Google / Gemini models no matter how good people they say they are. The blast radius on any problems is just too huge and impactful and Google does not adequately separate AI usage and bans from general account usage / bans."
+          "Holy moly this model is good.I have a test prompt (asking it to make a HN client in Swift with some of the features of Comments Owl!!) and it has volunteered a solution for custom context menu handling (which macOS webkit wrappers can't easily do) that I had to really push Qwen 4 35B to produce. It thought for only a few hundred tokens before diving in with a really good solution on low reasoning level.It's very much slower than Qwen 4 35B of course; v1.0 was not quick on my M1 Max (The M1 Max is heavily GPU-compute-bound so dense models do not prefill quickly.)DFlash tends not to be quick in Unsloth's llama fork on this older machine; dense models are often better off with MTP disabled.But if anything (mlx-dspark, muse-inference, the M1 fork of Splash) can get a 2.5-3x speedup, I will likely prefer this over Qwen 3.8 27B, and for anything other than research chat I would probably look at it over the Qwen 4 35B (which is soooo quick in Splash that it's crazy not to use it)",
+          "The benchmark performance is very comparable to yesterday's Mistral 5 Nano (https://news.ycombinator.com/item?id=50940325), although this is a dense 30B model than Mistral's activated 7B so it may be slower given the same hardware. (although you need a lot of VRAM to run Mistral 5 Nano in the first place)Open-weights really have been taking off.",
+          "Image to HTML eval for Muse Glimmer 1.5: https://linen.ai/evals/muse-glimmer-1-5Overall a huge improvement from 1.0, but that said I'd still put it in the category of \"barely usable\" for this kind of work. Still it's a big testament to the vision work they put into this, which is likely why they're touting its ability to read screens and documents. It captures the basic structure of these decently, though it doesn't have any finesse.For comparison:Muse Glimmer 1.0: https://linen.ai/evals/muse-glimmer-1-0Muse Ember 1.1: https://linen.ai/evals/muse-ember-1-1-max"
         ]
       }
     },
     {
-      "id": "50938868",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
+      "id": "50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T17:05:34+00:00",
-      "summary": "Claude Conjectures",
-      "score": 548,
-      "comments": 322,
-      "discussion_url": "https://news.ycombinator.com/item?id=50938868",
+      "published_at": "2026-12-18T16:04:39+00:00",
+      "summary": "GPT‑Live‑1.2 with full-duplex video",
+      "score": 424,
+      "comments": 191,
+      "discussion_url": "https://news.ycombinator.com/item?id=50953208",
       "extra": {
         "top_comments": [
-          "This sounds like interesting scientific work, but it also demonstrates the limits of “geniuses in a data center.” Data centers don’t do biology experiments. They need to be hooked up with other organizations (or perhaps automated biology laboratories?) that do the work. There will be bottlenecks outside data centers.That’s also true of many another technical advances that people talk about like robotics. Even with advanced AI, you don’t get a robot factory by building more data centers. It will require investment in other kinds of infrastructure.2026 was the year when computer programming, cybersecurity, and theoretical math changed. It doesn’t seem like a coincidence that these fields require no infrastructure other than the data centers themselves.",
-          "> “People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.” Michael Fischbach Stanford UniversityThere was talk about this in the math community as well, with the \"key\" being algebraic tensor stuff that apparently is \"new\" and once \"invented\" led to solving a lot of previously-thought-to-be unrelated problems, but apparently they're all connected in this new way.This kind of exercise also casts some doubt into the \"only verifiable domains can ever improve\" talk. Once your models become \"good enough\", you can run a bunch of them, and eventually they'll produce stuff that's above the noise level, where there is true signal there, and you can (expensively) verify some of them. It seems we're at that threshold of \"good enough\" now...",
-          "While the grant terms seem quite generous, it's always good to look at the wolf under the sheep's coat and look at the incentives.Ant is spending 100M on academics that can experimentally validate (not as in test but as in legitimizing) that their models are capable of generating actionable novel ideas in a bio lab.You can see how that can become an academic-laundered showroom for Big Pharma, in a way that doesn't upset the scientific community because they are truly funding open science results in the process. That's a nice carrot.So I don't think it is a charitable endeavor but a win-win for both science and anthropic's bottom line I guess.In that paper they also mention filing patent applications for what they are researching themselves, which at least signals Anthropic will pursue potential commercial interests if others don't, adding pressure to big Pharma. That's a reasonable stick."
+          "This is so cool, I have a ps5 mcp I built so when I'm gaming I can already ask my agent to check up stuff like \"where do I go now\" without getting the laptop out, but it worked via extracting frames from screen recordings etc and using decision models for fast heuristics, then LLMs when neededI've just hooked up GPT Live 1.2 to my mcp and now it's a proper gaming companion, it gets the full h264 video stream and I can summon it anytime, it can also take control (through a rpi zero acting as a usb controller, or remote play) so I can put it on autopilot to do repetitive stuff like farm for an item, or navigate my character back to townWe truly are living in the future.",
+          "For some reason \"full-duplex video\" made me think they had added a video stream of an avatar with human appearance, in the way full-duplex audio means the bot can speak.",
+          "I’ve been testing a lot with openai audio models in the last year and a half. I’m noticing huge downgrades in terms of performance in openai latest models.The first use case that I have is the live mode using the native App. The first version didn’t have the possibility to search through Internet, they had more latency but I remember that conversations felt much more natural. I could speak for even 1 hour with the model to sort out business problems, I didn’t need it to be perfect, I need it to be like a meticulous rubber duck and it was working fine.Latest models can navigate in Internet, do a lot of things, defer complex reasoning to other models but they really lack the conversational depth and understanding of earlier models.If we then want to talk about their APIs, the quality is quite poor. You can test it yourself today: just ask Astra to create a web page for you in which you ask the different models (at the same time) different questions. Let the models have tools to show you different shapes in a particular color. Even in this basic test, I see the GPT Live model struggling a lot, making mistakes, having insane latency.Let me know if I’m missing anything, but I’d have an hard time building a use case and showing something like this to a customer."
         ]
       }
     },
     {
-      "id": "50939439",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "id": "50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T17:43:42+00:00",
-      "summary": "1Password autofill leaked name, email and partial card numbers",
-      "score": 398,
-      "comments": 192,
-      "discussion_url": "https://news.ycombinator.com/item?id=50939439",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "summary": "Three bugs in Anthropic's verified Rattle parser",
+      "score": 389,
+      "comments": 91,
+      "discussion_url": "https://news.ycombinator.com/item?id=50958822",
       "extra": {
         "top_comments": [
-          "Everyone here talking about using KeyPass to avoid these sorts of issues strike me as throwing the baby out with the bathwater.These attacks are not what are owning people. Phishing, and weak/reused passwords is how people get owned. And the primary defenses against that are pass keys and domain locked auto fill, and a vault convenient enough that every credential is unique and high entropy.I am familiar with the keepass habits of several paranoid freaks including myself, and every one of them had concessions to usability that weakened security in nontrivial ways- e.g. \"that password\" that didnt support the autotype or was needed on a phone and so was low-entropy or reused. The examples I see in this thread fit the pattern, e.g. discussing using someone elses sync service (gDrive) which increases attack surface and doesnt actually solve any issues with first-party vault sync.It is hard to contrive a realistic threat model where the top-to-bottom security of a full keeppass implementation is superior to something like 1password or Bitwarden.",
-          "Everyone should ditch the browser extensions, it is such a liability. Use native autofill integrations instead.I have no idea how browser extensions got normalized for this kind of thing. You are injecting your password manager directly into the untrusted sandbox.",
-          "I stopped using 1Password's browser extension when it changed from invoking the native 1Password to the entire password manager living in the browser extension. They were promoting it as being better in every way, but it's clearly much worse in terms of security. To be fair to 1Password, they didn't have a choice because of the Manifest V2 deprecation and subsequent removal. They just chose to spin it as a good thing because to do otherwise would be an existential risk.I also never \"upgraded\" from 1Password 7 to 8 as it went from a native app to being built with Electron, which could much more easily be modified by malware.Over time, I've been migrating off it toward's Apple's password manager, although I'm not 100% confident in that one either.If you have a gut feeling that your privacy and security is being compromised by a security tool such as a password manager, you should trust your gut."
+          "The recent Lean proofs have everyone excited about formal verification, but formal verification is much messier for software than for math.Specifying correctness for a mathematical theorem is a few lines of Lean and precise (assuming the background is already established).Specifying correctness for a program is often thousands of lines, lots of edge cases, and somewhat subjective. So in software, unlike mathematics, it is far easier to have bugs in the correctness specification itself (like happened here).The disturbing reality is that the property of software correctness is a fuzzy property, not a formal property.(Some examples and discussions of this point: https://vitalik.eth.link/general/2026/05/18/fv.html)",
+          "The trend to generate a specification based from the code or prompt itself and then verify against it is not verification. Don't get me wrong it can still be useful. It is a form of validation, and effectively helps with catching bugs by redundancy, and also can reduce drift over time.But if your specs are just as stochastically generated as your actual code is nothing guarantees the intent is formalized correctly.",
+          "From the Rattle README:> Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.So in fact they do acknowledge that the frontend of their compiler (which generally includes the parser) may be incorrect. They even have a “Known bugs in the front end” section in the threat model README: https://github.com/anthropics/rattle/blob/main/rattle/docs/T...This is explicitly stating that their parser is _not_ verified. I don’t know why they chose to not formalize the syntax, perhaps just because it wasn’t the purpose of their demo, but I don’t think this is quite the gotcha that the title claims."
         ]
       }
     },
     {
-      "id": "50942394",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "id": "50957790",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T20:44:55+00:00",
-      "summary": "https://cert.europa.eu/publications/security-advisories/2026...",
-      "score": 322,
-      "comments": 97,
-      "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+      "published_at": "2026-12-18T21:47:17+00:00",
+      "summary": "GTA VI Now Playable at 30 FPS on Linux",
+      "score": 311,
+      "comments": 294,
+      "discussion_url": "https://news.ycombinator.com/item?id=50957790",
       "extra": {
         "top_comments": [
-          "That sounds like a very basic bug that resulted from obsession with mutability in classic OOP design.The session object is mutable, and it has a map of free form string called authNotes. When an external IdP gets back with a successful response, Keycloak sets an authNote[1]: String authStateNoteKey = PostBrokerLoginConstants.PBL_AUTH_STATE_PREFIX + identityProviderAlias; authSession.setAuthNote(authStateNoteKey, \"true\"); Besides the typical Enterprise Java lack of type-safety (i.e., making everything to a string only makes more strongly-typed than Tcl and Bash) and the typical Enterprise Java gratuitous verbosity, this is not insecure by itself.The problem is that the User ID inside the session can also be changed without regenerating the new session! This is a very big failure for an important project like Keycloak. I would expect all session data (or at least the authentiation-related parts of the session) to be immutable, with the session ID regenerated on every important change.OWASP is already aware of the dangers of mutable sessions, and are it suggests recreating the session and regenerating the session ID on every user change or privilege change[2].[1] https://github.com/keycloak/keycloak/blob/main/services/src/...[2] https://cheatsheetseries.owasp.org/cheatsheets/Session_Manag...",
-          "If you're going from quite an old version to the latest you might hit an issue I had, EVENT_ENTITY table was quite large and it was trying to add an index which would probably have taken hours (and locked the DB So keycloak was not usable)Truncate that table if you don't really need the events and set a sensible expiration before upgrading",
-          "i really like keycloak (so much so, that i build it as the primary selfhosted provider for my own product) but the latest security issues (this is not the first one) makes it hard(er) to sell. Also i must admit, Keycloak has an enormous feature set, and with that comes a lot of complexity and potential attack surface (its a very complex software), i understand to never role your own auth, but is it better to onboard a software with 1000 features you will never need?"
+          "Incredible. There is no other word for it.If I was rockstar I’d be extremely worry, and I’d try to release it on pc as fast as possible because at the speed it’s going, in a month or two gta 6 will be fully playable on pc and polished.Remember it’s only been 25 days since the executable was released.",
+          "Fantastic to finally see this covered again here!I've been watching the GTA 6 pots for some time and honestly, it's one of the most interesting things to happen in the new world of collaborative AI-assisted large scale software development. I honestly think any professional software dev that dismisses this is doing themselves a disservice.This is an amazing technical achievement; follow the whole thing, from the beginning where it was just vibe-coders to where actual SWEs really start to get involved.Part of me is frustrated that there isn't more visible cooperation between the teams, but I guess there is, it's just all after-the-fact. Really awesome case study tbh.",
+          "What is this site? Is it just an aggregator for different ports? Or some singular collaborative port? Comparing different players on a single port (comparing their hardware)? What am I looking at?"
         ]
       }
     },
     {
-      "id": "50934614",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "id": "50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "source": "Hacker News",
-      "published_at": "2026-12-17T12:12:01+00:00",
-      "summary": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 320,
-      "comments": 338,
-      "discussion_url": "https://news.ycombinator.com/item?id=50934614",
+      "published_at": "2026-12-18T20:50:26+00:00",
+      "summary": "New versions of CockroachDB are going to be closed source",
+      "score": 282,
+      "comments": 183,
+      "discussion_url": "https://news.ycombinator.com/item?id=50957123",
       "extra": {
         "top_comments": [
-          "Pros: would stop outgoing PMs from stuffing Lords with toadies. Cons: would remove one of the last useful checks on Government overreach. Some Lords are numpties, but many of them are actually very intelligent, highly-qualified specialists in their fields who take their roles seriously.Replacing this with another round of popularity-contest candidates seems like a bad idea, personally.If you want to reform Lords, cap the chamber, let mortality and attrition bring it back down to a reasonable number, and then use some sort of cross-party non-partisan process to fill seats as they become vacant.If nothing else, it would prevent people like https://en.wikipedia.org/wiki/Michelle_Mone and https://en.wikipedia.org/wiki/Charlotte_Owen,_Baroness_Owen_... from being awarded life peerages.",
-          "Seems like a missed chance to replace it by randomly selected citizen assemblies. Elections are well understood since more than 2000 years to favor anyone with resources, see Reybrouck's \"Against elections\".",
-          "While I oppose the House of Lords in principle, they're a necessary workaround to the most serious problem with British government: the lack of a true constitution (in the ordinary meaning of the word as used by every other country, i.e. a set of laws with more permanence than ordinary laws, not just a vague set of ill-defined traditions). Removing the House of Lords should wait until after we've adopted a true constitution."
+          "23.1.28[-1] was the last Business Source release, that was re-licensed[1] as Apache-v2 in April 2026. Oxide's fork is maintaining 22.1[2]. CloudFlare also maintains a private(?) fork[3,4]. Are there any others?[0]: https://github.com/cockroachdb/cockroach/releases/tag/v23.1....[1]: https://github.com/cockroachdb/cockroach/blob/v23.1.28/licen...[2]: https://github.com/oxidecomputer/cockroach[3]: https://job-boards.greenhouse.io/cloudflare/jobs/8431866[4]: https://xxcancel.com/ajoshhoward/status/2132954568904355978",
+          "What interesting timing!\"I am hiring engineers to work on Cloudflare’s fork of CockroachDB. This is a foundational service depended on by many products, including Durable Objects.\"Josh Howard, Engineering Manager for Cloudflare's Durable Objects https://x.com/ajoshhoward/status/2132900888310120794",
+          "Don't overthink it: they are doing this because it's better for their business."
         ]
       }
     }
