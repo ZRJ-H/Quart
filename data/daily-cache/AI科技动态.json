@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-19T13:33:11.169616+08:00",
+  "cached_at": "2026-12-20T13:28:19.051731+08:00",
   "articles": [
     {
       "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -68,30 +68,6 @@
       "source": "OpenAI",
       "published_at": "2026-12-18T08:00:00+00:00",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "summary": "",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

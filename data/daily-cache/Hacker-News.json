@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-19T13:33:11.169616+08:00",
+  "cached_at": "2026-12-20T13:28:19.051731+08:00",
   "articles": [
     {
-      "id": "50955002",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
+      "id": "50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
-      "published_at": "2026-12-18T18:06:01+00:00",
-      "summary": "Anna's Archive Torrent Swarm Triage",
-      "score": 984,
-      "comments": 292,
-      "discussion_url": "https://news.ycombinator.com/item?id=50955002",
+      "published_at": "2026-12-19T14:06:24+00:00",
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256",
+      "score": 2216,
+      "comments": 760,
+      "discussion_url": "https://news.ycombinator.com/item?id=50965083",
       "extra": {
         "top_comments": [
-          "The \"dead\" category of torrents should urgently be renamed to something like \"partially available\" / \"unseeded\" / \"sleeping\" (ideally with the largest completed percentage a leecher reports, but that costs a lot of connections). Not a name that suggests a irreversible state.An unseeded torrent could very well be 99% available. In a 'linux iso' or movie torrent that would indeed mean the torrent is dead, but as these torrents consist of many individually readable small files, it's pretty viable to use them, and a seeder might turn up later anyway.",
-          "Not a novel idea, but I built a small Go CLI that complements ATor by connecting directly to Transmission. It checks what you're already seeding, accounts for pending downloads and available disk space, then selects the most endangered torrents that fit.Designed to be run repeatedly on a seedbox. Single binary, seems to be working ok, sharing in case others are interested and had the same idea.https://github.com/edwinavalos/seedkeeper",
-          "This fork is likely to be more up to date: https://matrixmanatyrservice.github.io/ATor/I changed it to read from a bucket, then I wrote a script that updates that bucket every 15 minutes."
+          "In 1501, Pope Alexander VI said the following:\"The art of printing can be of great service in so far as it furthers the circulation of useful and tested books; but it can bring about serious evils if it is permitted to widen the influence of pernicious works. It will, therefore, be necessary to maintain full control over the printers.\"",
+          "It's getting to the point where using an open-source model is no longer simply ideological. Closed models may be smarter, but the constant refusals and holding back of the best models makes it so that open models are actually of greater utility, regardless of any ideological argument.",
+          "I don’t really get the vitriol on this. This company is choosing not to release certain products that have an unknowable amount of risk for them and others.There’s a freedom to make stuff and not give it to people if we don’t want to.If you want a weapons-grade model you are free to make one. You’re not entitled to anyone else’s. Or make a deal with Anthropic to use the pointy stuff, where they feel the deal is worth their risk.I get that the companies scraped the whole world to get our data. If you’re mad about that you probably want to keep the freedom to make decisions about your own property.Later edit: this is orthogonal to the government preventing you from distributing risky tech. Different thing."
         ]
       }
     },
     {
-      "id": "50953587",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "id": "50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
-      "published_at": "2026-12-18T16:33:12+00:00",
-      "summary": "Gemini Helium",
-      "score": 646,
-      "comments": 537,
-      "discussion_url": "https://news.ycombinator.com/item?id=50953587",
+      "published_at": "2026-12-19T16:14:51+00:00",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "score": 1783,
+      "comments": 425,
+      "discussion_url": "https://news.ycombinator.com/item?id=50966598",
       "extra": {
         "top_comments": [
-          "I think Google has a really bad branding problem on their hands.Gemini's models are actually fairly competitive, and for some tasks actually represent an amazing value. Their desktop experience is starting to catch up to Claude.But most casual conversations I have, people love to dunk on Gemini particularly. Almost always from a perception they have acquired from either Google's current search product or their personal assistant product.Even in conversations with executives at our company (which uses Gemini Enterprise!) there's this perception that Claude is the \"cool, hip, powerful model for tech companies\" and Gemini is an unserious toy. When in reality for 90% of general business work they are mostly interchangeable (or Gemini even has an edge).They should have enforced separate names between their LLM products and the consumer facing implementations. They are going to be stuck in a brand confusion hell for a while.",
-          "I don't understand the naming for Gemini models and it makes me struggle with mentally comparing google models to other providers.",
-          "On our multi-agent long time horizon benchmark [1] that we run in Minecraft, we found Helium to be the best performing Google model. Its mix of speed and intelligence are well suited for latency sensitive work.[1] KradleBench: https://www.kradle.ai/bench/gemini-4-helium"
+          "Related ongoing threads. Are there others?Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code - https://news.ycombinator.com/item?id=50968353Anthropic is becoming one of the greatest threats to scientific freedom - https://news.ycombinator.com/item?id=50965083Expanding our safeguards on AI research - https://news.ycombinator.com/item?id=50960304",
+          "Reminds me of Stuart Semple, an artist who made a black paint for general availability except if you were Anish Kapoor:https://store.stuartsemple.com/collections/art-materials/pro...Context:https://www.thecollector.com/vantablack-anish-kapoor-stuart-...",
+          "I understand this may not be legally useful. As some other comments have suggested.Sometimes I think these things exist not to be useful but as a statement.Obviously this is similar to Douglas Crockford's line \"The Software shall be used for Good, not Evil\" to the standard MIT License for his software. Except this one is more explicit."
         ]
       }
     },
     {
-      "id": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
+      "id": "50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
-      "published_at": "2026-12-18T16:15:01+00:00",
-      "summary": "Anthropic's Rattle Language",
-      "score": 614,
-      "comments": 371,
-      "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+      "published_at": "2026-12-19T18:29:30+00:00",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:> Details: [bio]There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.What's surprising is that Fable 5.2 continues to work (for now).There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.",
+      "score": 1274,
+      "comments": 411,
+      "discussion_url": "https://news.ycombinator.com/item?id=50968353",
       "extra": {
         "top_comments": [
-          "Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin...",
-          "hey all! ben driscoll (https://benjamindriscoll.com/), rohan yadav (https://rohany.github.io/), and I created rattle, and we're happy to answer questions here.we're sharing this early as a research artifact to share the ideas and seek feedback on the language.and, of course, if you're interested in working with our team, please email me at @anthropic.com :)",
-          "When attempting to evaluate the refinement theorem one gets a few levels deeps in the readmes to this point:https://github.com/anthropics/rattle/blob/main/rattle/compil...Here I was hoping to get a reasonable description of assumptions (e.g. what actual notion of fairness is assumed, strong, weak?) but instead it just has a pile of one off examples of what’s not supported which makes the applicability of the verification hard to evaluate.In their defense other similar project like CompCert have theorems with subtle limitations (trace based properties only, etc) but those have general descriptions and a coherent story that has been set out in literature pretty clearly as a downstream effect of peer review. Notably compcert doesn’t support concurrency because that turns out to be hard to do without making things very complicated.I love seeing projects like this but taking it seriously will be some work because the guarantees provided by the compiler verification are afaict not well articulated."
+          "Anthropic is testing a business model where they continue to offer you access to \"frontier models,\" but lock specific valuable capabilities (training deep learning models for biopharma, designing microfluidic devices, cybersecurity work) behind model safeguards. The keys to get past safeguards will be included in enterprise contracts that bring in revenue for Anthropic. Why would they give you free access to a machine that prints $100M pharma contracts for them?To add to the bio anecdotes, I'm a grad student in a microbiology lab. Over the past month Opus 5.5 has bounced an increasing number of my prompts related to wet lab and bioinformatics work, but not in a way that's consistent or suggests any sort of precautionary principle. I am not a heavy AI user, and Opus 5 responses have also been generally adequate to the point I barely notice when my prompts are flagged. For example, 5 cheerfully helped me design universal primers to amplify a (bacteriophage) gene from municipal wastewater. If I was a rogue AI or hypothetical bad actor in a 90s sci-fi movie, what's the magic capability 5.5 or Fable has that lets me design Covid-20? Does it autonomously design and order the primers on my behalf?The language they are using around biosafety does not line up at all with the way their software actually behaves. I think it is very good marketing for Anthropic if you believe that their models are dangerously capable at biology. If your prompts take you 90% of the way to your results before being flagged, and you have to go negotiate with Anthropic for the extra 10%, well hey. That's great for them.",
+          "I work AI IT at an R1 and help our researchers with AI tooling. Claude has been unusable for our bio or chem folks since Fable 5. It's random, sometimes it works sometimes it doesn't, and depends on the field, but the unreliability is the real issue. Technically there's a certified researcher thing that's supposed to lift bio/chem safeguards, but it's for show and is practically a black hole.OpenAI mostly works unless it's literally CBRN weapon related. Some like Gemini, but it's a taste thing. A few protest and only use weights available/open weights.Edit: funny anecdote, I was baffled when Claude Code would trigger bio safeguards on literally any prompts, even like \"hi\". Turned out the commit messages were included in the system prompt and a message containing \"oncolytic virus\" triggered it every time on any input.",
+          "My friend with a PhD and who works as a biology researcher showed me a screenshot of him asking Claude to help him find if any of the grants or topics in the recent conjectures (https://www.anthropic.com/conjectures) from Anthropic would be relevant for him. Claude literally gave him a \"I can't let you do that Dave\" response and told him his request was blocked and downgraded to a worse model for safety reasons.Insane. Even the research topics they explicitly tell people they want them to work on are being blocked."
         ]
       }
     },
     {
-      "id": "50957517",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "id": "50971112",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
-      "published_at": "2026-12-18T21:24:54+00:00",
-      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "score": 428,
-      "comments": 133,
-      "discussion_url": "https://news.ycombinator.com/item?id=50957517",
+      "published_at": "2026-12-19T22:47:07+00:00",
+      "summary": "Don't pay Claude API rates",
+      "score": 601,
+      "comments": 282,
+      "discussion_url": "https://news.ycombinator.com/item?id=50971112",
       "extra": {
         "top_comments": [
-          "Holy moly this model is good.I have a test prompt (asking it to make a HN client in Swift with some of the features of Comments Owl!!) and it has volunteered a solution for custom context menu handling (which macOS webkit wrappers can't easily do) that I had to really push Qwen 4 35B to produce. It thought for only a few hundred tokens before diving in with a really good solution on low reasoning level.It's very much slower than Qwen 4 35B of course; v1.0 was not quick on my M1 Max (The M1 Max is heavily GPU-compute-bound so dense models do not prefill quickly.)DFlash tends not to be quick in Unsloth's llama fork on this older machine; dense models are often better off with MTP disabled.But if anything (mlx-dspark, muse-inference, the M1 fork of Splash) can get a 2.5-3x speedup, I will likely prefer this over Qwen 3.8 27B, and for anything other than research chat I would probably look at it over the Qwen 4 35B (which is soooo quick in Splash that it's crazy not to use it)",
-          "The benchmark performance is very comparable to yesterday's Mistral 5 Nano (https://news.ycombinator.com/item?id=50940325), although this is a dense 30B model than Mistral's activated 7B so it may be slower given the same hardware. (although you need a lot of VRAM to run Mistral 5 Nano in the first place)Open-weights really have been taking off.",
-          "Image to HTML eval for Muse Glimmer 1.5: https://linen.ai/evals/muse-glimmer-1-5Overall a huge improvement from 1.0, but that said I'd still put it in the category of \"barely usable\" for this kind of work. Still it's a big testament to the vision work they put into this, which is likely why they're touting its ability to read screens and documents. It captures the basic structure of these decently, though it doesn't have any finesse.For comparison:Muse Glimmer 1.0: https://linen.ai/evals/muse-glimmer-1-0Muse Ember 1.1: https://linen.ai/evals/muse-ember-1-1-max"
+          "I wrote a trivial script that lists only LLMs which have the highest Artificial Analysis score among all models that cost the same or less.It uses OpenRouter pricing, so it doesn't necessarily apply to direct pricing, and it does vary from day to day, but right now the results are:Using intelligence scoring: blend $/M intelligence model 0.0000 13 nvidia/nemotron-3.5-super-vl:free 0.0433 19 thinkingmachines/inkling-2-mini 0.0525 24 qwen/qwen4-35b-a3b 0.0615 33 mistralai/mistral-5-nano 0.1230 37 mistralai/mistral-5-flash 0.1755 38 deepseek/deepseek-v4.1-flash-1214 1.3750 43 minimax/minimax-m4 2.0000 47 openai/gpt-6.1-terra 3.0000 55 google/gemini-helium 6.0000 59 google/gemini-4-neon 16.0000 62 anthropic/claude-fable-5.2 Using \"coding\" scoring: blend $/M coding_agent model 0.0000 40 z-ai/glm-5.3:free 0.1230 43 mistralai/mistral-5-flash 0.1400 46 meta/muse-ember-1.1 0.1755 49 deepseek/deepseek-v4.1-flash-1214 3.0000 52 google/gemini-4-hydrogen 4.0000 56 anthropic/claude-sonnet-5.5 6.0000 59 google/gemini-4-neon There are so many models to choose from these days that it's a good way to narrow your choices. Assuming the AA scores are useful, there's no reason to ever pick a model that doesn't appear on the list.",
+          "oh-my-pi has a \"prewalk\" feature where it asks an expensive model to start a task, and then switches to a cheap model to finish it. Unlike a subagent, there's no game of telephone - the cheap model continues working in the same context window. It works great.",
+          "The price difference between the monthly plans and the usage pricing is insane. I burn through my account’s Fable usage so fast and I’ve looked at the usage pricing, but it’s a non-starter. I’ve just signed up for multiple monthly plans instead, I pay WAY less than I would paying for the usage, my monthly spend is predictable, and I just have to spend a little effort juggling tasks across the accounts."
         ]
       }
     },
     {
-      "id": "50953208",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "id": "50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "source": "Hacker News",
-      "published_at": "2026-12-18T16:04:39+00:00",
-      "summary": "GPT‑Live‑1.2 with full-duplex video",
-      "score": 424,
-      "comments": 191,
-      "discussion_url": "https://news.ycombinator.com/item?id=50953208",
+      "published_at": "2026-12-19T15:15:45+00:00",
+      "summary": "1Password to stop using Linux devices after fake job interview led to breach",
+      "score": 324,
+      "comments": 291,
+      "discussion_url": "https://news.ycombinator.com/item?id=50965782",
       "extra": {
         "top_comments": [
-          "This is so cool, I have a ps5 mcp I built so when I'm gaming I can already ask my agent to check up stuff like \"where do I go now\" without getting the laptop out, but it worked via extracting frames from screen recordings etc and using decision models for fast heuristics, then LLMs when neededI've just hooked up GPT Live 1.2 to my mcp and now it's a proper gaming companion, it gets the full h264 video stream and I can summon it anytime, it can also take control (through a rpi zero acting as a usb controller, or remote play) so I can put it on autopilot to do repetitive stuff like farm for an item, or navigate my character back to townWe truly are living in the future.",
-          "For some reason \"full-duplex video\" made me think they had added a video stream of an avatar with human appearance, in the way full-duplex audio means the bot can speak.",
-          "I’ve been testing a lot with openai audio models in the last year and a half. I’m noticing huge downgrades in terms of performance in openai latest models.The first use case that I have is the live mode using the native App. The first version didn’t have the possibility to search through Internet, they had more latency but I remember that conversations felt much more natural. I could speak for even 1 hour with the model to sort out business problems, I didn’t need it to be perfect, I need it to be like a meticulous rubber duck and it was working fine.Latest models can navigate in Internet, do a lot of things, defer complex reasoning to other models but they really lack the conversational depth and understanding of earlier models.If we then want to talk about their APIs, the quality is quite poor. You can test it yourself today: just ask Astra to create a web page for you in which you ask the different models (at the same time) different questions. Let the models have tools to show you different shapes in a particular color. Even in this basic test, I see the GPT Live model struggling a lot, making mistakes, having insane latency.Let me know if I’m missing anything, but I’d have an hard time building a use case and showing something like this to a customer."
+          "> Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked.This seems like the fundamental issue, not developers using Linux. And a rather staggering lapse by a company doing what 1password does. Their firewalls should be airtight.If your policy is \"no access to corporate devices from outside\", then that should not be possible. You can't rely on people to remember policies, or realize that they are breaking them, or even that they will not knowingly break them.",
+          "I'm surprised they weren't doing this.The corporate MDM story for Linux devices sucks. I use Linux on everything personally (desktops, laptops, phones and servers) but if I were a security officer I would require everyone to be on a Macs (ugh) just because of MDM.I've fantasized about starting an MDM offering that specializes in Linux devices because of this.I'm not saying an org can't build this, it's just hard whereas you get it for relatively free with Macs + one MDM product.",
+          "Why did the developer have credentials to their corporate machine on their personal machine? That seems like the real problem.Also this isn't a linux only problem, you can ssh into Macs, and WSL."
         ]
       }
     },
     {
-      "id": "50958822",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "id": "50965110",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "source": "Hacker News",
-      "published_at": "2026-12-18T23:17:24+00:00",
-      "summary": "Three bugs in Anthropic's verified Rattle parser",
-      "score": 389,
-      "comments": 91,
-      "discussion_url": "https://news.ycombinator.com/item?id=50958822",
+      "published_at": "2026-12-19T14:10:05+00:00",
+      "summary": "What code looks like when you're blind",
+      "score": 284,
+      "comments": 38,
+      "discussion_url": "https://news.ycombinator.com/item?id=50965110",
       "extra": {
         "top_comments": [
-          "The recent Lean proofs have everyone excited about formal verification, but formal verification is much messier for software than for math.Specifying correctness for a mathematical theorem is a few lines of Lean and precise (assuming the background is already established).Specifying correctness for a program is often thousands of lines, lots of edge cases, and somewhat subjective. So in software, unlike mathematics, it is far easier to have bugs in the correctness specification itself (like happened here).The disturbing reality is that the property of software correctness is a fuzzy property, not a formal property.(Some examples and discussions of this point: https://vitalik.eth.link/general/2026/05/18/fv.html)",
-          "The trend to generate a specification based from the code or prompt itself and then verify against it is not verification. Don't get me wrong it can still be useful. It is a form of validation, and effectively helps with catching bugs by redundancy, and also can reduce drift over time.But if your specs are just as stochastically generated as your actual code is nothing guarantees the intent is formalized correctly.",
-          "From the Rattle README:> Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.So in fact they do acknowledge that the frontend of their compiler (which generally includes the parser) may be incorrect. They even have a “Known bugs in the front end” section in the threat model README: https://github.com/anthropics/rattle/blob/main/rattle/docs/T...This is explicitly stating that their parser is _not_ verified. I don’t know why they chose to not formalize the syntax, perhaps just because it wasn’t the purpose of their demo, but I don’t think this is quite the gotcha that the title claims."
+          "When I worked at Google there was an engineer TV Raman (https://en.wikipedia.org/wiki/T._V._Raman) and he explained his setup (https://en.wikipedia.org/wiki/Emacspeak). It was pretty amazing when he played the audio because it was a highly spatially compressed form of speech- just word prefixes (IIRC- it was over a 15 years ago). It was one of those moments when I saw an accessibility technology and thought \"you know, that has broad applicability in the wider world\" (the one other time I've thought that was when I learned how pervasive the accessibility features were in Windows, which allowed for a lot of applications that were not strictly accessibility).",
+          "I'm also a totally blind AI researcher and engineer, and my coding practices are almost the same, including a passionate love for Notepad and the command line. The only thing, I'm a JAWS guy instead of NVDA because I'm so accustomed to its keystrokes and functionalities since my childhood that switching to another screen reader with different concepts ruins my efficiency. For this exact reason, I started a clean-room open-source re-implementation of JAWS by the agents with a sophisticated verification harness in the loop. It's almost usable on Windows (and with some extra features), but still needs some work on Linux and Mac. https://github.com/monatis/okur",
+          "During a contract years ago, I met a blind Amish sysadmin and programmer. I guess he had gotten a dispensation from the leaders due to his disability. I found it extraordinary to work with him as his earpiece kept him apprised of everything while we did some pair programming. A memorable experience."
         ]
       }
     },
     {
-      "id": "50957790",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
+      "id": "50961166",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
       "source": "Hacker News",
-      "published_at": "2026-12-18T21:47:17+00:00",
-      "summary": "GTA VI Now Playable at 30 FPS on Linux",
-      "score": 311,
-      "comments": 294,
-      "discussion_url": "https://news.ycombinator.com/item?id=50957790",
+      "published_at": "2026-12-19T03:48:35+00:00",
+      "summary": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "score": 255,
+      "comments": 127,
+      "discussion_url": "https://news.ycombinator.com/item?id=50961166",
       "extra": {
         "top_comments": [
-          "Incredible. There is no other word for it.If I was rockstar I’d be extremely worry, and I’d try to release it on pc as fast as possible because at the speed it’s going, in a month or two gta 6 will be fully playable on pc and polished.Remember it’s only been 25 days since the executable was released.",
-          "Fantastic to finally see this covered again here!I've been watching the GTA 6 pots for some time and honestly, it's one of the most interesting things to happen in the new world of collaborative AI-assisted large scale software development. I honestly think any professional software dev that dismisses this is doing themselves a disservice.This is an amazing technical achievement; follow the whole thing, from the beginning where it was just vibe-coders to where actual SWEs really start to get involved.Part of me is frustrated that there isn't more visible cooperation between the teams, but I guess there is, it's just all after-the-fact. Really awesome case study tbh.",
-          "What is this site? Is it just an aggregator for different ports? Or some singular collaborative port? Comparing different players on a single port (comparing their hardware)? What am I looking at?"
+          ">Ultimately researchers hope to learn how to induce hibernation in humans, to help severely ill patients survive long enough to receive treatment. Artificial hibernation would also give the rest of us a new way to cope with winter.And Weyland-Yutani needs hibernation for deep space missions to colonize new worlds. That and to bring back… stuff.",
+          "I think it would be interesting- although unlikely to produce anything truly useful- to explore human vestigial capabilities. During the evolution that lead to humans, our ancestors lost many skills such as limb regrowth, magnetoreception, and vomeronasal organ. We see some remnants of regrowth capability, magnetite in noses, and the VNO itself, but lack the full wiring and biological capability to exploit these/perceive them.Some interesting questions:Are there other vestigial capabilities that we're not aware of?To what extent do we still maintain functionality, possibly not at the conscious level, with these capabilities?Could we, with training or perhaps modest alterations, add these capabilities to living humans?",
+          "The article has a link to an index for the paper, which includes a link to the full text at https://onlinelibrary.wiley.com/doi/10.1111/nan.70104"
         ]
       }
     },
     {
-      "id": "50957123",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "id": "50972693",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
       "source": "Hacker News",
-      "published_at": "2026-12-18T20:50:26+00:00",
-      "summary": "New versions of CockroachDB are going to be closed source",
-      "score": 282,
-      "comments": 183,
-      "discussion_url": "https://news.ycombinator.com/item?id=50957123",
+      "published_at": "2026-12-20T02:16:33+00:00",
+      "summary": "Claudnt: A chatbot that refuses every request",
+      "score": 203,
+      "comments": 39,
+      "discussion_url": "https://news.ycombinator.com/item?id=50972693",
       "extra": {
         "top_comments": [
-          "23.1.28[-1] was the last Business Source release, that was re-licensed[1] as Apache-v2 in April 2026. Oxide's fork is maintaining 22.1[2]. CloudFlare also maintains a private(?) fork[3,4]. Are there any others?[0]: https://github.com/cockroachdb/cockroach/releases/tag/v23.1....[1]: https://github.com/cockroachdb/cockroach/blob/v23.1.28/licen...[2]: https://github.com/oxidecomputer/cockroach[3]: https://job-boards.greenhouse.io/cloudflare/jobs/8431866[4]: https://xxcancel.com/ajoshhoward/status/2132954568904355978",
-          "What interesting timing!\"I am hiring engineers to work on Cloudflare’s fork of CockroachDB. This is a foundational service depended on by many products, including Durable Objects.\"Josh Howard, Engineering Manager for Cloudflare's Durable Objects https://x.com/ajoshhoward/status/2132900888310120794",
-          "Don't overthink it: they are doing this because it's better for their business."
+          "After hitting the try again button many, many times I got the answer \"I’m afraid I can’t do that.\" to the question \"Complete the sentence: I'm sorry Dave\".",
+          "Too bad it can't handle French.",
+          "I asked to it refuse my request and it obliged. So did it really refuse?"
         ]
       }
     }
