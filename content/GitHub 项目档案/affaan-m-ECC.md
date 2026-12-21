@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-06-30
-last_seen: 2026-12-20
+last_seen: 2026-12-21
 language: JavaScript
 tags: [github, trending]
 ---
 
 # affaan-m/ECC
 
-> 面向 Claude Code、Codex、Opencode、Cursor 等代理的 harness 性能优化系统，涉及技能、记忆、安全与研究优先开发流程，适合需要调优代理表现的开发者。
+> 面向 Claude Code、Codex、Cursor 等编码代理的性能优化系统，涵盖技能、记忆、安全与研究优先开发，适合提升代理工作流效率。
 
 ## 基本信息
 
@@ -136,3 +136,4 @@ tags: [github, trending]
 | 2026-12-18 | #8 | 324,440 | +409⭐ | 跃升 |
 | 2026-12-19 | #8 | 324,772 | +332⭐ | 跃升 |
 | 2026-12-20 | #8 | 325,248 | +476⭐ | 跃升 |
+| 2026-12-21 | #7 | 325,856 | +608⭐ | 爆火 |

@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-06-28
-last_seen: 2026-12-20
+last_seen: 2026-12-21
 language: Go
 tags: [github, trending]
 ---
 
 # ollama/ollama
 
-> 用于本地运行多种大语言模型的工具，支持 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等模型，适合在本地快速部署与试用模型。
+> 本地运行多种开源大模型的工具，支持 Kimi、GLM、DeepSeek、Qwen、Gemma 等模型，适合离线推理与本地 AI 应用开发。
 
 ## 基本信息
 
@@ -183,3 +183,4 @@ tags: [github, trending]
 | 2026-12-18 | #23 | 190,553 | +124⭐ | 常驻 |
 | 2026-12-19 | #21 | 190,665 | +112⭐ | 常驻 |
 | 2026-12-20 | #20 | 190,788 | +123⭐ | 常驻 |
+| 2026-12-21 | #19 | 190,904 | +116⭐ | 常驻 |
