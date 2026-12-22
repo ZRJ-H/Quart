@@ -1,21 +1,65 @@
 {
-  "cached_at": "2026-12-21T14:00:14.074583+08:00",
+  "cached_at": "2026-12-22T14:54:26.114625+08:00",
   "articles": [
     {
-      "id": "2612.31361",
-      "title": "CaRP: Confidence and Reliability in Parsing",
-      "url": "https://arxiv.org/abs/2612.31361v1",
+      "id": "2612.34262",
+      "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+      "url": "https://arxiv.org/abs/2612.34262v1",
       "source": "arXiv",
-      "published_at": "2026-12-18T18:59:47+00:00",
-      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blocks, we use normalized character similarity for calibration and apply a similarity threshold to identify errors. Reviewing words with confidence below 0.95 would have flagged 36.17% of scored words and missed 16.82% of observed word errors for one parser. For another, the same cutoff would have flagged 0.19% of scored words and missed 96.05% of errors.",
+      "published_at": "2026-12-21T08:13:36+00:00",
+      "summary": "Multimodal deep search agents are increasingly post-trained on complex synthetic tasks designed to demand iterative retrieval and multi-step reasoning across visual and textual web evidence. Existing synthesis methods typically organize interconnected evidence into multi-step solution structures, deriving questions via structural constraints and solver-based filtering to promote task difficulty. However, evidence sufficient to construct an answerable query is not necessarily required to solve it: visually grounded facts may be recovered through text alone, intended premises can be bypassed, and intermediate answers may leak into the prompt. A task can therefore remain valid yet fail to supervise its intended capabilities--a mismatch we term the sufficiency-necessity gap. To bridge this gap, we introduce EvidenceWeave, a task synthesis framework that jointly addresses evidence access, premise dependence, and information exposure. By composing qualified atomic relations into multi-step dependencies while keeping intermediate answers implicit, EvidenceWeave ties evidence acquisition and intermediate reasoning to the information requested by the query. Extensive experiments show that our queries yield lower direct-answer recovery rates than the public queries evaluated, depend strongly on online visual access, and elicit visual evidence acquisition and use in correct teacher solutions. Fine-tuning Qwen3.5-27B on the resulting trajectories improves performance across five core benchmarks, outperforms public-query alternatives under the same backbone, and yields more varied and connected evidence use. These results support EvidenceWeave as an approach to narrowing the sufficiency-necessity gap by turning construction evidence into targeted supervision for the acquisition, interpretation, and use of multimodal evidence. Our code and data will be publicly available.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Morgan Fung",
-          "Mohammed Wazir Adain",
-          "Ritvik Pandey"
+          "Zi-Ao Ma",
+          "Liyan Liu",
+          "Zhijing Wu",
+          "Xiaohan Yu",
+          "Lang Mei",
+          "Chong Chen",
+          "Li Huang",
+          "Chao Feng",
+          "Jinchao Ma",
+          "Sichen Kang",
+          "Siyu Mo",
+          "Eric Tao",
+          "Xian-Ling Mao"
+        ],
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "2612.34257",
+      "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+      "url": "https://arxiv.org/abs/2612.34257v1",
+      "source": "arXiv",
+      "published_at": "2026-12-21T08:12:24+00:00",
+      "summary": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-language-action (VLA) models to learn from imagined interactions grounded in past robot experience. However, scaling this approach requires efficiently coordinating rollout generation and policy optimization while accommodating diverse world models and learning algorithms. To this end, we introduce Rehearsal, a flexible and high-performance framework for large-scale offline MBRL that combines customizable learning workflows with efficient distributed execution. To support effective policy learning within Rehearsal, we develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm. RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality. Through large-scale experiments, we demonstrate near-linear scaling of rollout throughput with computational resources and growing benefits of model-based post-training with increasing amounts of offline robot experience. In our performance experiment at scale, RIMPO leverages 2,000 hours of robot experience to improve average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Haoxiang Ren",
+          "Yifei Sheng",
+          "Haonan Wang",
+          "Runjie Xu",
+          "Nan Tang",
+          "Botao Zhang",
+          "Junyin Ye",
+          "Xiang Yang",
+          "Suyao Shou",
+          "Ning Lv",
+          "Yirui Chen",
+          "Bowen Lu",
+          "Kaiqiang Tang",
+          "Fan-Ming Luo",
+          "Haoxin Lin",
+          "Yang Yu"
         ],
         "categories": [
           "cs.LG"
@@ -23,21 +67,54 @@
       }
     },
     {
-      "id": "2612.31360",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "url": "https://arxiv.org/abs/2612.31360v1",
+      "id": "2612.34255",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://arxiv.org/abs/2612.34255v1",
       "source": "arXiv",
-      "published_at": "2026-12-18T18:59:31+00:00",
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged query warp (Q-Warp) providing a target-aligned estimate, and separate reference warps (R-Warps) retaining view-specific details and disagreements that merging would discard. WEAVE combines these inputs with the original references to resolve cross-view discrepancies and synthesize the missing content. Experiments on MegaDepth and RealBench show consistent improvements with both MM-DiT and U-Net backbones. WEAVE achieves state-of-the-art reconstruction performance on both benchmarks, outperforming scene-finetuned methods on RealBench without test-time optimization.",
+      "published_at": "2026-12-21T08:11:29+00:00",
+      "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Kiet A. Nguyen",
-          "Aneesh Vartakavi",
-          "Serdar Cellat",
-          "Ismini Lourentzou"
+          "Lai Wei",
+          "Yatai Li",
+          "Junhao Zhou",
+          "Xing Wang",
+          "Jin Wang",
+          "Xiaoyu Chen",
+          "Xuerui Qiu",
+          "Xiangyu Zou",
+          "Jun Lan",
+          "Huijia Zhu",
+          "Weiqiang Wang",
+          "Yue Wang",
+          "Linghe Kong",
+          "Weiran Huang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2612.34254",
+      "title": "GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization",
+      "url": "https://arxiv.org/abs/2612.34254v1",
+      "source": "arXiv",
+      "published_at": "2026-12-21T08:10:14+00:00",
+      "summary": "Similar poses can accompany different muscle activations, and sparse surface electromyography (EMG) measurements leave whole-body motion underdetermined. We introduce the Global-Prior Decomposition Network (GPDNet) to predict muscle activity from motion and motion from muscle activity. The key idea is to use patterns shared across movements as a reference while leaving the timing and amplitude of each repetition to the temporal predictor. A vector-quantized autoencoder learns shared prototypes from paired motion and EMG clips. At inference, GPDNet retrieves a clip-level reference from the observed modality alone. The predictor subtracts the aligned reference from frame-level features to model departures from the shared pattern, then uses a learned correction to restore global context. We evaluate three temporal backbones on Muscles in Action (whole-body joint positions) and Gait120 (leg angles). When both training stages exclude the test participants or exercises, adding GPDNet to the same backbones lowers error in 21 of 24 comparisons. For example, when predicting muscle activity for unseen participants on Muscles in Action, adding GPDNet to a convolutional Transformer reduces prediction error by 11.0%.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Tengwei Li",
+          "Pengfei Ren",
+          "Chu Tang",
+          "Zhou Xue"
         ],
         "categories": [
           "cs.CV",
@@ -46,74 +123,24 @@
       }
     },
     {
-      "id": "2612.31356",
-      "title": "Optimal Sequential Calibration",
-      "url": "https://arxiv.org/abs/2612.31356v1",
+      "id": "2612.34253",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "url": "https://arxiv.org/abs/2612.34253v1",
       "source": "arXiv",
-      "published_at": "2026-12-18T18:58:13+00:00",
-      "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectation and with high probability. It randomizes over at most two forecasts per round, takes logarithmic time per round in the worst case and uses $O(T^{1/3})$ space through round $T$. We next construct an oblivious adversary that forces expected error of at least $T^{γ^*-o(1)}$, even if the forecaster knows the joint distribution of the outcome probabilities in advance and sees each probability before forecasting. Thus adaptivity does not change the minimax calibration exponent. Finally, by deriving and analyzing two further characterizations of $γ^*$, we show that \\[ 0.58008 < γ^* < 0.60791 . \\]",
+      "published_at": "2026-12-21T08:10:05+00:00",
+      "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Georgy Noarov"
+          "Seonho An",
+          "Min-Soo Kim"
         ],
         "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "2612.31348",
-      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-      "url": "https://arxiv.org/abs/2612.31348v1",
-      "source": "arXiv",
-      "published_at": "2026-12-18T18:54:15+00:00",
-      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Jason Z. Kim",
-          "Nicolas Perrin-Gilbert",
-          "Erkan Narmanli",
-          "Alexandre Lanau",
-          "Philippe Martin",
-          "Christopher R. Myers",
-          "Itai Cohen",
-          "Joshua J. Waterfall",
-          "James P. Sethna"
-        ],
-        "categories": [
-          "cs.LG",
-          "math.DG",
-          "q-bio.GN"
-        ]
-      }
-    },
-    {
-      "id": "2612.31345",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31345v1",
-      "source": "arXiv",
-      "published_at": "2026-12-18T18:53:37+00:00",
-      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Rui Li",
-          "Zexin He",
-          "Chengkai Jin",
-          "Zhi Hou",
-          "Xingang Pan"
-        ],
-        "categories": [
-          "cs.RO",
-          "cs.AI"
+          "cs.AI",
+          "cs.CL",
+          "cs.IR"
         ]
       }
     }

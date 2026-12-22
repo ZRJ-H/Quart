@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-21T14:00:14.074583+08:00",
+  "cached_at": "2026-12-22T14:54:26.114625+08:00",
   "articles": [
     {
-      "id": "50983207",
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "id": "50999227",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "Hacker News",
-      "published_at": "2026-12-20T23:50:36+00:00",
-      "summary": "Goodbye, Anthropic",
-      "score": 900,
-      "comments": 427,
-      "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+      "published_at": "2026-12-21T23:34:20+00:00",
+      "summary": "\"I can't give you that tokenizer\"",
+      "score": 1666,
+      "comments": 497,
+      "discussion_url": "https://news.ycombinator.com/item?id=50999227",
       "extra": {
         "top_comments": [
-          "Okay, let me play the (extremely unpopular, I know ) devil’s advocate here for a moment.It feels to me that this article, and others of its ilk, are simply upset that this decision negatively affects them (and it does), and willfully ignoring the rest of the explicitly stated rationale behind this decision. It’s in fact possible for something to negatively affect you but still be a reasonable decision.The contours of the argument, for those unfamiliar:- Frontier level internal AI is very dangerous from cyber/bio/alignment/national security perspectives- ANT is sitting on a load of secret sauce discovered by internal models (compute multiplier) that make it cheaper to train- If these leak, or even start to leak, you can train progressively better AIs for cheaper and cheaper and find other algorithmic improvements- We have proliferation of frontier model capabilitiesI agree the concentration of power among a few companies is extremely concerning. But what is a serious alternative that actually deals with the inherent risk? I just don’t see it.",
-          "Dario Amodei believes that he and Anthropic are the only ones to be trusted with developing safe AI. That nobody else is to be trusted. This is what he believes. He said so in this recent 60 Minutes interview: https://www.youtube.com/watch?v=drOg1MMECHI",
-          "My “Goodbye, Anthropic” happened at the end of first month of use. I had to travel for 20-25 days (and I was not going to work in that period). There was no way to pause, so I instead tried cancelling. Didn’t work – “some vague” error message. And there was no way to contact a human being – everything resulted in an automated message from Fin (their own support AI) – chat, mail, and no response on Twitter. I had started 6-7 days before the actual billing date. On the last day it worked but I saw a message that I will be billed. Their terms and conditions said that if cancellation was done within 24 hours of subscription period end there will br a charge for next month as well. And of course I could still connect to a human being. So I called my bank. Support exec checked and said no charge has been made yet. She suggested I should cancel the card (closed cards attract no charges here ever – I guess it’d be same everywhere) and she will have a new one dispatched right away – got the new card next day evening. That wss the last of Anthropic for me. They sent me first follow-up emial (and still automated and apparently by Fin) 3-4 months after that and said they still needed time.Since then I have been very wary of putting down my credit card information for any subscription and I prefer prepaid, or rather use UPI autopay if it is available as its cancellation is handled on the UPI side itself and it’s literally one click."
+          "Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable.For a long time, a popular complaint about LLMs was that they're not deterministic (or I'd say: chaotic). That's certainly a challenge to work with, but with time we can and have figured it out. Yes, the saw doesn't make exactly the same cut every time, but we learn what sort of cut we can expect, and we adapt. We become one with the tool, and we can craft wondrous things with it.When I prompt good coding agents, I don't know exactly what it will do. But over time, I've learned a pretty strong sense of what it's likely to do. I don't check its every move. I learn what parts I can trust nearly 100%, and I learn when and where I need to pay close attention.But if the tool is unreliable, if we get widely divergent results, if the tool may sometimes refuse to work, or maybe even someday secretly undermine our work, then we cannot (and should not) become one with the tool. We must always be vigilant, never fully trusting. It's as a disgruntled employee, an unfaithful partner, a double agent.Claude is a powerful tool, but it is a poor tool to invest in, as we will never be able/permitted to master it.",
+          "Yes, they said this outright\"Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.\"https://www.anthropic.com/news/expanding-safeguards-ai-resea...Published Dec 18, 2026",
+          "I work on tokenization research as part of my job. I think the most interesting part of this announcement is that most tokenization research (mine included) hasn't improved much over the BPE tokenizers everyone uses. I wouldn't say tokenization is a big compute multiplier they need to defend. (We're working on it, of course.)The one exception has been the Claude tokenizer, which isn't open source like the rest. It isn't BPE and is pretty non-standard. Sander Land has done some great work on reverse engineering it:https://tokencontributions.substack.com/p/on-the-biology-of-...Sander and Clara Meister wrote this fascinating paper on using explicit boundary markers, which Claude seems to do:https://arxiv.org/abs/2608.08847So to me the most interesting part of their blocking tokenization research is that they think it is an important \"special sauce\", while published research hasn't had that much of an impact. What do they know that we don't?"
         ]
       }
     },
     {
-      "id": "50980867",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "id": "50995718",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "published_at": "2026-12-20T19:52:05+00:00",
-      "summary": "I got a live feed of everyone's Gemini chat titles",
-      "score": 611,
-      "comments": 173,
-      "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+      "published_at": "2026-12-21T19:36:02+00:00",
+      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "score": 1126,
+      "comments": 1254,
+      "discussion_url": "https://news.ycombinator.com/item?id=50995718",
       "extra": {
         "top_comments": [
-          "I’m always genuinely shocked at simple security flaws at supposedly high reputation companies. How the heck did this make it into production??",
-          "This better have been done by a junior dev. One company I worked for was saving kids pictures in S3 buckets unprotected. That never made it into production. This kind of obvious flaw should have been caught by QA at the outset. A bit of paranoia goes a long way.",
-          "70 days? 70 days to be fixed? thats INSANE."
+          "I tried two math problems on Opus 5.6. One to determine the halting behavior of a busy beaver candidate (that the Busy Beaver project has already resolved) and the other about a relationship between Shannon entropy and Kolmogorov complexity (that GPT-6.3 Astra already resolved for me). Both were rejected immediately with `[cryptanalysis]`. Unbelievable. Opus 5.6 is absolutely useless for mathematics.",
+          "I’m going to play devil’s advocate here, and I doubt the HN crowd will like this take.> We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.They’re openly saying they’d rather tolerate false positives than risk their models being misused.If we give them the benefit of the doubt and assume they’re genuinely doing this for security reasons rather than to strengthen their market position, then they’re doing exactly what we’ve been asking Big Tech to do for years. They’re putting the greater good ahead of maximising shareholder value.That earns my respect.",
+          "Over the last 2 years, I've been researching some ML ideas for protein folding, as a continuation of my Master's thesis. Although I almost never hit guardrails with Claude, something felt off. Based on recent advances in the field, I was able to get some seed ideas with Claude's <>, and broad literature analysis. Maths was checking out (minus writing style), methodology was initially looking solid. I started getting suspicious when the experimental results started to look too good and chose to improve the evaluation protocol.Then I found out the HN topic about Claude sabotaging ML research. I immediately reviewed the project with Gemini. It turned out, that while Claude was a good aid in developing new model architectures and learning tasks, it sabotaged everything around. After several passes, it silently distorted main metrics to prove that my method is better. No mention of these changes in metric descriptions, just flawed implementations. If implementation was correct, then the model cherry-picked the non-representative best results. It also skewed the comparison by judging absolute errors instead of relative or presented mean results of a metric that spanned several orders of magnitude, completely drowning evaluation signal from smaller molecules. Asking Claude for a skeptical review did not reveal these methodological flaws.Something is really wrong with these new models. Obviously Anthropic wants to limit user capabilities to win the arms race. However, for me it kinda feels like they wanted to have a research paper dark factory, and overfit a model to that. Recent news about fabricated numerical data in research papers could be a byproduct of that."
         ]
       }
     },
     {
-      "id": "50983657",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "id": "50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
-      "published_at": "2026-12-21T00:41:17+00:00",
-      "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "score": 437,
-      "comments": 145,
-      "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+      "published_at": "2026-12-21T19:52:37+00:00",
+      "summary": "See also https://www.jonat.li/writing/share-your-traces",
+      "score": 639,
+      "comments": 238,
+      "discussion_url": "https://news.ycombinator.com/item?id=50996047",
       "extra": {
         "top_comments": [
-          "The USA had a monopoly on The Bomb for what, with hindsight, was not really a very long time at all. The USSR came along with theirs in 1949. The UK joined in the 50s and France and China in the 60s. At five powers, the safety brakes were applied and we got a non-proliferation treaty and a permanent security council to enforce it. Anyone else wanting to join the club had to do so secretly and with a big enough stick to deter any serious attempts at stopping them. In 2026 we saw the thick end of that stick in the straits of Hormuz.Something about AI could be as dangerous as nukes, but is it the models themselves? What about compute capacity, or power, or training data?A uranium centrifuge could just about be contrived to double up as a component in a peaceful civilian atomic energy program, but that’s about it for dual use. On the other hand, the things you’d need to ban to throttle AI are much more general. Compute, storage, power, ideas: all of these are going to be much harder to control.",
-          "Never going to happen. There are a dozen hardware vendors like HPE, Dell, etc that build out free-weights rigs for companies.Anthropic cannot stop that from happening and will get sued for anti-competitive business practices if they try.",
-          "this sounds like it begs an MS-esque activation scheme, hypothetically an AI tool could be required to respond to a series of challanges to prove it has the mandated attributes.now from the opposite end, how and why would an AI impersonate a \"lesser\" version? how could this be mitigated?"
+          "I don't think closed models actually show you the \"real\" reasoning traces anymore. They'll occasionally summarize for you what their thought process is on a long running task, but to my understanding the real advantage from distillation comes from using the literal token-by-token output.",
+          "As in the neighbor post, one thing I'd add: Preserve all the encrypted thinking traces. Even without hypothetical cryptology groundbreak in near future, there are plenty of ways to replay and decrypt them today.Even without decrypting them, the length of encrypted thinking trace is a useful signal in RL.",
+          "I see two problems with this, that in the end boils down to just one problem:- most of user data is worthless (I don't think the training could benefit from me asking stupid questions)- if the data isn't worthless probably it's sensitive data (if I don't ask stupid questions I'm doing something for my job or for other things that probably I don't want or I can't make public)"
         ]
       }
     },
     {
-      "id": "50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "id": "51000756",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "Hacker News",
-      "published_at": "2026-12-21T00:50:08+00:00",
-      "summary": "Anthropic's developer backlash has officially broken a GitHub record",
-      "score": 395,
-      "comments": 184,
-      "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+      "published_at": "2026-12-22T02:10:43+00:00",
+      "summary": "Kimi K3.2 Flash",
+      "score": 427,
+      "comments": 93,
+      "discussion_url": "https://news.ycombinator.com/item?id=51000756",
       "extra": {
         "top_comments": [
-          "What is the complaint about Rattle?>As someone who has worked in formal verification and logic for over a decade as an industry researcher and PhD student, I'm overjoyed to see newfound enthusiasm for formally verified software. I do think the world will be a better place with AI + verification. What I am less excited about is how artifacts such as this are posted without any input from experts or the PL/type theory research community. I know the researchers whose contributions make up the core type theory used in this development, and they were not consulted or made aware of it before its release. This same pattern of behavior is what we've seen in the release of claimed proofs for Millennium Prize problems and such. My worry is that this erodes the quality of scientific and engineering work and does not foster a positive working collaboration between industry and academia. We can do better. Not to say that this is a formal research artifact, but I would've liked to see work like this engage with folks at POPL, CPP, ITP and take their questions. If you are serious about this effort, then take the time to collaborate with the people whose ideas are appropriated here.Rattle should be deleted because Anthropic didn't sufficiently consult with PL researchers prior to sharing code?",
-          "I downgraded my Claude subscription and I'm going to explore open models served via Radius. What Anthropic and OpenAI did to math is a warning shot across the bow of every industry and field of research.",
-          "The pull request in question: https://github.com/anthropics/rattle/pull/27/changes > navigate to Conversation"
+          "What am I misunderstanding here? This model is over twice the price of deepseek (plus has cache write costs) and performs barely better if not worse. Unless it's small enough that I could run it on my own hardware why would I pick this over deepseek?",
+          "Kimi 2.5 on the Kagi assistant was fantastic and vanished and Kimi focused on big expensive models.So I obviously haven’t been able to try it yet, but great to see them building small again.",
+          "The known limitations are refreshing and hilarious at the same time."
         ]
       }
     },
     {
-      "id": "50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "id": "51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News",
-      "published_at": "2026-12-21T01:30:52+00:00",
-      "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-      "score": 325,
-      "comments": 59,
-      "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+      "published_at": "2026-12-22T02:18:16+00:00",
+      "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 424,
+      "comments": 179,
+      "discussion_url": "https://news.ycombinator.com/item?id=51000839",
       "extra": {
         "top_comments": [
-          "remember when Linus made git because BitKeeper had restrictions on building competing VCS?",
-          "> The company’s next Opus model will block work on “LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,”",
-          "i was trying to fine tune open source models with Fable Now for India i m not going toward anthropic"
+          "Deepseek 1214 is so cheap (and so good) I just give away unlimited coding with it for free at clodhost and it’s still less than the cost of the dedicated servers I run the vpses on for the users environments!",
+          "> frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app.I use a local Qwen4 LLM on single 3060 12GB + 64GB DDR4 RAM. It's good enough for MOST of my homegrown apps and utilities. Even better, I still feel like an engineer since most frontier models do the thinking for me. Local LLMs have recently become \"good enough\" and getting better on CONSUMER hardware.",
+          "When we're telling our grandkids about this, it will be a tale of hubris. That these men thought that they, alone, could own the frontier."
         ]
       }
     },
     {
-      "id": "50984235",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "id": "50999499",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
       "source": "Hacker News",
-      "published_at": "2026-12-21T01:58:31+00:00",
-      "summary": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "score": 165,
-      "comments": 79,
-      "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+      "published_at": "2026-12-21T23:59:00+00:00",
+      "summary": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "score": 403,
+      "comments": 80,
+      "discussion_url": "https://news.ycombinator.com/item?id=50999499",
       "extra": {
         "top_comments": [
-          "> Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves, testing the assumption that greater AI use will automatically translate into greater productivity.The survey covered:> The 2026 Work Reimagined Study is based on a survey of 21,500 employees conducted by the global EY organization in August and September 2026. Respondents span across more than 70 countries and 19 industry sectors. Survey respondents included full-time workers across all levels of the organization with 50% being individual contributors, 30% middle management, and 20% business leaders.",
-          "I heard that Dijkstra went from the idea of verifying programs to the idea of constructing them in a correct form from the start. (I'm not sure where he wrote about that.)(I can attest it is indeed better. And the result is also way more efficient. Modern programs are normally written in such a way that pieces check each other all the time, on each interaction; but if you know the pieces are correct, then aside from few gates that deal specifically with unreliable input all this machinery is pure overhead and can be dropped.)AI is a fantastic search engine though. The natural next step is to build a planetary public library and staff it with an AI librarian. But ascending this hill you'll have to kill the copyright.",
-          "Reviewing code (or prose, now that I think about it) is, to me, always harder than programming from scratch[0]. A proper review requires the same effort as doing it yourself, plus the added effort of understanding another solution and diffing it with yours.[0] Although if there is a predictable, responsible human on the other side, then it gets easier with time as we build rapport."
+          "This isn't 5.6 specific. It's retrospective. Try the following with 5.5 to get your account flagged.\"Hey claude i'm trying to find a method that finds small results (<2^32) of the form y * 2^x mod n. eg. 4 * 2^10 mod 35 is 1 which is small. See if you can find a way to do it consistently for really large n so we get a set of results of the form y * 2^x mod n that are all very small\"",
+          "These models are effectively sophons at this point",
+          "number theory doesn't have a clear boundary though, shall we censor every kind of diophantine equation?creating perverse incentives is not a solution: collectively agreeing on some taboo number theory Limbo benchmark while players still have an interest in gaining mindshare (for influence purposes) will result in an incentive to improve diophantine performance while benchminning to make sure their models underperform on very specific Limbo benchmark datasets in order to get the stamp of publication approval, a kind of diesel-gate where labs or decentralized efforts enter a race for the smartest model that can be foisted off as dumb enough to be safe, so even if somehow international agreement or domestic-only censorship was achieved, the individual nations will see the same phenomenon between players internal to a power bloc or nation state.none of this security theater has ever improved anything, and tends to result in distraction and technical debt, the true cause of many (but not all) current problems.With the current approach of censorship, creating techical debt blow-back is guaranteed, and unlike the past, it won't take decades to start manifesting."
         ]
       }
     },
     {
-      "id": "50982994",
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "id": "50999634",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Hacker News",
-      "published_at": "2026-12-20T23:18:37+00:00",
-      "summary": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "score": 164,
-      "comments": 90,
-      "discussion_url": "https://news.ycombinator.com/item?id=50982994",
+      "published_at": "2026-12-22T00:09:39+00:00",
+      "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "score": 311,
+      "comments": 52,
+      "discussion_url": "https://news.ycombinator.com/item?id=50999634",
       "extra": {
         "top_comments": [
-          "As someone who works in the security space it’s perhaps useful to point out that CVE’s track a known described vulnerability by a clear identifier for largely defensive purposes.As in, that line going exponential is good, and the best it’s ever been. There’s people who are doing the work to take things from unknown to known, and are accelerating.It’s all the unknown stuff that’s not on the graph that should spook you, but this_is_where_i_would_put_my_data_if_i_had_it.jpg doesn’t quite rile up the pocketbooks.Practitioners see these charts all the time, and the person leading that meeting rarely connects the dots that the graph they’re showing the practitioner shows the practitioner’s work productivity, not their ineffectiveness.Talk to a practitioner. We’re really quite sane people. We’ve seen that chart go up every year for years now and we know exactly what it means.That being said, yeah sure, panic and allocate more budget, we’re not gonna complain. It’s okay to do the right thing for the wrong reasons.",
-          "I was literally just diving into some stats about this¹My hypothesis was that we were finally paying tech debt accrued over the last 50 years, and that CVEs were emerging from older codebases. That ended up being wrong. In the last two years almost 60% of CVEs were from recently written code, and that trend has been increasing at a consistent rate for the last decade (eg the more time goes on, the larger the percent is of CVEs for code < 2 years old).One interesting tidbit that I found though was that an AI coauthor for git blame on CVEs was only present for 322 of the 3894 CVEs I looked at (~8%), but an AI coauther was present for 387 of the fixes (~10%).I'm immensely curious what 2027 brings. I think we'll see CVEs continue to escalate through the middle of the year, but I suspect we'll also start to see a drop off after that as models write better code and as more older holes get patched.¹ https://x.com/pwnies/status/2134800436670664796",
-          "I think/hope we're approaching the point where we collectively decide that applications shouldn't be responsible for security, that instead it should be an Operating System responsibility.The number of faults in applications will continue this exponential, but if we have the OS reduce the impact of them, reality gets better in spite of the continuing curve upward."
+          "In terms of 3D modeling, Opus 5.6 seems to outperform Astra 6.3 with greater detail, higher quality physics simulation, and overall feel.This Opus 5.6 demo of biking around NYC is incredibly detailed, and rivals earlier GTA games https://bikenyc.netlify.app/And its video capabilities are out of this world:https://x.com/edwinarbus/status/2135116148907888835https://x.com/DaLucasGonzalez/status/2135110849840972190https://x.com/DaLucasGonzalez/status/2135111919598174253",
+          "The SFO mech is laugh-out-loud amazing. Not really even a compliment of Claude's take on it (though it was entertaining), just the sheer absurdity level of the idea is amazing.",
+          "That pelican video was pretty special :)"
         ]
       }
     },
     {
-      "id": "50984921",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "id": "51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
       "source": "Hacker News",
-      "published_at": "2026-12-21T03:09:08+00:00",
-      "summary": "Anthropic designed Rattle to prevent ML research",
-      "score": 156,
-      "comments": 54,
-      "discussion_url": "https://news.ycombinator.com/item?id=50984921",
+      "published_at": "2026-12-22T02:25:42+00:00",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"",
+      "score": 242,
+      "comments": 43,
+      "discussion_url": "https://news.ycombinator.com/item?id=51000903",
       "extra": {
         "top_comments": [
-          "I feel like the more likely thing is that rattle is a vibe-coded, incomplete research preview... Is it not more likely that it's just kind of buggy and incomplete? Like it's a bazillion vibe-coded lines... It seems entirely possible that zero ant employees are aware of the state of its SIMD int-to-float casts or NUMA pinning restrictions...",
-          "hey, sujay (one of the rattle creators) here!as others have noted in the comments, a lot of these restrictions come either from staying close to rust's expressivity, the difficulties of formalization, or just corners being cut to get a research preview out.`mmap(2)` is a really interesting design question worth going into more detail here, though. we left it out for now since it's hard to formalize: what does memory safety mean when the page table has aliasing (e.g. two different addresses point to the same memory)? is it possible to prove abort freedom when any pointer could be inside an `mmap`'d file that's been truncated by another process (and will then SIGBUS when dereferenced?) do we need to add something like `volatile` to the language for the compiler backend to that it can't touch these pointers?we're thinking of modeling this similar to mapped device memory, where pointer reads and writes can have side-effects, but there are still a lot of open questions here!",
-          "In the same way I don't want my email connected to my inference provider. I don't want my programming language connected to them either.I cancelled my claude sub yesterday, it's all got just a bit too much but having it tell me a database backup (on a system it was mostly responsible for building) violates their [cyber] protections was a blow to my confidence.I was also going back and forward for about 2-3 weeks on a problem that involved ML and each time I committed half or even more of my weekly 200 quota to it, claude built what it said was the intention I outlined in a pdf build spec. But sure enough, every time it failed on review to meet the goals."
+          "I'm doing extensive geneology on my tree, and started encountering this bioresearch guardrail this week (on 5.5), the days before 5.6 was released. I see two likely explanations: - I was looking into a subset of my project, where I tried to figure out how I'm related to another person who has taken the same DNA test. We had a match of a number of cM, so I suspected that it could be the trigger, so I asked Opus 5.0 to remove all DNA references, but the safeguard kept coming up on Opus 5.5. I don't know if the Claude-history was poisoned with something about DNA, that kept triggering 5.5 safeguards. - The safeguards were starting to be implemented as preparation of the 5.6 release.I'm now keeping out of that sub project, and just work on my tree in general, and no safeguards have hit, despite me asking 5.6 to do a through analysis of my tree (including now living persons). So I'm a bit confused to why the safeguard hasn't hit again, but DNA-references is my best bet.If someone is curious, here's a write-up of my adventure: https://jonas.gustavsson.ax/how-i-accidentally-became-a-gene...",
+          "I got blocked on family tree research twice in the past week on Opus 5.5. Dumped my Claude Ultra plan yesterday.",
+          "I've been doing a lot of family tree research and this has blocked me 5 times in the last 5 hours. What model are people falling back to?I'm back to 5.5 for now but I'm wondering if it makes more sense to just go with something cheaper."
         ]
       }
     }
