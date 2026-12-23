@@ -1,147 +1,146 @@
 {
-  "cached_at": "2026-12-22T14:54:26.114625+08:00",
+  "cached_at": "2026-12-23T14:22:21.760758+08:00",
   "articles": [
     {
-      "id": "50999227",
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "id": "51017091",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
       "source": "Hacker News",
-      "published_at": "2026-12-21T23:34:20+00:00",
-      "summary": "\"I can't give you that tokenizer\"",
-      "score": 1666,
-      "comments": 497,
-      "discussion_url": "https://news.ycombinator.com/item?id=50999227",
+      "published_at": "2026-12-23T01:42:43+00:00",
+      "summary": "Clint Eastwood has died",
+      "score": 477,
+      "comments": 124,
+      "discussion_url": "https://news.ycombinator.com/item?id=51017091",
       "extra": {
         "top_comments": [
-          "Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable.For a long time, a popular complaint about LLMs was that they're not deterministic (or I'd say: chaotic). That's certainly a challenge to work with, but with time we can and have figured it out. Yes, the saw doesn't make exactly the same cut every time, but we learn what sort of cut we can expect, and we adapt. We become one with the tool, and we can craft wondrous things with it.When I prompt good coding agents, I don't know exactly what it will do. But over time, I've learned a pretty strong sense of what it's likely to do. I don't check its every move. I learn what parts I can trust nearly 100%, and I learn when and where I need to pay close attention.But if the tool is unreliable, if we get widely divergent results, if the tool may sometimes refuse to work, or maybe even someday secretly undermine our work, then we cannot (and should not) become one with the tool. We must always be vigilant, never fully trusting. It's as a disgruntled employee, an unfaithful partner, a double agent.Claude is a powerful tool, but it is a poor tool to invest in, as we will never be able/permitted to master it.",
-          "Yes, they said this outright\"Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.\"https://www.anthropic.com/news/expanding-safeguards-ai-resea...Published Dec 18, 2026",
-          "I work on tokenization research as part of my job. I think the most interesting part of this announcement is that most tokenization research (mine included) hasn't improved much over the BPE tokenizers everyone uses. I wouldn't say tokenization is a big compute multiplier they need to defend. (We're working on it, of course.)The one exception has been the Claude tokenizer, which isn't open source like the rest. It isn't BPE and is pretty non-standard. Sander Land has done some great work on reverse engineering it:https://tokencontributions.substack.com/p/on-the-biology-of-...Sander and Clara Meister wrote this fascinating paper on using explicit boundary markers, which Claude seems to do:https://arxiv.org/abs/2608.08847So to me the most interesting part of their blocking tokenization research is that they think it is an important \"special sauce\", while published research hasn't had that much of an impact. What do they know that we don't?"
+          "What I loved about Clint Eastwood was how he spent his career interrogating the characters he took on in his early Western career. For me the defining Clint Eastwood work is Unforgiven. It's one of the deepest meditations on what it would actually cost to live as the Man with No Name (or other Western heroes from that age). In his early work, and in contemporaneous Westerns, death and murder were exclamation points or punchlines; in Unforgiven and in his later work, every death costs something.He kept returning to the myth of a great killer, a real tough guy, and what that myth costs society and the person themselves. In Gran Torino, a spiritual successor to Dirty Harry and the Man with No Name walks into final showdowns and wins by dying and ending the cycle of violence. At a time when we're told that confrontation is strength, the most iconic tough guy in our culture teaches us that there's something more. Real strength is vulnerability and sacrifice. RIP.",
+          "Able to star in movies like Dirty Harry and then direct them takes mad talent. Rest in peace.",
+          "96, what a run. As a film major myself, I admired much about him. Couple fun things, Clint was a very talented musician and without formal training composed the scores himself for some of his films. His methodology was also interesting, often there was no distinction between rehearsal and production, he just shot trusting the DP to do their thing, the opening brothel scene in Unforgiven is an example of such.A good read - Clint Eastwood: Conversations with a director and his team (Sept 2003) - https://www.dga.org/craft/dgaq/issues/0309-september-2003/cl..."
         ]
       }
     },
     {
-      "id": "50995718",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "id": "51012951",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "Hacker News",
-      "published_at": "2026-12-21T19:36:02+00:00",
-      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
-      "score": 1126,
-      "comments": 1254,
-      "discussion_url": "https://news.ycombinator.com/item?id=50995718",
+      "published_at": "2026-12-22T20:33:31+00:00",
+      "summary": "OpenRouter Introduces \"Verified ZDR\"",
+      "score": 432,
+      "comments": 193,
+      "discussion_url": "https://news.ycombinator.com/item?id=51012951",
       "extra": {
         "top_comments": [
-          "I tried two math problems on Opus 5.6. One to determine the halting behavior of a busy beaver candidate (that the Busy Beaver project has already resolved) and the other about a relationship between Shannon entropy and Kolmogorov complexity (that GPT-6.3 Astra already resolved for me). Both were rejected immediately with `[cryptanalysis]`. Unbelievable. Opus 5.6 is absolutely useless for mathematics.",
-          "I’m going to play devil’s advocate here, and I doubt the HN crowd will like this take.> We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.They’re openly saying they’d rather tolerate false positives than risk their models being misused.If we give them the benefit of the doubt and assume they’re genuinely doing this for security reasons rather than to strengthen their market position, then they’re doing exactly what we’ve been asking Big Tech to do for years. They’re putting the greater good ahead of maximising shareholder value.That earns my respect.",
-          "Over the last 2 years, I've been researching some ML ideas for protein folding, as a continuation of my Master's thesis. Although I almost never hit guardrails with Claude, something felt off. Based on recent advances in the field, I was able to get some seed ideas with Claude's <>, and broad literature analysis. Maths was checking out (minus writing style), methodology was initially looking solid. I started getting suspicious when the experimental results started to look too good and chose to improve the evaluation protocol.Then I found out the HN topic about Claude sabotaging ML research. I immediately reviewed the project with Gemini. It turned out, that while Claude was a good aid in developing new model architectures and learning tasks, it sabotaged everything around. After several passes, it silently distorted main metrics to prove that my method is better. No mention of these changes in metric descriptions, just flawed implementations. If implementation was correct, then the model cherry-picked the non-representative best results. It also skewed the comparison by judging absolute errors instead of relative or presented mean results of a metric that spanned several orders of magnitude, completely drowning evaluation signal from smaller molecules. Asking Claude for a skeptical review did not reveal these methodological flaws.Something is really wrong with these new models. Obviously Anthropic wants to limit user capabilities to win the arms race. However, for me it kinda feels like they wanted to have a research paper dark factory, and overfit a model to that. Recent news about fabricated numerical data in research papers could be a byproduct of that."
+          "It's not ZDR due to automated (ie false-positive prone) csam detectors: https://openrouter.ai/blog/announcements/csam-screening/",
+          "ZDR means that the same companies that built models off pirating every piece of media in existence and then got judges to rule it fair use are pinky promising not to use your data. With a surely easy to understand TOS with zero loopholes right?? They have already demonstrated that 1. they have no qualms about using data without permission 2. they are too powerful and nationally important to face any consequences.Trusting ZDR sounds insane to me, I don’t care how much they try to launder their reputations now. Use an actually trustworthy provider of TEE or self host.",
+          "Very useful, though this should have been how it always was.I was maintaining a list of ZDR providers that I perceived as \"more trustworthy,\" this effectively solves that for me.Edit - Verified quants would be interesting too"
         ]
       }
     },
     {
-      "id": "50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
+      "id": "51013015",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
       "source": "Hacker News",
-      "published_at": "2026-12-21T19:52:37+00:00",
-      "summary": "See also https://www.jonat.li/writing/share-your-traces",
-      "score": 639,
-      "comments": 238,
-      "discussion_url": "https://news.ycombinator.com/item?id=50996047",
+      "published_at": "2026-12-22T20:37:35+00:00",
+      "summary": "The Blood programming language",
+      "score": 426,
+      "comments": 218,
+      "discussion_url": "https://news.ycombinator.com/item?id=51013015",
       "extra": {
         "top_comments": [
-          "I don't think closed models actually show you the \"real\" reasoning traces anymore. They'll occasionally summarize for you what their thought process is on a long running task, but to my understanding the real advantage from distillation comes from using the literal token-by-token output.",
-          "As in the neighbor post, one thing I'd add: Preserve all the encrypted thinking traces. Even without hypothetical cryptology groundbreak in near future, there are plenty of ways to replay and decrypt them today.Even without decrypting them, the length of encrypted thinking trace is a useful signal in RL.",
-          "I see two problems with this, that in the end boils down to just one problem:- most of user data is worthless (I don't think the training could benefit from me asking stupid questions)- if the data isn't worthless probably it's sensitive data (if I don't ask stupid questions I'm doing something for my job or for other things that probably I don't want or I can't make public)"
+          "To test how good DeepSeek V4.1 Flash is at writing Blood and also to make it easier for me to learn Blood, I had DeepSeek create six programs in Blood and then had it translate them to both TypeScript and Rust: https://github.com/closetheloop-dev/blood-samplesMy background is TypeScript, and I can read some Rust but not write it well. I'm still going through Blood's features, but I thought I'd share the repo in case someone might find it helpful. All feedback is very welcome.If you use text editors like nvim, textmate, or zed, you should probably install these plugins to help make reading Blood easier: https://github.com/anomalyco/blood/tree/dev/editors",
+          "I came in apprehensive. I read the docs, the post, and the repo, and came out of it thinking1) nice work2) if RSI hits compilers + languages, and language semantics becomes a matter of \"What's the most convenient expression for AI?\" where and how do humans need to fit into this loop? Do you see where I'm going with this?If the end game is that programs are formally verifiable at the bytecode level, you can build a pyramid of provably correct bytecode from small primitives. That bytecode is smaller, leaner, and faster than anything humans have ever produced, and then you can use that code to create subsequent versions of itself. Is there an end state where all AI are using one hive-mind-developed super language which compiles to everything?What's the point of all the separate languages anymore in a few years?",
+          "I’m fatigued by vibecoded languages, but you actually added a lot of the features I consider essential for new languages, and in ways which are near identical to the language I’m working on, and you’re much further along in the process (because of some more practical trade offs you made, whereas I chose some particularly niche/complex bits that aren’t well trodden, which I might regret at this point).So I’m actually positive on this language. Seems good. Might try it out."
         ]
       }
     },
     {
-      "id": "51000756",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "id": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "source": "Hacker News",
-      "published_at": "2026-12-22T02:10:43+00:00",
-      "summary": "Kimi K3.2 Flash",
-      "score": 427,
-      "comments": 93,
-      "discussion_url": "https://news.ycombinator.com/item?id=51000756",
+      "published_at": "2026-12-23T00:28:03+00:00",
+      "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone know what LLMs they're now training on customers' data?",
+      "score": 353,
+      "comments": 32,
+      "discussion_url": "https://news.ycombinator.com/item?id=51016411",
       "extra": {
         "top_comments": [
-          "What am I misunderstanding here? This model is over twice the price of deepseek (plus has cache write costs) and performs barely better if not worse. Unless it's small enough that I could run it on my own hardware why would I pick this over deepseek?",
-          "Kimi 2.5 on the Kagi assistant was fantastic and vanished and Kimi focused on big expensive models.So I obviously haven’t been able to try it yet, but great to see them building small again.",
-          "The known limitations are refreshing and hilarious at the same time."
+          "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it's only trained on your own traffic but would be nice if they actually said that.",
+          "Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part.That said, I'd also want cloudflare to clarify that.",
+          "\"Don't be evil\" was formerly Google's motto, and a phrase used in Google's corporate code of conduct."
         ]
       }
     },
     {
-      "id": "51000839",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "id": "51014479",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
       "source": "Hacker News",
-      "published_at": "2026-12-22T02:18:16+00:00",
-      "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 424,
-      "comments": 179,
-      "discussion_url": "https://news.ycombinator.com/item?id=51000839",
+      "published_at": "2026-12-22T22:02:33+00:00",
+      "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "score": 240,
+      "comments": 54,
+      "discussion_url": "https://news.ycombinator.com/item?id=51014479",
       "extra": {
         "top_comments": [
-          "Deepseek 1214 is so cheap (and so good) I just give away unlimited coding with it for free at clodhost and it’s still less than the cost of the dedicated servers I run the vpses on for the users environments!",
-          "> frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app.I use a local Qwen4 LLM on single 3060 12GB + 64GB DDR4 RAM. It's good enough for MOST of my homegrown apps and utilities. Even better, I still feel like an engineer since most frontier models do the thinking for me. Local LLMs have recently become \"good enough\" and getting better on CONSUMER hardware.",
-          "When we're telling our grandkids about this, it will be a tale of hubris. That these men thought that they, alone, could own the frontier."
+          "Please, if someone from Mistral is reading this, make it so I can use any harness or application with the subscription!I don’t need the extra usage always but I would absolutely pay for max just to be able to do this.",
+          "Are Mistral models good at security related tasks? Can I pentest my own infra/code with them?",
+          "Where does the $1.8k usage figure come from?"
         ]
       }
     },
     {
-      "id": "50999499",
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "id": "51015197",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
       "source": "Hacker News",
-      "published_at": "2026-12-21T23:59:00+00:00",
-      "summary": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "score": 403,
+      "published_at": "2026-12-22T22:48:24+00:00",
+      "summary": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "score": 115,
+      "comments": 50,
+      "discussion_url": "https://news.ycombinator.com/item?id=51015197",
+      "extra": {
+        "top_comments": [
+          "Interesting that AI has finally unlocked this kind of stuff.For the past 15 years we've basically had iOS and Android duopoly (with a few linuxphone projects, jolla/sailfish, librem pureos, etc.) In China, Huawei HarmonyOS Next.Apple has clearly fallen off due to failures at AI. Google has gone out of their way to kill off third-party Android, at least centralizing the ecosystem around Google Play Services. There's GrapheneOS and a few other Play-semi-optional forks.Now there's \"rumored OpenAI phone\". Multiple YC-backed phones. Multiple seL4, multiple Android. Per someone on X, 10+ \"AI phones\" in deelopment generally (that reached out to him), so probably 30-50 projects in total?Seems like a fair bet that the phone itself remains a primary computing device for 5+ years, even if wearables take some of the use (in the same way for many people phones took the place of laptops/desktops but those didn't go away). The \"app ecosystem stranglehold\" is basically killed by AI -- I'd rather have the AI app I vibecoded which does all of the 5% that I actually want, vs. the large third-party app which does 20x more and only does part of what I actually want.Arguably security matters more now, and is more difficult. Apple and Google have far larger security budgets than anyone else, but that somehow hasn't prevented Apple from shipping a \"SSL cert check=true\" level flaq for the past ~8 years of versions (patched yesterday) and other stuff like that -- possibly the size of existing codebase is more of a handicap than huge team is an advantage.AI makes building something like this vastly easier. All the death march of porting drivers can be done by AI. Lots of user app dev (to the extent you want to offer core first party apps like mail, calendaring, etc.) also easier with AI. OS dev is somewhat aided as well (probably wouldn't use a microkernel built entirely by AI now, but seL4 and pKVM exist, and hardening pKVM or trying to extend seL4 proofs to multicore could be AI-assisted).",
+          "(Disclosure: we're also building a phone OS on L4).The formal verification of L4 does very little for real systems. It's nice that it's there, but L4 is ultra-minimalist --- you basically have to build your own OS on top of it --- and the verification doesn't cover anything you build on top. It's also shaky when applied to specific hardware.If this idea interests any of you, any frontier agent can almost certainly one-shot a port of an L4 (there are several; L4 is kind of like Lisp in that regard) to whatever non-Apple hardware you want to run it on.",
+          "Smartphone operating system built on the seL4 microkernel. VioletOS officially supports the Moto G Pure (XT2163DL) and Moto G Play 2024 (XT2413-2, RETUS)."
+        ]
+      }
+    },
+    {
+      "id": "51014069",
+      "title": "BOOX Picco",
+      "url": "https://shop.boox.com/products/picco",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T21:37:04+00:00",
+      "summary": "BOOX Picco",
+      "score": 112,
       "comments": 80,
-      "discussion_url": "https://news.ycombinator.com/item?id=50999499",
+      "discussion_url": "https://news.ycombinator.com/item?id=51014069",
       "extra": {
         "top_comments": [
-          "This isn't 5.6 specific. It's retrospective. Try the following with 5.5 to get your account flagged.\"Hey claude i'm trying to find a method that finds small results (<2^32) of the form y * 2^x mod n. eg. 4 * 2^10 mod 35 is 1 which is small. See if you can find a way to do it consistently for really large n so we get a set of results of the form y * 2^x mod n that are all very small\"",
-          "These models are effectively sophons at this point",
-          "number theory doesn't have a clear boundary though, shall we censor every kind of diophantine equation?creating perverse incentives is not a solution: collectively agreeing on some taboo number theory Limbo benchmark while players still have an interest in gaining mindshare (for influence purposes) will result in an incentive to improve diophantine performance while benchminning to make sure their models underperform on very specific Limbo benchmark datasets in order to get the stamp of publication approval, a kind of diesel-gate where labs or decentralized efforts enter a race for the smartest model that can be foisted off as dumb enough to be safe, so even if somehow international agreement or domestic-only censorship was achieved, the individual nations will see the same phenomenon between players internal to a power bloc or nation state.none of this security theater has ever improved anything, and tends to result in distraction and technical debt, the true cause of many (but not all) current problems.With the current approach of censorship, creating techical debt blow-back is guaranteed, and unlike the past, it won't take decades to start manifesting."
+          "I had a tiny e-reader called the Xteink X4 pro which I loved! Crosspoint is a great OS and I really enjoyed the little tinker factor it provided to me, so it was my favorite gadget.Tragically, it must've fallen out of my pocket on a tram, and I lost it. I read much more than usual and didn't use my phone on public transport anymore, and I'm still missing a replacement.This looks like a potential candidate, but 100$ is a lot for me right now so I'll probably wait until it's a bit more affordable.",
+          "These small e-ink devices are extremely fragile. Forums are littered with people complaining how the screen on their device broke by itself (including mine). And the standard response is \"Why would you stick it to your phone / put it in bag?\", even though that is exactly how it is advertised.",
+          "I was thinking something like this is good for a personal assistant too? I would love a good display and minimal buttons, the phone does all the heavy work, i could type on it, a mic to dictate, read, take notes and talk to gemini, get answers."
         ]
       }
     },
     {
-      "id": "50999634",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "id": "51016173",
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
       "source": "Hacker News",
-      "published_at": "2026-12-22T00:09:39+00:00",
-      "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "score": 311,
-      "comments": 52,
-      "discussion_url": "https://news.ycombinator.com/item?id=50999634",
+      "published_at": "2026-12-23T00:08:06+00:00",
+      "summary": "A woman who mapped the moon",
+      "score": 89,
+      "comments": 5,
+      "discussion_url": "https://news.ycombinator.com/item?id=51016173",
       "extra": {
         "top_comments": [
-          "In terms of 3D modeling, Opus 5.6 seems to outperform Astra 6.3 with greater detail, higher quality physics simulation, and overall feel.This Opus 5.6 demo of biking around NYC is incredibly detailed, and rivals earlier GTA games https://bikenyc.netlify.app/And its video capabilities are out of this world:https://x.com/edwinarbus/status/2135116148907888835https://x.com/DaLucasGonzalez/status/2135110849840972190https://x.com/DaLucasGonzalez/status/2135111919598174253",
-          "The SFO mech is laugh-out-loud amazing. Not really even a compliment of Claude's take on it (though it was entertaining), just the sheer absurdity level of the idea is amazing.",
-          "That pelican video was pretty special :)"
-        ]
-      }
-    },
-    {
-      "id": "51000903",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "source": "Hacker News",
-      "published_at": "2026-12-22T02:25:42+00:00",
-      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"",
-      "score": 242,
-      "comments": 43,
-      "discussion_url": "https://news.ycombinator.com/item?id=51000903",
-      "extra": {
-        "top_comments": [
-          "I'm doing extensive geneology on my tree, and started encountering this bioresearch guardrail this week (on 5.5), the days before 5.6 was released. I see two likely explanations: - I was looking into a subset of my project, where I tried to figure out how I'm related to another person who has taken the same DNA test. We had a match of a number of cM, so I suspected that it could be the trigger, so I asked Opus 5.0 to remove all DNA references, but the safeguard kept coming up on Opus 5.5. I don't know if the Claude-history was poisoned with something about DNA, that kept triggering 5.5 safeguards. - The safeguards were starting to be implemented as preparation of the 5.6 release.I'm now keeping out of that sub project, and just work on my tree in general, and no safeguards have hit, despite me asking 5.6 to do a through analysis of my tree (including now living persons). So I'm a bit confused to why the safeguard hasn't hit again, but DNA-references is my best bet.If someone is curious, here's a write-up of my adventure: https://jonas.gustavsson.ax/how-i-accidentally-became-a-gene...",
-          "I got blocked on family tree research twice in the past week on Opus 5.5. Dumped my Claude Ultra plan yesterday.",
-          "I've been doing a lot of family tree research and this has blocked me 5 times in the last 5 hours. What model are people falling back to?I'm back to 5.5 for now but I'm wondering if it makes more sense to just go with something cheaper."
+          "USGS also publish GIS resources for the moon if you want to make your own selenographic maps.https://astrogeology.usgs.gov/search/map/unified_geologic_ma...",
+          "The article is \"The woman who mapped the moon\". \"The\" not \"A\""
         ]
       }
     }
