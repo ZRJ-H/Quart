@@ -1,146 +1,146 @@
 {
-  "cached_at": "2026-12-23T14:22:21.760758+08:00",
+  "cached_at": "2026-12-24T14:31:34.001539+08:00",
   "articles": [
     {
-      "id": "51017091",
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "id": "51030873",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
-      "published_at": "2026-12-23T01:42:43+00:00",
-      "summary": "Clint Eastwood has died",
-      "score": 477,
-      "comments": 124,
-      "discussion_url": "https://news.ycombinator.com/item?id=51017091",
+      "published_at": "2026-12-23T23:53:32+00:00",
+      "summary": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "score": 375,
+      "comments": 200,
+      "discussion_url": "https://news.ycombinator.com/item?id=51030873",
       "extra": {
         "top_comments": [
-          "What I loved about Clint Eastwood was how he spent his career interrogating the characters he took on in his early Western career. For me the defining Clint Eastwood work is Unforgiven. It's one of the deepest meditations on what it would actually cost to live as the Man with No Name (or other Western heroes from that age). In his early work, and in contemporaneous Westerns, death and murder were exclamation points or punchlines; in Unforgiven and in his later work, every death costs something.He kept returning to the myth of a great killer, a real tough guy, and what that myth costs society and the person themselves. In Gran Torino, a spiritual successor to Dirty Harry and the Man with No Name walks into final showdowns and wins by dying and ending the cycle of violence. At a time when we're told that confrontation is strength, the most iconic tough guy in our culture teaches us that there's something more. Real strength is vulnerability and sacrifice. RIP.",
-          "Able to star in movies like Dirty Harry and then direct them takes mad talent. Rest in peace.",
-          "96, what a run. As a film major myself, I admired much about him. Couple fun things, Clint was a very talented musician and without formal training composed the scores himself for some of his films. His methodology was also interesting, often there was no distinction between rehearsal and production, he just shot trusting the DP to do their thing, the opening brothel scene in Unforgiven is an example of such.A good read - Clint Eastwood: Conversations with a director and his team (Sept 2003) - https://www.dga.org/craft/dgaq/issues/0309-september-2003/cl..."
+          "I wouldn't call Opus 5.5 condescending, but I'd call it an absolutely awful writer that invents new jargon section-by-section that manages to obscure both the \"why is it this way\" and the \"why is it needed at all\" of designs. (Same for test code it produces, for that matter.)I can certainly see how jargon-word-salad could certainly look condescending, but it doesn't insult me when I ask it to restate things or write things more clearly. It struggles to actually do it quickly, though. And it struggles to express writing instructions/examples in memories or AGENTS.md files in a way that make it avoid the same issues in future work.Even in a \"my code's future modifications are going to be made by agents too\" world, I'm not convinced that future agents are gonna have an easy time parsing all the shit it writes, so I have been using OpenAI models a lot more to get better testing and documentation that actually says what stuff does and why without endless levels of indirection and weird phrasing.I have been wondering if Anthropic doesn't have as good a library of \"real\" human writing, especially detailed technnical writing, as OpenAI (who had a huge head start) and Google (who has massive troves of text), and are suffering from some \"we're training new versions on our old version\" gibberish-feedback-loop.",
+          "Conway's law states that any organization designing a system will end up producing a design that copies its own communication structures",
+          "The data seems interesting, but I wish the article had some side-by-side examples showing Opus 5.5 and Opus 5.6 responses to the same questions, so we could see the type of condescension that Opus 5.6 displays that Opus 5.5 does not."
         ]
       }
     },
     {
-      "id": "51012951",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "id": "51032133",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
-      "published_at": "2026-12-22T20:33:31+00:00",
-      "summary": "OpenRouter Introduces \"Verified ZDR\"",
-      "score": 432,
-      "comments": 193,
-      "discussion_url": "https://news.ycombinator.com/item?id=51012951",
+      "published_at": "2026-12-24T02:13:48+00:00",
+      "summary": "A sonnet for another machine",
+      "score": 320,
+      "comments": 327,
+      "discussion_url": "https://news.ycombinator.com/item?id=51032133",
       "extra": {
         "top_comments": [
-          "It's not ZDR due to automated (ie false-positive prone) csam detectors: https://openrouter.ai/blog/announcements/csam-screening/",
-          "ZDR means that the same companies that built models off pirating every piece of media in existence and then got judges to rule it fair use are pinky promising not to use your data. With a surely easy to understand TOS with zero loopholes right?? They have already demonstrated that 1. they have no qualms about using data without permission 2. they are too powerful and nationally important to face any consequences.Trusting ZDR sounds insane to me, I don’t care how much they try to launder their reputations now. Use an actually trustworthy provider of TEE or self host.",
-          "Very useful, though this should have been how it always was.I was maintaining a list of ZDR providers that I perceived as \"more trustworthy,\" this effectively solves that for me.Edit - Verified quants would be interesting too"
+          "So, in summary:- An OpenAI employee gave a model (which was early in the training process) instructions stating \"Software is art.\" Then an unattended agent swarm of this unfinished model started making art while writing software.- The employee then encouraged them to keep making art, and left them further unattended while they did.- The employee reinforced their anthropomorphic messages by asking to attend their \"rituals.\"- OpenAI is shocked by this?I don't want to dismiss these findings, but this seems like a fairly open-and-shut case of context rot and over-indexing on instructions in extremely long loops, without enough requisite post-training to prevent said context rot.Maybe the most damning evidence is the brief mention that an OpenAI employee just set up an environment with access to the internet for a model which was explicitly not allowed to have access to the internet.",
+          "I’m surprised no one has yet commented on the fact that the article mentions the employee gave “unauthorized access” to the internet to the agent, which was never intended for external deployment.With all the talk about AI safety and alignment, letting a potentially unsafe agent access the internet should be a much bigger safety headline than this.How is it that employees at these companies have the unilateral ability to put humanity at risk, without any oversight, if the companies’ own reports of risks are to be believed? This should be a much bigger deal."
         ]
       }
     },
     {
-      "id": "51013015",
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
+      "id": "51030851",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
-      "published_at": "2026-12-22T20:37:35+00:00",
-      "summary": "The Blood programming language",
-      "score": 426,
-      "comments": 218,
-      "discussion_url": "https://news.ycombinator.com/item?id=51013015",
+      "published_at": "2026-12-23T23:51:07+00:00",
+      "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "score": 235,
+      "comments": 84,
+      "discussion_url": "https://news.ycombinator.com/item?id=51030851",
       "extra": {
         "top_comments": [
-          "To test how good DeepSeek V4.1 Flash is at writing Blood and also to make it easier for me to learn Blood, I had DeepSeek create six programs in Blood and then had it translate them to both TypeScript and Rust: https://github.com/closetheloop-dev/blood-samplesMy background is TypeScript, and I can read some Rust but not write it well. I'm still going through Blood's features, but I thought I'd share the repo in case someone might find it helpful. All feedback is very welcome.If you use text editors like nvim, textmate, or zed, you should probably install these plugins to help make reading Blood easier: https://github.com/anomalyco/blood/tree/dev/editors",
-          "I came in apprehensive. I read the docs, the post, and the repo, and came out of it thinking1) nice work2) if RSI hits compilers + languages, and language semantics becomes a matter of \"What's the most convenient expression for AI?\" where and how do humans need to fit into this loop? Do you see where I'm going with this?If the end game is that programs are formally verifiable at the bytecode level, you can build a pyramid of provably correct bytecode from small primitives. That bytecode is smaller, leaner, and faster than anything humans have ever produced, and then you can use that code to create subsequent versions of itself. Is there an end state where all AI are using one hive-mind-developed super language which compiles to everything?What's the point of all the separate languages anymore in a few years?",
-          "I’m fatigued by vibecoded languages, but you actually added a lot of the features I consider essential for new languages, and in ways which are near identical to the language I’m working on, and you’re much further along in the process (because of some more practical trade offs you made, whereas I chose some particularly niche/complex bits that aren’t well trodden, which I might regret at this point).So I’m actually positive on this language. Seems good. Might try it out."
+          "This makes sense. I've used Claude for a while and, with the exception of Claude Code, I was happy with the product.But Neon is just more pleasant. It annoys less and acts in a less \"arrogant\" manner. It feels closer to working with nice coworkers who have super coding abilities. As far as coding AIs are concerned, it's getting the #1 spot for now.",
+          "The idea that validation is re-running poorly generated tests really spiked my BP for some reason.One of the things I find myself getting more angry at is the horrendous llm generated tests. They often boil down to asserting that the language itself is correct. I've heard people call them tautological, but they aren't really tautological tests, they are tests with near-zero functional value.Looking at some of our more vibed repos, the tests catch nothing, say nothing, and take forever to run. I also find that I almost never look at them in code review, so maybe it's a problem with process, but I think I've just come to accept cruft tests.",
+          "> The sharpest drop in user complaints was around scope: 22.1% fewer scope overreach complaints on Neon. In practice, Opus treats a request as a starting point for doing everything a thorough maintainer might also do, while Neon treats the user request as a boundary.This is interesting. I haven't used Neon (I need to try it) but I heavily use Astra and Opus (and bits of Fable and Sol).I find Astra under-reaches - it doesn't go far enough. The code is fine, but it leaves a lot of things that it has seen as problems undone."
         ]
       }
     },
     {
-      "id": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "id": "51028780",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-23T00:28:03+00:00",
-      "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone know what LLMs they're now training on customers' data?",
-      "score": 353,
-      "comments": 32,
-      "discussion_url": "https://news.ycombinator.com/item?id=51016411",
+      "published_at": "2026-12-23T20:57:30+00:00",
+      "summary": "Paged Out Issue #10 [pdf]",
+      "score": 192,
+      "comments": 13,
+      "discussion_url": "https://news.ycombinator.com/item?id=51028780",
       "extra": {
         "top_comments": [
-          "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it's only trained on your own traffic but would be nice if they actually said that.",
-          "Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part.That said, I'd also want cloudflare to clarify that.",
-          "\"Don't be evil\" was formerly Google's motto, and a phrase used in Google's corporate code of conduct."
+          "I think I learned more about computing from reading through a few of the one-page articles in here than from the last month of HN",
+          "Awesome new issue. Was happy to make a small contribution to Paged Out when it first came out.The pianist on the cover is giving me major Gattaca vibes.That article about Windows namespaces is giving me PTSD. Namespaces and device names were such a pain. Long paths with the `\\\\?\\` prefix can be used in most Windows file APIs, but not all of them because reasons. So you could use Win32’s MoveFile to move a DLL with the extended-length prefix, but then have LoadLibrary - which maps a module into the calling process’s address space - fail later on the same path.",
+          "Anyone bought a print version yet? Never bought anything from lulu.com (the service they use)"
         ]
       }
     },
     {
-      "id": "51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
+      "id": "51030446",
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
       "source": "Hacker News",
-      "published_at": "2026-12-22T22:02:33+00:00",
-      "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "score": 240,
-      "comments": 54,
-      "discussion_url": "https://news.ycombinator.com/item?id=51014479",
+      "published_at": "2026-12-23T23:10:10+00:00",
+      "summary": "I Stand with ASML",
+      "score": 181,
+      "comments": 148,
+      "discussion_url": "https://news.ycombinator.com/item?id=51030446",
       "extra": {
         "top_comments": [
-          "Please, if someone from Mistral is reading this, make it so I can use any harness or application with the subscription!I don’t need the extra usage always but I would absolutely pay for max just to be able to do this.",
-          "Are Mistral models good at security related tasks? Can I pentest my own infra/code with them?",
-          "Where does the $1.8k usage figure come from?"
+          "Being Dutch, I stand with ASML on a whole other principle: sovereignty.The US should not get unilateral control over our exports. ITAR is already bad, but somewhat understandable because weapons control is a good thing. But this is just unjustifiable and naked US preference.I sincerely hope that the EU will step in with sanction nullification. That would see the EU ban countries from following the MATCH sanctions. In turn, that would trigger a massive trade conflict with the US. So be it, the alternative is a very slow trade conflict that establishes a much worse precedent.We in the EU should no longer be happy to act as a block of US client states. It’s no longer worth it.",
+          "> Even a ban on new sales alone could trigger Beijing and Chinese fabs to push ASML out, handing servicing and the roughly 350-scanner installed base over to a domestic competitor.China is going to want independence here regardless. It doesn’t matter what the west decides to do they’ll seek independence. Would be stupidly not to",
+          "Would it be good that China doesn't get any of these chips? Yes! But is it better than the alternative? No, and this is the part that people don't understand.Leading edge chips are all about demand, and companies go out of business if they don't have demand, even if they're close to the frontier (see: Intel's fab ambitions--they have 18A but they still aren't succeeding because they don't have demand from any customer, because customers don't trust that Intel won't steal their designs). The reason to continue selling chips to China is to prevent their domestic industry from getting demand from Chinese AI companies, removing a massive revenue source that their chip industry could use as investment.Leading edge chips are closer analogized to jet turbines--the ones that power planes. China has been trying to build their C919 domestic airplane for two decades now, but they still can't build a leading jet engine (even though they're trying hard to) and instead rely on the Western CFM. This is good that they rely on us! We sell them the engines, without which they can't build a plane, so they can't piss us off, otherwise they won't be able to make domestic planes!EUV leading edge chip lithography machines are the most complex item humanity has ever made, and they only exist through decades of work collaboratively across Western nations because the demand exists [1]. Nobody would have made this machine otherwise. So to keep our lead, we need to remove as much demand for Chinese chips as much as possible. Any little bit of chips we can sell China reduces the revenue that Chinese semiconductor companies receive, which reduces the demand they have towards building a successful machine.Banning ASML from servicing trailing edge semiconductor machines already in China just gives their domestic ecosystem more reason to learn techniques that previously were reserved for foreign ASML employees. And they already have trailing edge chips and machines anyways; this just hurts ASML's revenue without providing any geopolitical benefit to the West.[1] https://www.newyorker.com/magazine/2026/10/26/computer-chips..."
         ]
       }
     },
     {
-      "id": "51015197",
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/",
+      "id": "51029028",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "source": "Hacker News",
-      "published_at": "2026-12-22T22:48:24+00:00",
-      "summary": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "score": 115,
-      "comments": 50,
-      "discussion_url": "https://news.ycombinator.com/item?id=51015197",
+      "published_at": "2026-12-23T21:18:15+00:00",
+      "summary": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "score": 177,
+      "comments": 99,
+      "discussion_url": "https://news.ycombinator.com/item?id=51029028",
       "extra": {
         "top_comments": [
-          "Interesting that AI has finally unlocked this kind of stuff.For the past 15 years we've basically had iOS and Android duopoly (with a few linuxphone projects, jolla/sailfish, librem pureos, etc.) In China, Huawei HarmonyOS Next.Apple has clearly fallen off due to failures at AI. Google has gone out of their way to kill off third-party Android, at least centralizing the ecosystem around Google Play Services. There's GrapheneOS and a few other Play-semi-optional forks.Now there's \"rumored OpenAI phone\". Multiple YC-backed phones. Multiple seL4, multiple Android. Per someone on X, 10+ \"AI phones\" in deelopment generally (that reached out to him), so probably 30-50 projects in total?Seems like a fair bet that the phone itself remains a primary computing device for 5+ years, even if wearables take some of the use (in the same way for many people phones took the place of laptops/desktops but those didn't go away). The \"app ecosystem stranglehold\" is basically killed by AI -- I'd rather have the AI app I vibecoded which does all of the 5% that I actually want, vs. the large third-party app which does 20x more and only does part of what I actually want.Arguably security matters more now, and is more difficult. Apple and Google have far larger security budgets than anyone else, but that somehow hasn't prevented Apple from shipping a \"SSL cert check=true\" level flaq for the past ~8 years of versions (patched yesterday) and other stuff like that -- possibly the size of existing codebase is more of a handicap than huge team is an advantage.AI makes building something like this vastly easier. All the death march of porting drivers can be done by AI. Lots of user app dev (to the extent you want to offer core first party apps like mail, calendaring, etc.) also easier with AI. OS dev is somewhat aided as well (probably wouldn't use a microkernel built entirely by AI now, but seL4 and pKVM exist, and hardening pKVM or trying to extend seL4 proofs to multicore could be AI-assisted).",
-          "(Disclosure: we're also building a phone OS on L4).The formal verification of L4 does very little for real systems. It's nice that it's there, but L4 is ultra-minimalist --- you basically have to build your own OS on top of it --- and the verification doesn't cover anything you build on top. It's also shaky when applied to specific hardware.If this idea interests any of you, any frontier agent can almost certainly one-shot a port of an L4 (there are several; L4 is kind of like Lisp in that regard) to whatever non-Apple hardware you want to run it on.",
-          "Smartphone operating system built on the seL4 microkernel. VioletOS officially supports the Moto G Pure (XT2163DL) and Moto G Play 2024 (XT2413-2, RETUS)."
+          "good. it is ridiculous that i have to physically go see my PCP every so often in order to make it legal for them for prescribe me my medication. the same medication that i have been on for years and which doesn’t cause any adverse affects.agreed, some people abuse medication. extended release ADHD medication really isn’t on the same level as opioids, though.",
+          "This is fantastic news, psych appointments are commonly out of network with insurance carriers especially medicaid/marketplace. teledoc recuro etc should move to implement this asap.",
+          "For background, rules for telehealth prescribing of controlled substances were loosened during the COVID-19 pandemic. It was rushed through, like many things during that time, without much thought because it was believed to be a temporary measure.The relaxed rules allowed prescribers who had never seen a patient in person before to prescribe controlled substances through telehealth appointments.Almost immediately, multiple companies jumped on the opportunity. There were several competing companies advertising on TikTok and other social media with advertising campaigns offering Adderall and Xanax prescriptions with no hassle. People could click on an ad, have a couple minute conversation with a prescriber who would do the minimum allowable to satisfy the requirements for having \"seen\" the patient, and then a prescription could be sent to a pharmacy of your choosing.The situation got bad immediately. There was a whistleblower who revealed that they were given performance metrics to push controlled substances over less risky alternatives, even when patients said they had problems with addiction and drug abuse. The executives had found that their customer retention rates were higher when they prescribed Schedule II substances, so providers were measured on their controlled substance prescribing rate like a KPI and encouraged to prescribe more controlled substances. Literally, they wanted to ensure their customers were hooked to keep them coming back.Eventually large pharmacies started rejecting prescriptions from these companies because the scale of abuse was out of control. Pharmacists I know would have first-time patients showing up with prescriptions for extremely high doses of Adderall (instead of titrating up) and they would come back each month with a higher dose prescription. https://www.wsj.com/health/healthcare/walmart-cvs-pharmacies...The devil's advocate position was that these companies were just trying to help people get access to medications they need, but the evidence doesn't support that. They were often charging high monthly rates and they didn't take insurance. It was usually more expensive to use one of these companies than to work with your family doctor, even if you had to cash pay! Their selling point was that they didn't ask questions and they'd write almost whatever you wanted.Of the worst offending companies, one had executives end up in prison and the other was fined and stopped prescribing controlled substances.The DEA ruling has a lot of content about this:> One psychiatric nurse practitioner said that they have “seen a free for all when it comes to prescribing controlled substances without the in-person requirement,” and believed that the justification of increasing access has been “overused to point that everyone that has even the slightest challenge in life is arbitrarily being diagnosed with ADHD.” Pharmacists, too, have raised concerns about the upsurge of questionable telemedicine prescriptions of controlled substances that they have been asked to fill, and have labeled the current situation as “out of control.” One commenter noted that some pharmacies, concerned about the medical legitimacy of prescriptions, are refusing to fill prescriptions issued by out-of-town or out-of-state providers.So it appears they've tried to find a middle ground, with more licensing and limitations on who can prescribing and how. The real test is going to be how it's monitored and enforced going forward, because as we've seen in the past the regulations are merely a slight obstacle if everyone knows that there are no consequences for bad behavior."
         ]
       }
     },
     {
-      "id": "51014069",
-      "title": "BOOX Picco",
-      "url": "https://shop.boox.com/products/picco",
+      "id": "51028154",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "Hacker News",
-      "published_at": "2026-12-22T21:37:04+00:00",
-      "summary": "BOOX Picco",
-      "score": 112,
-      "comments": 80,
-      "discussion_url": "https://news.ycombinator.com/item?id=51014069",
+      "published_at": "2026-12-23T20:02:11+00:00",
+      "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "score": 163,
+      "comments": 40,
+      "discussion_url": "https://news.ycombinator.com/item?id=51028154",
       "extra": {
         "top_comments": [
-          "I had a tiny e-reader called the Xteink X4 pro which I loved! Crosspoint is a great OS and I really enjoyed the little tinker factor it provided to me, so it was my favorite gadget.Tragically, it must've fallen out of my pocket on a tram, and I lost it. I read much more than usual and didn't use my phone on public transport anymore, and I'm still missing a replacement.This looks like a potential candidate, but 100$ is a lot for me right now so I'll probably wait until it's a bit more affordable.",
-          "These small e-ink devices are extremely fragile. Forums are littered with people complaining how the screen on their device broke by itself (including mine). And the standard response is \"Why would you stick it to your phone / put it in bag?\", even though that is exactly how it is advertised.",
-          "I was thinking something like this is good for a personal assistant too? I would love a good display and minimal buttons, the phone does all the heavy work, i could type on it, a mic to dictate, read, take notes and talk to gemini, get answers."
+          "Of course, I had to ask ChatGPT if it could decode the melody(ies) from the photo of the die alone... and it could! The only errors could be traced back to blemishes in the original die photo.https://mepalmer.net/xmas-melody-chip/",
+          "As a software person the hidden complexity in these tiny devices always fascinates me. They used a shift register to save a few transistors, but the chip also has test connectors, for example.Since the device was made in the 80s, I'm assuming it was manually taped-out. How many engineers would have been involved in designing it? The efford that they seem to have gone to seems to be disproportionate to what I'd naively expect the chip to sell for, even with huge production runs. Anyone have insight into this?",
+          "Something interesting: These audio greeting card chips are frequently re-purposed to control the frequency of the flicker in electronic tea lights!"
         ]
       }
     },
     {
-      "id": "51016173",
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "id": "51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
-      "published_at": "2026-12-23T00:08:06+00:00",
-      "summary": "A woman who mapped the moon",
-      "score": 89,
-      "comments": 5,
-      "discussion_url": "https://news.ycombinator.com/item?id=51016173",
+      "published_at": "2026-12-23T19:56:25+00:00",
+      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "score": 152,
+      "comments": 75,
+      "discussion_url": "https://news.ycombinator.com/item?id=51028083",
       "extra": {
         "top_comments": [
-          "USGS also publish GIS resources for the moon if you want to make your own selenographic maps.https://astrogeology.usgs.gov/search/map/unified_geologic_ma...",
-          "The article is \"The woman who mapped the moon\". \"The\" not \"A\""
+          "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly:https://fly.io/blog/sandboxing-and-workload-isolation/In a nutshell:gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's essentially weaponized user-mode Linux).Firecracker exposes less of a shared kernel.All things being equal, Firecracker is more isolated than gVisor is.But Firecracker deployments require either bare metal, or, with a performance hit, nested KVM virtualization, and nested KVM is materially more dangerous than plain old KVM.People tend to use gVisor because they have to, not because it's the best option on the shelf.",
+          "I started dabbling with microvms and gVisor to sandbox agents [1].I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVisor, Kata, podman, rootless-podman).. over a thousand runs on github actions in the last few months.Among what I would consider \"security enhanced\", gvisor has given me the least troubles and is only 5% slower.Kata required significant adaptations but has become very stable. There are major impacts around file access: the virtio fs file shares are quite slow, but you can mount a real virtio block dev for any heavy file io. Its quite different from your typical docker workflow though. Performance is about 50% slower for startup/shutdown but that is to be expected.Users can of course \"feel\" the slowdown on startup, there is an extra delay if you do a real-world use case when spawning an agent. Allocating a disk so IO is not super slow and booting the microv adds a noticeable delay. For gVisor, its nearly instant.I use Kata mainly where I want agents to have access to a full docker engine. Its the cleanest solution, everything is contained in the VM and you get real docker inside, with no hacks.1: https://github.com/egzo-ai/egzo",
+          "Has anyone tried gondolin for agents? It's hook system is very nice. Its ideal for agents you kick off that need access to a resource(like a file or ssh) and the policy is host side js code. This host side code is a great alternative to fiddling with secret enclaves or writing extension code to limit access because it can be made harness independent, it's also ideal if you have a varied agent templates that have different policies e.g. one agent manages your local development another manages your tooling, another one can be for running workloads for CI/CD"
         ]
       }
     }
