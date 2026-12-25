@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-08-07
-last_seen: 2026-12-24
+last_seen: 2026-12-25
 language: Rust
 tags: [github, trending]
 ---
 
 # ultraworkers/claw-code
 
-> 用 Rust 构建的代理管理型博物馆展品项目，采用 Gajae-Code 与 LazyCodex 开发维护且无人工干预，适合关注代理自主开发实践的场景。
+> claw-code 是用 Rust 构建的代理管理型博物馆展品项目，由 Gajae-Code 与 LazyCodex 维护，适合关注无人工干预自主开发流程的实验场景。
 
 ## 基本信息
 
@@ -60,3 +60,4 @@ tags: [github, trending]
 | 2026-12-22 | #23 | 194,199 | -39⭐ | 回落 |
 | 2026-12-23 | #21 | 194,163 | -36⭐ | 回落 |
 | 2026-12-24 | #19 | 194,136 | -27⭐ | 回落 |
+| 2026-12-25 | #16 | 194,104 | -32⭐ | 回落 |

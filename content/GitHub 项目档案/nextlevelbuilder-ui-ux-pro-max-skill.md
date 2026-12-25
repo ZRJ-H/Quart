@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-11-16
-last_seen: 2026-11-16
+last_seen: 2026-12-25
 language: Python
 tags: [github, trending]
 ---
 
 # nextlevelbuilder/ui-ux-pro-max-skill
 
-> 暂无中文简介，请查看项目主页。
+> ui-ux-pro-max-skill 是提供设计智能的 AI 技能，可跨多个平台辅助构建专业 UI/UX，适合希望借助 AI 提升界面设计与用户体验的团队。
 
 ## 基本信息
 
@@ -20,3 +20,4 @@ tags: [github, trending]
 | 日期 | 排名 | 星数 | 增量 | 类型 |
 |---|---:|---:|---:|---|
 | 2026-11-16 | #25 | 149,995 | 未知（缺少历史基线） | 新晋 |
+| 2026-12-25 | #23 | 170,563 | +20,568⭐ | 爆火 |

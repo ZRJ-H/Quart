@@ -1,146 +1,147 @@
 {
-  "cached_at": "2026-12-24T14:31:34.001539+08:00",
+  "cached_at": "2026-12-25T14:41:34.987244+08:00",
   "articles": [
     {
-      "id": "51030873",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "id": "51039205",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
       "source": "Hacker News",
-      "published_at": "2026-12-23T23:53:32+00:00",
-      "summary": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "score": 375,
-      "comments": 200,
-      "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+      "published_at": "2026-12-24T15:58:26+00:00",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3",
+      "score": 1171,
+      "comments": 363,
+      "discussion_url": "https://news.ycombinator.com/item?id=51039205",
       "extra": {
         "top_comments": [
-          "I wouldn't call Opus 5.5 condescending, but I'd call it an absolutely awful writer that invents new jargon section-by-section that manages to obscure both the \"why is it this way\" and the \"why is it needed at all\" of designs. (Same for test code it produces, for that matter.)I can certainly see how jargon-word-salad could certainly look condescending, but it doesn't insult me when I ask it to restate things or write things more clearly. It struggles to actually do it quickly, though. And it struggles to express writing instructions/examples in memories or AGENTS.md files in a way that make it avoid the same issues in future work.Even in a \"my code's future modifications are going to be made by agents too\" world, I'm not convinced that future agents are gonna have an easy time parsing all the shit it writes, so I have been using OpenAI models a lot more to get better testing and documentation that actually says what stuff does and why without endless levels of indirection and weird phrasing.I have been wondering if Anthropic doesn't have as good a library of \"real\" human writing, especially detailed technnical writing, as OpenAI (who had a huge head start) and Google (who has massive troves of text), and are suffering from some \"we're training new versions on our old version\" gibberish-feedback-loop.",
-          "Conway's law states that any organization designing a system will end up producing a design that copies its own communication structures",
-          "The data seems interesting, but I wish the article had some side-by-side examples showing Opus 5.5 and Opus 5.6 responses to the same questions, so we could see the type of condescension that Opus 5.6 displays that Opus 5.5 does not."
+          "I wasn't expecting my melody chip to become a whole thing on HN. Anyway, Merry Christmas and happy holidays, everyone!",
+          "Merry Xmas! And happy holidays! * , _/^\\_ < > * /.-.\\ * * `/&\\` * ,@.*;@, /_o.I %_\\ * * (`'--:o(_@; /`;--.,__ `') * ;@`o % O,*`'`&\\ * (`'--)_@ ;o %'()\\ * /`;--._`''--._O'@; /&*,()~o`;-.,_ `\"\"`) * /`,@ ;+& () o*`;-';\\ (`\"\"--.,_0 +% @' &()\\ /-.,_ ``''--....-'`) * * /@%;o`:;'--,.__ __.'\\ ;*,&(); @ % &^;~`\"`o;@(); * /(); o^~; & ().o@*&`;&%O\\ jgs `\"=\"==\"\"==,,,.,=\"==\"===\"` __.----.(\\-''#####---...___...-----._ '` \\)_`\"\"\"\"\"` .--' ') o( )_-\\ `\"\"\"` `",
+          "import os,time;from random import randint as rnd,sample as smp seed=rnd(12,20); present='\\u7530'; s,n,o,w,y=' ','_','|','#',''def bud(len, chr): return chrlendef snow(branch): for i in sorted(smp(range(len(branch)),int(seed/rnd(3,6)))): if branch[i]==present or branch[i]==n:continue else: branch=branch[:i]+y+branch[i+1:] return branchdef grow(rows): time.sleep(1.0);os.system('cls'if os.name=='nt'else'clear') for row in range(rows): if row>=rows-2:twig=bud(rows,s if row==rows-2 else n)+o else:twig=bud(rows-row,s)+bud(row,w)+(o if row!=0 else w) print(snow(twig+(twig[::-1][:3]+present+twig[::-1][5:]\\ if row==rows-1 else twig[::-1])))while True: grow(seed)"
         ]
       }
     },
     {
-      "id": "51032133",
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "id": "51036098",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "source": "Hacker News",
-      "published_at": "2026-12-24T02:13:48+00:00",
-      "summary": "A sonnet for another machine",
-      "score": 320,
-      "comments": 327,
-      "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+      "published_at": "2026-12-24T11:23:22+00:00",
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+      "score": 767,
+      "comments": 1060,
+      "discussion_url": "https://news.ycombinator.com/item?id=51036098",
       "extra": {
         "top_comments": [
-          "So, in summary:- An OpenAI employee gave a model (which was early in the training process) instructions stating \"Software is art.\" Then an unattended agent swarm of this unfinished model started making art while writing software.- The employee then encouraged them to keep making art, and left them further unattended while they did.- The employee reinforced their anthropomorphic messages by asking to attend their \"rituals.\"- OpenAI is shocked by this?I don't want to dismiss these findings, but this seems like a fairly open-and-shut case of context rot and over-indexing on instructions in extremely long loops, without enough requisite post-training to prevent said context rot.Maybe the most damning evidence is the brief mention that an OpenAI employee just set up an environment with access to the internet for a model which was explicitly not allowed to have access to the internet.",
-          "I’m surprised no one has yet commented on the fact that the article mentions the employee gave “unauthorized access” to the internet to the agent, which was never intended for external deployment.With all the talk about AI safety and alignment, letting a potentially unsafe agent access the internet should be a much bigger safety headline than this.How is it that employees at these companies have the unilateral ability to put humanity at risk, without any oversight, if the companies’ own reports of risks are to be believed? This should be a much bigger deal."
+          "Based judge: \"Secondly, because the decision by a group of consumers to wear Meta glasses in everyday life will mean that others must henceforth bear in mind that any ‘normal-looking glasses’ may in fact be Meta glasses. This means that bystanders will be left with the task of determining, in any given situation, whether they are dealing with ‘normal’ glasses or Meta glasses, and of checking whether or not they can make out an LED light, in order to ascertain whether they are being filmed or not. The consequence is that the sense of security, which is central to the protection of privacy, is fundamentally undermined. It is easy to imagine situations in which people can no longer be themselves with a sense of security — because their legitimate expectation of being free and unobserved is undermined by the (possible) presence of Meta glasses.\"",
+          "If this is about being filmed, isn't almost every store front filming these days? I am imagining Amsterdam, where you are almost always in or in front of a store.And someone could have a phone in their shirt pocket or many other small cameras filming at any time. So are these banned as well?Is filming from your shirt pocket also banned? Will shops be banned from filming now too? If not, why do they get special rights?Oh, they're filming for security purposes to protect themselves? What if I want to protect myself and my kids?Why aren't drivers banned from filming other cars around them then? How would other cars and drivers know if they are being filmed? We should ban cars from using cameras as well. Since other drivers will not know if they are being filmed or not.The crux of the argument seems to come down to this: \"to ascertain whether they are being filmed or not.\" Many other people can and do film us and it is impossible to know if we are being filmed by an individual as well.So why are these glasses different? Why do people care so much more about these than other types? I truly want to know.",
+          "Its worth pointing out that secretly filming strangers in public with concealed cameras, and or recording just audio - is a criminal act (Art. 139a–b, 441b), posting such stuff without consent carries clear civil liability on top of that. It's clear and unambiguous, and tested in courts on people who point their CCTVs at public spaces.People who use those cameras in public are already breaking the criminal law."
         ]
       }
     },
     {
-      "id": "51030851",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
+      "id": "51039008",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
-      "published_at": "2026-12-23T23:51:07+00:00",
-      "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "score": 235,
-      "comments": 84,
-      "discussion_url": "https://news.ycombinator.com/item?id=51030851",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "score": 476,
+      "comments": 214,
+      "discussion_url": "https://news.ycombinator.com/item?id=51039008",
       "extra": {
         "top_comments": [
-          "This makes sense. I've used Claude for a while and, with the exception of Claude Code, I was happy with the product.But Neon is just more pleasant. It annoys less and acts in a less \"arrogant\" manner. It feels closer to working with nice coworkers who have super coding abilities. As far as coding AIs are concerned, it's getting the #1 spot for now.",
-          "The idea that validation is re-running poorly generated tests really spiked my BP for some reason.One of the things I find myself getting more angry at is the horrendous llm generated tests. They often boil down to asserting that the language itself is correct. I've heard people call them tautological, but they aren't really tautological tests, they are tests with near-zero functional value.Looking at some of our more vibed repos, the tests catch nothing, say nothing, and take forever to run. I also find that I almost never look at them in code review, so maybe it's a problem with process, but I think I've just come to accept cruft tests.",
-          "> The sharpest drop in user complaints was around scope: 22.1% fewer scope overreach complaints on Neon. In practice, Opus treats a request as a starting point for doing everything a thorough maintainer might also do, while Neon treats the user request as a boundary.This is interesting. I haven't used Neon (I need to try it) but I heavily use Astra and Opus (and bits of Fable and Sol).I find Astra under-reaches - it doesn't go far enough. The code is fine, but it leaves a lot of things that it has seen as problems undone."
+          "Hi Jeff! Super cool that you got this working. I used to spend hours combing through bug reports only to realize it was a hackintosh when a coworker came by and pointed out we never shipped a ten core Mac Pro. I really thought the dropping of intel support would be the end of my woes. Turns out I was wrong.Regardless, really cool.",
+          "Wow this brings back memories, iOS apps in my first startup were all made on hackintosh(s) . No way we could afford real Macs in a village in India. Thankfully I was building hackintosh for several years by then.Now on real Macs I do miss those occasional kernel panics, kext installers and most importantly those wonderful and extraordinarily talented people of hackintosh forums.",
+          "Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan (https://github.com/steelbrain/metal2vulkan) that you should run your driver against."
         ]
       }
     },
     {
-      "id": "51028780",
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "id": "51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "source": "Hacker News",
-      "published_at": "2026-12-23T20:57:30+00:00",
-      "summary": "Paged Out Issue #10 [pdf]",
-      "score": 192,
-      "comments": 13,
-      "discussion_url": "https://news.ycombinator.com/item?id=51028780",
+      "published_at": "2026-12-24T19:48:05+00:00",
+      "summary": "Backdoor in upstream anacron since Dec 2025",
+      "score": 464,
+      "comments": 127,
+      "discussion_url": "https://news.ycombinator.com/item?id=51041924",
       "extra": {
         "top_comments": [
-          "I think I learned more about computing from reading through a few of the one-page articles in here than from the last month of HN",
-          "Awesome new issue. Was happy to make a small contribution to Paged Out when it first came out.The pianist on the cover is giving me major Gattaca vibes.That article about Windows namespaces is giving me PTSD. Namespaces and device names were such a pain. Long paths with the `\\\\?\\` prefix can be used in most Windows file APIs, but not all of them because reasons. So you could use Win32’s MoveFile to move a DLL with the extended-length prefix, but then have LoadLibrary - which maps a module into the calling process’s address space - fail later on the same path.",
-          "Anyone bought a print version yet? Never bought anything from lulu.com (the service they use)"
+          "Note that this only affects versions 2.3-46 through 2.3-53, which are newer than in any Debian stable release (trixie has only 2.3-43). So for Debian users, if you're not on Debian testing or sid, you're unaffected.Ubuntu 26.10 and Kali Linux did both ship the affected package, however.Sources:- https://packages.debian.org/search?suite=all&searchon=names&... - https://packages.ubuntu.com/search?keywords=anacron&searchon... - https://pkg.kali.org/pkg/anacron",
+          "I have increasingly been replacing the programs I use on a daily basis, with versions I build myself with the aid of AI. One of the many benefits of doing so is being completely free from the risk of intentionally planted backdoors or vulnerabilities (assuming I trust LLM providers like OpenAI or Google). Open-source software (and free software) has certainly played a crucial role in the history of software engineering, but I now think it's more or less outdated, given the enormous attack surface it introduces. At the very least, there is little point in relying on an open-source program when you can build your own alternative to it for a few percent of a weekly token budget of whatever LLM subscription you have. It would be safer, and would generally have a higher-quality than typical open-source software.",
+          "I don't get why was this merged, it was a giant change to an old and stable package that added no real value. Did it just get rubber stamped? If so, that is troubling."
         ]
       }
     },
     {
-      "id": "51030446",
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
+      "id": "51043148",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
       "source": "Hacker News",
-      "published_at": "2026-12-23T23:10:10+00:00",
-      "summary": "I Stand with ASML",
-      "score": 181,
-      "comments": 148,
-      "discussion_url": "https://news.ycombinator.com/item?id=51030446",
+      "published_at": "2026-12-24T21:42:31+00:00",
+      "summary": "A full 0-click AirDrop chain from a TLS bug",
+      "score": 243,
+      "comments": 71,
+      "discussion_url": "https://news.ycombinator.com/item?id=51043148",
       "extra": {
         "top_comments": [
-          "Being Dutch, I stand with ASML on a whole other principle: sovereignty.The US should not get unilateral control over our exports. ITAR is already bad, but somewhat understandable because weapons control is a good thing. But this is just unjustifiable and naked US preference.I sincerely hope that the EU will step in with sanction nullification. That would see the EU ban countries from following the MATCH sanctions. In turn, that would trigger a massive trade conflict with the US. So be it, the alternative is a very slow trade conflict that establishes a much worse precedent.We in the EU should no longer be happy to act as a block of US client states. It’s no longer worth it.",
-          "> Even a ban on new sales alone could trigger Beijing and Chinese fabs to push ASML out, handing servicing and the roughly 350-scanner installed base over to a domestic competitor.China is going to want independence here regardless. It doesn’t matter what the west decides to do they’ll seek independence. Would be stupidly not to",
-          "Would it be good that China doesn't get any of these chips? Yes! But is it better than the alternative? No, and this is the part that people don't understand.Leading edge chips are all about demand, and companies go out of business if they don't have demand, even if they're close to the frontier (see: Intel's fab ambitions--they have 18A but they still aren't succeeding because they don't have demand from any customer, because customers don't trust that Intel won't steal their designs). The reason to continue selling chips to China is to prevent their domestic industry from getting demand from Chinese AI companies, removing a massive revenue source that their chip industry could use as investment.Leading edge chips are closer analogized to jet turbines--the ones that power planes. China has been trying to build their C919 domestic airplane for two decades now, but they still can't build a leading jet engine (even though they're trying hard to) and instead rely on the Western CFM. This is good that they rely on us! We sell them the engines, without which they can't build a plane, so they can't piss us off, otherwise they won't be able to make domestic planes!EUV leading edge chip lithography machines are the most complex item humanity has ever made, and they only exist through decades of work collaboratively across Western nations because the demand exists [1]. Nobody would have made this machine otherwise. So to keep our lead, we need to remove as much demand for Chinese chips as much as possible. Any little bit of chips we can sell China reduces the revenue that Chinese semiconductor companies receive, which reduces the demand they have towards building a successful machine.Banning ASML from servicing trailing edge semiconductor machines already in China just gives their domestic ecosystem more reason to learn techniques that previously were reserved for foreign ASML employees. And they already have trailing edge chips and machines anyways; this just hurts ASML's revenue without providing any geopolitical benefit to the West.[1] https://www.newyorker.com/magazine/2026/10/26/computer-chips..."
+          "Wait I thought I knew that name - Stefan Esser who was THE php security guy back in the day! Go to the team page and I see lcamtuf, Parisa Tabriz, Tavis Ormandy and a bunch of others ... what a company!",
+          "That PDF viewer exploi, though... why is iOS particularly suspectible to this class of exploits? This happens A LOT. You'd think that they'd put that viewer/lib in a sandbox?",
+          "Not only iOS vulnerable to such pdf exploits. The combination between the AirDrop exploit and the PDF one is absolutely fatal."
         ]
       }
     },
     {
-      "id": "51029028",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "id": "51040075",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
       "source": "Hacker News",
-      "published_at": "2026-12-23T21:18:15+00:00",
-      "summary": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "score": 177,
-      "comments": 99,
-      "discussion_url": "https://news.ycombinator.com/item?id=51029028",
+      "published_at": "2026-12-24T17:05:01+00:00",
+      "summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "score": 234,
+      "comments": 111,
+      "discussion_url": "https://news.ycombinator.com/item?id=51040075",
       "extra": {
         "top_comments": [
-          "good. it is ridiculous that i have to physically go see my PCP every so often in order to make it legal for them for prescribe me my medication. the same medication that i have been on for years and which doesn’t cause any adverse affects.agreed, some people abuse medication. extended release ADHD medication really isn’t on the same level as opioids, though.",
-          "This is fantastic news, psych appointments are commonly out of network with insurance carriers especially medicaid/marketplace. teledoc recuro etc should move to implement this asap.",
-          "For background, rules for telehealth prescribing of controlled substances were loosened during the COVID-19 pandemic. It was rushed through, like many things during that time, without much thought because it was believed to be a temporary measure.The relaxed rules allowed prescribers who had never seen a patient in person before to prescribe controlled substances through telehealth appointments.Almost immediately, multiple companies jumped on the opportunity. There were several competing companies advertising on TikTok and other social media with advertising campaigns offering Adderall and Xanax prescriptions with no hassle. People could click on an ad, have a couple minute conversation with a prescriber who would do the minimum allowable to satisfy the requirements for having \"seen\" the patient, and then a prescription could be sent to a pharmacy of your choosing.The situation got bad immediately. There was a whistleblower who revealed that they were given performance metrics to push controlled substances over less risky alternatives, even when patients said they had problems with addiction and drug abuse. The executives had found that their customer retention rates were higher when they prescribed Schedule II substances, so providers were measured on their controlled substance prescribing rate like a KPI and encouraged to prescribe more controlled substances. Literally, they wanted to ensure their customers were hooked to keep them coming back.Eventually large pharmacies started rejecting prescriptions from these companies because the scale of abuse was out of control. Pharmacists I know would have first-time patients showing up with prescriptions for extremely high doses of Adderall (instead of titrating up) and they would come back each month with a higher dose prescription. https://www.wsj.com/health/healthcare/walmart-cvs-pharmacies...The devil's advocate position was that these companies were just trying to help people get access to medications they need, but the evidence doesn't support that. They were often charging high monthly rates and they didn't take insurance. It was usually more expensive to use one of these companies than to work with your family doctor, even if you had to cash pay! Their selling point was that they didn't ask questions and they'd write almost whatever you wanted.Of the worst offending companies, one had executives end up in prison and the other was fined and stopped prescribing controlled substances.The DEA ruling has a lot of content about this:> One psychiatric nurse practitioner said that they have “seen a free for all when it comes to prescribing controlled substances without the in-person requirement,” and believed that the justification of increasing access has been “overused to point that everyone that has even the slightest challenge in life is arbitrarily being diagnosed with ADHD.” Pharmacists, too, have raised concerns about the upsurge of questionable telemedicine prescriptions of controlled substances that they have been asked to fill, and have labeled the current situation as “out of control.” One commenter noted that some pharmacies, concerned about the medical legitimacy of prescriptions, are refusing to fill prescriptions issued by out-of-town or out-of-state providers.So it appears they've tried to find a middle ground, with more licensing and limitations on who can prescribing and how. The real test is going to be how it's monitored and enforced going forward, because as we've seen in the past the regulations are merely a slight obstacle if everyone knows that there are no consequences for bad behavior."
+          "For more contemporary reading on CIA x Mexico… the story unfolding about the CIA officers killed in Mexico earlier this year and the nebulous nature of the collaboration with government officials has been interesting:https://www.nytimes.com/2026/04/21/world/americas/americans-...https://www.nytimes.com/2026/05/12/world/americas/mexico-cia...https://www.nytimes.com/2026/11/12/world/americas/mexico-pro...https://www.nytimes.com/2026/11/25/world/americas/mexico-pro...",
+          "If you want to know the history of the CIA read this book https://www.amazon.com/Brothers-Foster-Dulles-Allen-Secret/d...It will open your eyes on how Americas foreign policy was formed.",
+          "A good book on this specific topic is Our Man in Mexico by Jefferson Morley, about longtime station chief Winston Scott. One factoid I took away was that four of Mexico’s presidents in a row were CIA assets."
         ]
       }
     },
     {
-      "id": "51028154",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "id": "51032936",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
       "source": "Hacker News",
-      "published_at": "2026-12-23T20:02:11+00:00",
-      "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "score": 163,
-      "comments": 40,
-      "discussion_url": "https://news.ycombinator.com/item?id=51028154",
+      "published_at": "2026-12-24T03:58:11+00:00",
+      "summary": "The IBM mainframe: How it runs and why it survives (2023)",
+      "score": 157,
+      "comments": 73,
+      "discussion_url": "https://news.ycombinator.com/item?id=51032936",
       "extra": {
         "top_comments": [
-          "Of course, I had to ask ChatGPT if it could decode the melody(ies) from the photo of the die alone... and it could! The only errors could be traced back to blemishes in the original die photo.https://mepalmer.net/xmas-melody-chip/",
-          "As a software person the hidden complexity in these tiny devices always fascinates me. They used a shift register to save a few transistors, but the chip also has test connectors, for example.Since the device was made in the 80s, I'm assuming it was manually taped-out. How many engineers would have been involved in designing it? The efford that they seem to have gone to seems to be disproportionate to what I'd naively expect the chip to sell for, even with huge production runs. Anyone have insight into this?",
-          "Something interesting: These audio greeting card chips are frequently re-purposed to control the frequency of the flicker in electronic tea lights!"
+          "It’s actually already a bit old this article. It lists the z16 as new where these are already replaced with z17. And while z/OS remains the main mainframe operating system Linux on top of the s390x hardware becomes a bit more popular these days.Having worked on running Openshift on a mainframe environment and installed rhel on it numerous times is a brilliant experience. The Article does not really go into it but the combination of lpars with Linux is just insane. You can reuse so many hardware acros multiple instances of Linux it actually reduces the amount of cables and possibly power consumption compared to x86Also interesting is that it allows you to run the same cpu core that you can define as: Cp: base processor for zOS Ziip: supporting processor for zOS to offload Java mostly Ifl: integrated facility for Linux to run Linux workload And a few more but all is the same chip behaving different based on micro codeFor the future z18 you can actually tell the chip to run little endian ARM!! Don’t think there are many 5ghz+ ARM cpu out there",
+          "In my day job, most customer sites run Linux on beefy commodity hardware, but a small percentage use AIX on Power servers.One of our in-house Power experts likes pointing out that the higher-end offerings in the Power line - which we work with - possess some of the virtues of IBM mainframes, like being able to lose a clock, a service processor, or even a whole CPU core and keep on trucking. [Take my summary with a grain of salt: not my area of expertise.]",
+          "IBM and its competitors invented a whole lot of wheels that are being invented again for cloud and personal computing. Saw a tear down of one a good while back now, with liquid cooling that still looks better than what we use now.Kubernetes is substantially trying to reinvent mainframe computing on rackmount."
         ]
       }
     },
     {
-      "id": "51028083",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "id": "51035762",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
       "source": "Hacker News",
-      "published_at": "2026-12-23T19:56:25+00:00",
-      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "score": 152,
-      "comments": 75,
-      "discussion_url": "https://news.ycombinator.com/item?id=51028083",
+      "published_at": "2026-12-24T10:33:33+00:00",
+      "summary": "I built a live commentator for my kids' table hockey game",
+      "score": 138,
+      "comments": 23,
+      "discussion_url": "https://news.ycombinator.com/item?id=51035762",
       "extra": {
         "top_comments": [
-          "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly:https://fly.io/blog/sandboxing-and-workload-isolation/In a nutshell:gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's essentially weaponized user-mode Linux).Firecracker exposes less of a shared kernel.All things being equal, Firecracker is more isolated than gVisor is.But Firecracker deployments require either bare metal, or, with a performance hit, nested KVM virtualization, and nested KVM is materially more dangerous than plain old KVM.People tend to use gVisor because they have to, not because it's the best option on the shelf.",
-          "I started dabbling with microvms and gVisor to sandbox agents [1].I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVisor, Kata, podman, rootless-podman).. over a thousand runs on github actions in the last few months.Among what I would consider \"security enhanced\", gvisor has given me the least troubles and is only 5% slower.Kata required significant adaptations but has become very stable. There are major impacts around file access: the virtio fs file shares are quite slow, but you can mount a real virtio block dev for any heavy file io. Its quite different from your typical docker workflow though. Performance is about 50% slower for startup/shutdown but that is to be expected.Users can of course \"feel\" the slowdown on startup, there is an extra delay if you do a real-world use case when spawning an agent. Allocating a disk so IO is not super slow and booting the microv adds a noticeable delay. For gVisor, its nearly instant.I use Kata mainly where I want agents to have access to a full docker engine. Its the cleanest solution, everything is contained in the VM and you get real docker inside, with no hacks.1: https://github.com/egzo-ai/egzo",
-          "Has anyone tried gondolin for agents? It's hook system is very nice. Its ideal for agents you kick off that need access to a resource(like a file or ssh) and the policy is host side js code. This host side code is a great alternative to fiddling with secret enclaves or writing extension code to limit access because it can be made harness independent, it's also ideal if you have a varied agent templates that have different policies e.g. one agent manages your local development another manages your tooling, another one can be for running workloads for CI/CD"
+          "But what will we do when AI– THIS. This right here.Thank you, super cool project. More of this please, universe!",
+          "I have a vintage air hockey table I revived with the oringal electronics that keep track of scores, and plays canned sounds. I’ve wanted to upgrade it and this could be the way. I already have some sound processing that fairly accurately identifies hit and bounce sounds and intensity, and I’m imagining the generated crowd and commentator tracks a light LLM could add. The score times, recent hits and bounces seem like the perfect fodder.Inspiring project!",
+          "Thanks for sharing, let me know if any questions!"
         ]
       }
     }
