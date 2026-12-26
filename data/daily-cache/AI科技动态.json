@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-25T14:41:34.987244+08:00",
+  "cached_at": "2026-12-26T14:24:17.562584+08:00",
   "articles": [
     {
       "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -80,6 +80,18 @@
       "source": "OpenAI",
       "published_at": "2026-12-22T12:00:00+00:00",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {}
+    },
+    {
+      "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

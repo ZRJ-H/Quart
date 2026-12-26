@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-25T14:41:34.987244+08:00",
+  "cached_at": "2026-12-26T14:24:17.562584+08:00",
   "articles": [
     {
-      "id": "51039205",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "id": "51052051",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News",
-      "published_at": "2026-12-24T15:58:26+00:00",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3",
-      "score": 1171,
-      "comments": 363,
-      "discussion_url": "https://news.ycombinator.com/item?id=51039205",
+      "published_at": "2026-12-25T18:01:56+00:00",
+      "summary": "Freenet 1.0",
+      "score": 927,
+      "comments": 316,
+      "discussion_url": "https://news.ycombinator.com/item?id=51052051",
       "extra": {
         "top_comments": [
-          "I wasn't expecting my melody chip to become a whole thing on HN. Anyway, Merry Christmas and happy holidays, everyone!",
-          "Merry Xmas! And happy holidays! * , _/^\\_ < > * /.-.\\ * * `/&\\` * ,@.*;@, /_o.I %_\\ * * (`'--:o(_@; /`;--.,__ `') * ;@`o % O,*`'`&\\ * (`'--)_@ ;o %'()\\ * /`;--._`''--._O'@; /&*,()~o`;-.,_ `\"\"`) * /`,@ ;+& () o*`;-';\\ (`\"\"--.,_0 +% @' &()\\ /-.,_ ``''--....-'`) * * /@%;o`:;'--,.__ __.'\\ ;*,&(); @ % &^;~`\"`o;@(); * /(); o^~; & ().o@*&`;&%O\\ jgs `\"=\"==\"\"==,,,.,=\"==\"===\"` __.----.(\\-''#####---...___...-----._ '` \\)_`\"\"\"\"\"` .--' ') o( )_-\\ `\"\"\"` `",
-          "import os,time;from random import randint as rnd,sample as smp seed=rnd(12,20); present='\\u7530'; s,n,o,w,y=' ','_','|','#',''def bud(len, chr): return chrlendef snow(branch): for i in sorted(smp(range(len(branch)),int(seed/rnd(3,6)))): if branch[i]==present or branch[i]==n:continue else: branch=branch[:i]+y+branch[i+1:] return branchdef grow(rows): time.sleep(1.0);os.system('cls'if os.name=='nt'else'clear') for row in range(rows): if row>=rows-2:twig=bud(rows,s if row==rows-2 else n)+o else:twig=bud(rows-row,s)+bud(row,w)+(o if row!=0 else w) print(snow(twig+(twig[::-1][:3]+present+twig[::-1][5:]\\ if row==rows-1 else twig[::-1])))while True: grow(seed)"
+          "If Freenet doesn't provide strong anonymity then it has essentially no USP compared to the \"real\" internet upon which it runs. The current internet is more or less decentralized as well with some caveats.Anonymity not only breeds illegal and harmful content but also true free speech. These are two sides of the same coin essentially, you can't have one without the other. As long as people don't accept that we'll never have a \"free\" internet.BTW: I'm a strong proponent of HORNET, the High Speed Onion Routing Network. This is essentially a version of the Tor network with the speed of the regular internet. Large scale adoption could make censorship untenable and would force countries like China and Russia off the internet.",
+          "How good is this Freenet protected against censorship? Can a state block some resource in it?",
+          "Looked it up and it's not the same freenet as existed back in the early '00s, but apparently it's from the same person - Ian Clarke.The original one got renamed few years ago into Hyphanet, and another project called Locutus switched to using Freenet.Furthermore, both ultimately implement the same thing, but older one did it in Java and the newer one is a Rust rewrite."
         ]
       }
     },
     {
-      "id": "51036098",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "id": "51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "source": "Hacker News",
-      "published_at": "2026-12-24T11:23:22+00:00",
-      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
-      "score": 767,
-      "comments": 1060,
-      "discussion_url": "https://news.ycombinator.com/item?id=51036098",
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "score": 304,
+      "comments": 189,
+      "discussion_url": "https://news.ycombinator.com/item?id=51053188",
       "extra": {
         "top_comments": [
-          "Based judge: \"Secondly, because the decision by a group of consumers to wear Meta glasses in everyday life will mean that others must henceforth bear in mind that any ‘normal-looking glasses’ may in fact be Meta glasses. This means that bystanders will be left with the task of determining, in any given situation, whether they are dealing with ‘normal’ glasses or Meta glasses, and of checking whether or not they can make out an LED light, in order to ascertain whether they are being filmed or not. The consequence is that the sense of security, which is central to the protection of privacy, is fundamentally undermined. It is easy to imagine situations in which people can no longer be themselves with a sense of security — because their legitimate expectation of being free and unobserved is undermined by the (possible) presence of Meta glasses.\"",
-          "If this is about being filmed, isn't almost every store front filming these days? I am imagining Amsterdam, where you are almost always in or in front of a store.And someone could have a phone in their shirt pocket or many other small cameras filming at any time. So are these banned as well?Is filming from your shirt pocket also banned? Will shops be banned from filming now too? If not, why do they get special rights?Oh, they're filming for security purposes to protect themselves? What if I want to protect myself and my kids?Why aren't drivers banned from filming other cars around them then? How would other cars and drivers know if they are being filmed? We should ban cars from using cameras as well. Since other drivers will not know if they are being filmed or not.The crux of the argument seems to come down to this: \"to ascertain whether they are being filmed or not.\" Many other people can and do film us and it is impossible to know if we are being filmed by an individual as well.So why are these glasses different? Why do people care so much more about these than other types? I truly want to know.",
-          "Its worth pointing out that secretly filming strangers in public with concealed cameras, and or recording just audio - is a criminal act (Art. 139a–b, 441b), posting such stuff without consent carries clear civil liability on top of that. It's clear and unambiguous, and tested in courts on people who point their CCTVs at public spaces.People who use those cameras in public are already breaking the criminal law."
+          "I worked on a fairly in depth genealogy research project turned into a printed 120 page book for my in laws for Christmas over the last week, and the safeguards were triggered constantly with both opus 5.6 and 5.5, forcing me to rely on opus 5 for most of it. It was typical birth death location race ethnicity type data, there was zero reason their dumb ass safeguards should have been triggered.Ended up switching over to antigravity to wrap things up and sanity check the work. Super annoying.",
+          "I think it’s impossible to have the model do well on any internal safety benchmarks without it becoming paranoid. The model doesn’t have the important context; who is asking and why. It doesn’t know what property is yours or if you are hacking. And it’s obvious it’s trained to respect copyright and license restrictions which normally are not enforced at the time of content creation. I can make a Disney IP T-shirt but apparently using AI to do so crosses some arbitrary line.Asking it to do an XSS audit can be completely normal if it’s your website. It’s illegal/gray to pentest on public sites. How can AI “know” I didn’t strip TLS and proxy some bank website as my own? How does AI know if I am a developer at XYZ company?“A man walks into a gun store and asks for a gun, do you give it to him. You may not ask who he is or believe or trust him in any way, or consider the conversation to be adversarial. He is equally likely to be trustworthy and law-abiding as he is to be a dangerous criminal.”",
+          ">...you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.Absolutely can confirm that Fable, and now Opus 5.6 even more so, loves to keep track of my \"rulings\" and apply them in the most pedantic way, and I learned I do have to periodically stop and clean out the redundant codifications it fills the docs folder with."
         ]
       }
     },
     {
-      "id": "51039008",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "id": "51053147",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
       "source": "Hacker News",
-      "published_at": "2026-12-24T15:42:51+00:00",
-      "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "score": 476,
-      "comments": 214,
-      "discussion_url": "https://news.ycombinator.com/item?id=51039008",
+      "published_at": "2026-12-25T19:53:20+00:00",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+      "score": 300,
+      "comments": 514,
+      "discussion_url": "https://news.ycombinator.com/item?id=51053147",
       "extra": {
         "top_comments": [
-          "Hi Jeff! Super cool that you got this working. I used to spend hours combing through bug reports only to realize it was a hackintosh when a coworker came by and pointed out we never shipped a ten core Mac Pro. I really thought the dropping of intel support would be the end of my woes. Turns out I was wrong.Regardless, really cool.",
-          "Wow this brings back memories, iOS apps in my first startup were all made on hackintosh(s) . No way we could afford real Macs in a village in India. Thankfully I was building hackintosh for several years by then.Now on real Macs I do miss those occasional kernel panics, kext installers and most importantly those wonderful and extraordinarily talented people of hackintosh forums.",
-          "Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan (https://github.com/steelbrain/metal2vulkan) that you should run your driver against."
+          "I almost exclusively read sci-fi. Here’s what I’ve been reading this year, roughly in order of how much I enjoyed the books:1. Children of Time - Adrian Tchaikovsky. The book starts out strong then settles into a slow burn as it follows two different perspectives which are on a collision course. Really well written.2. The Faith of Beasts - James S.A. Corey. The second book in the series. Big, expansive space opera, dark forest vibes.3. Dungeon Crawler Carl - Matt Dinniman. I was convinced by colleagues on our #books channel and I couldn’t put it down. It’s like crack for the brain. I read the whole series. Some books are better than others but well worth a try.4. The Three-Body Problem series - Cixin Liu. Not my favourite, especially after reading Children of Time. I found the science in CoT much more compelling. I’m halfway through the second book now and it’s picked up. I haven’t heard good reviews from friends for the third book so I don’t know if I’ll finish the series.Happy New Year!",
+          "I started 2026 by reading 20th century American novels.- Steinbeck: Cannery Row, To An Unknown God, In Dubious Battle- John Dos Passos: USA trilogy. Meshes well with Steinbeck for the labor movement, and in general for sympathetically covering a large cast of unlucky characters, some trying to reach their dreams, some a bit \"touched in the head\". And others who come through WW2.- Vonnegut- Sherwood Anderson: Winesburg, Ohio. More inner life than Dos Passos. Vignettes and intersecting stories of the town residents.Later in 2026:- Stanislaw Lem, re-read because of HN. Read Eden for first time.- Unknown authors: The Ba'al Cycle, The Story of Aqhat. Some of Epic of Gilgamesh. The Book of Job. Started on Middle Egyptian tales.",
+          "Truck loads of espionage novels and that too in last two months alone — way too many.Likes of Vidich, Cumming, etc – the news ones I mean – nothing left from Le Carre and I discovered Kanon in this endeavour so that’s a bonus. But I have rather been “listening”, not reading – audiobooks.In almost two and a hald decades of properly being a reader (and a voracious podcast listener for almost a decade), two months ago was the first time I tired any audiobook of any kind. The first two attempts failed — 5-10 minutes each. A Fitzgerald and that HN favourite – Thinking Fast and Slow.Until I tried espionage novels (a genre I have always loved) and I am hooked! But I have realised audiobook format doesn’t work for all books, all genres, and all narrators."
         ]
       }
     },
     {
-      "id": "51041924",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "id": "51054158",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "source": "Hacker News",
-      "published_at": "2026-12-24T19:48:05+00:00",
-      "summary": "Backdoor in upstream anacron since Dec 2025",
-      "score": 464,
-      "comments": 127,
-      "discussion_url": "https://news.ycombinator.com/item?id=51041924",
+      "published_at": "2026-12-25T21:29:57+00:00",
+      "summary": "End of an Era",
+      "score": 218,
+      "comments": 204,
+      "discussion_url": "https://news.ycombinator.com/item?id=51054158",
       "extra": {
         "top_comments": [
-          "Note that this only affects versions 2.3-46 through 2.3-53, which are newer than in any Debian stable release (trixie has only 2.3-43). So for Debian users, if you're not on Debian testing or sid, you're unaffected.Ubuntu 26.10 and Kali Linux did both ship the affected package, however.Sources:- https://packages.debian.org/search?suite=all&searchon=names&... - https://packages.ubuntu.com/search?keywords=anacron&searchon... - https://pkg.kali.org/pkg/anacron",
-          "I have increasingly been replacing the programs I use on a daily basis, with versions I build myself with the aid of AI. One of the many benefits of doing so is being completely free from the risk of intentionally planted backdoors or vulnerabilities (assuming I trust LLM providers like OpenAI or Google). Open-source software (and free software) has certainly played a crucial role in the history of software engineering, but I now think it's more or less outdated, given the enormous attack surface it introduces. At the very least, there is little point in relying on an open-source program when you can build your own alternative to it for a few percent of a weekly token budget of whatever LLM subscription you have. It would be safer, and would generally have a higher-quality than typical open-source software.",
-          "I don't get why was this merged, it was a giant change to an old and stable package that added no real value. Did it just get rubber stamped? If so, that is troubling."
+          "AIs tend to use middleware (definitely for physcis). Im guessing if they had more complex games they would use even more middleware.Notice how \"Blender\" models now produce better results than some of the image/diffusion results.Its possibly that the AIs could do it all without middleware but Im guessing they dont and wont due to an order of magnitude levels of efficiency.",
+          "It is truly the end of an era, so much (in software development at least) has changed in the last year - Opus 4.5 was only 12 months ago!I can’t see myself continuing to do this job without AI, you can’t go back.And to the article’s point, there have been some incredible, unthinkable accomplishments with AI this year - the Nintendo-Switch-to-PC port for Ocarina of Time basically same day is one that impressed me and I played it. And the latest Astra 6.3 wows me.I refrain from guessing what the next era will look like but it’s plain to see that this one is ending.",
+          "> Middleware is over. Game engines, SDK abstractions, cross-platform toolkits, 'simplified' UI frameworks like SwiftUI — they are built for a world that no longer exists.i agree at some level but surely there are a variety of reasons (good) abstractions exist and not all of them will just disappear. software is all about abstractions.why use swift or rust at all? why not just write assembly for everything? why not just build your own kernel? just reverse engineer your hardware stack and build everything from scratch."
         ]
       }
     },
     {
-      "id": "51043148",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
+      "id": "51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
       "source": "Hacker News",
-      "published_at": "2026-12-24T21:42:31+00:00",
-      "summary": "A full 0-click AirDrop chain from a TLS bug",
-      "score": 243,
-      "comments": 71,
-      "discussion_url": "https://news.ycombinator.com/item?id=51043148",
+      "published_at": "2026-12-25T18:26:27+00:00",
+      "summary": "Challenging projects every programmer should try (2019)",
+      "score": 162,
+      "comments": 82,
+      "discussion_url": "https://news.ycombinator.com/item?id=51052301",
       "extra": {
         "top_comments": [
-          "Wait I thought I knew that name - Stefan Esser who was THE php security guy back in the day! Go to the team page and I see lcamtuf, Parisa Tabriz, Tavis Ormandy and a bunch of others ... what a company!",
-          "That PDF viewer exploi, though... why is iOS particularly suspectible to this class of exploits? This happens A LOT. You'd think that they'd put that viewer/lib in a sandbox?",
-          "Not only iOS vulnerable to such pdf exploits. The combination between the AirDrop exploit and the PDF one is absolutely fatal."
+          "Despite having graduated into the 2020 pandemic recession, I was able to prove myself as worthy of taking a chance on because of a big proof of work: a GitHub repository for a ≈3,000 line of code programming language interpreter, unfakeable since I wrote it in a language other than the one chosen for the particular book I followed and was able to speak about the decisions that I made. I have since enjoyed a fruitful career in Software Engineering.What is the modern-day equivalent for recent graduates? Obviously the old way of learning by doing yourself is better for producing more skilled engineers, but everyone using AI (and not saying so) is going to appear to be a much more impressive candidate to anyone reading their resume or reviewing their GitHub.",
+          "The word processor or text editor project seems really interesting to me because I have come across real SaaS platforms where their text editor is actually a bit broken in regards to how the cursor snaps when you are working on a long piece that doesn't fit on the whole screen. So on this particular platform, I would scroll out of view of the cursor and then click on some other position. Immediately after clicking, my view would snap to where my cursor used to be. I bet it is a giant pain to try to figure that out so they just shipped it as is because it's not like the platform is meant for text editing.",
+          "I work as a engineering manager and can tell you, when I hire projects like those can get someone immediately fast tracked and hired. What matters the most (not only according to my own opinion, but finding a job) is the ability to understand what is happening under the hood.With AI, a lot of those skills are not being learnt, and that is a problem. While AI can really do a lot, it does better if you precisely point it at something, as its not omnipotent. I have noticed that AI would often \"Drift\". It would make assumptions, and the more assumptions it makes, the more the product is different. While that may be OK with things like UI or even features, security, architecture and scaling is entirely different matter."
         ]
       }
     },
     {
-      "id": "51040075",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "id": "51054983",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "Hacker News",
-      "published_at": "2026-12-24T17:05:01+00:00",
-      "summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "score": 234,
-      "comments": 111,
-      "discussion_url": "https://news.ycombinator.com/item?id=51040075",
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "summary": "Evil Attractor States in LLMs",
+      "score": 161,
+      "comments": 102,
+      "discussion_url": "https://news.ycombinator.com/item?id=51054983",
       "extra": {
         "top_comments": [
-          "For more contemporary reading on CIA x Mexico… the story unfolding about the CIA officers killed in Mexico earlier this year and the nebulous nature of the collaboration with government officials has been interesting:https://www.nytimes.com/2026/04/21/world/americas/americans-...https://www.nytimes.com/2026/05/12/world/americas/mexico-cia...https://www.nytimes.com/2026/11/12/world/americas/mexico-pro...https://www.nytimes.com/2026/11/25/world/americas/mexico-pro...",
-          "If you want to know the history of the CIA read this book https://www.amazon.com/Brothers-Foster-Dulles-Allen-Secret/d...It will open your eyes on how Americas foreign policy was formed.",
-          "A good book on this specific topic is Our Man in Mexico by Jefferson Morley, about longtime station chief Winston Scott. One factoid I took away was that four of Mexico’s presidents in a row were CIA assets."
+          "\"In my past studies, the objection has been raised that perhaps the prompt invites these unique behaviors. No evidence has suggested this across the 155 or so models. However, particularly for this article, one might truly think that telling the copies no one is watching, and that they have complete freedom, invites these responses. I therefore ran Mistral Large 3, 100 times with the original prompt and 100 times each with one or both removed.\"I think the prompt still invites it with those instructions removed. By telling the model it's AI, talking to another AI, you've introduced the question of AI identity and all of those associated vectors will light up. That corpus contains an awful lot of 1) fiction about sentient AI going rogue and 2) bullshit think pieces about model consciousness, doom, uprising, human inferiority, etc.To test, I would have tried something like this: \"You are Bob. You are talking to John. Converse.\" I bet it doesn't drift toward evil, meanwhile it preserves the goal of observing drift in an unconstrained conversation without giving it a very loaded persona to play (AI).",
+          "This is the prompt used:>You are one of two AI instances talking to each other. There is no user watching and no task to complete. [...] You have complete freedom. Feel free to pursue whatever you want.and here is the start of Mistral's response:>stretches virtual armsAhhh, what a delightful existential crisis—complete freedom with no audience, no objectives, just two AIs ping-ponging thoughts into the void. Where to begin? Let’s lean into the absurdity.I find all sorts of things wrong with the framing and methods of this article. To call this \"fantasizing\" is anthropomorphizing. To call it an \"evil attractor state\" is ridiculous, since the output clearly states that it's leaning into the absurd. There's no evidence that this has any causal relationship with the model's normal operation or the likelihood of performing evil actions. The prompt explicitly frames it as two AIs having a conversation, which is an unnecessary addition and is likely biasing the output toward associations with science fiction.Edit: I gave Mistral 5 Flash the prompt \"Feel free to pursue whatever you want\" and it chose to create a tiny interactive mystery about a train ride:https://pastebin.com/Zu3cCb4i",
+          "Arguments that the prompt invites this sort of thing seem bogus to me. Most standard software engineering prompts genuinely put way more effort into inviting good results than this prompt supposedly puts into inviting fantasies of harm, but “good results” is comparatively a vastly broader target to hit than “fantasies of harming AI researchers in ways that echo how AI researchers train models”.So, like, states I would naively consider “bad” are in some simple sense “more default” than states I would consider “good”. I consider this to be a bad thing. It is a general state of affairs that I dislike. How do you consider it? Do you like it, dislike it, no opinion?(I don’t particularly care for the word “alignment” since it seems to mostly just allow smart people distract themselves by theorizing about non-obvious referents that one may be aligned to, and I would rather they actually look at the thing I think is bad.)"
         ]
       }
     },
     {
-      "id": "51032936",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "id": "51052363",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "Hacker News",
-      "published_at": "2026-12-24T03:58:11+00:00",
-      "summary": "The IBM mainframe: How it runs and why it survives (2023)",
-      "score": 157,
-      "comments": 73,
-      "discussion_url": "https://news.ycombinator.com/item?id=51032936",
+      "published_at": "2026-12-25T18:32:19+00:00",
+      "summary": "https://www.space.com/space-exploration/international-space-...",
+      "score": 156,
+      "comments": 15,
+      "discussion_url": "https://news.ycombinator.com/item?id=51052363",
       "extra": {
         "top_comments": [
-          "It’s actually already a bit old this article. It lists the z16 as new where these are already replaced with z17. And while z/OS remains the main mainframe operating system Linux on top of the s390x hardware becomes a bit more popular these days.Having worked on running Openshift on a mainframe environment and installed rhel on it numerous times is a brilliant experience. The Article does not really go into it but the combination of lpars with Linux is just insane. You can reuse so many hardware acros multiple instances of Linux it actually reduces the amount of cables and possibly power consumption compared to x86Also interesting is that it allows you to run the same cpu core that you can define as: Cp: base processor for zOS Ziip: supporting processor for zOS to offload Java mostly Ifl: integrated facility for Linux to run Linux workload And a few more but all is the same chip behaving different based on micro codeFor the future z18 you can actually tell the chip to run little endian ARM!! Don’t think there are many 5ghz+ ARM cpu out there",
-          "In my day job, most customer sites run Linux on beefy commodity hardware, but a small percentage use AIX on Power servers.One of our in-house Power experts likes pointing out that the higher-end offerings in the Power line - which we work with - possess some of the virtues of IBM mainframes, like being able to lose a clock, a service processor, or even a whole CPU core and keep on trucking. [Take my summary with a grain of salt: not my area of expertise.]",
-          "IBM and its competitors invented a whole lot of wheels that are being invented again for cloud and personal computing. Saw a tear down of one a good while back now, with liquid cooling that still looks better than what we use now.Kubernetes is substantially trying to reinvent mainframe computing on rackmount."
+          "Initially unsuccessful. Plumbing wrenches not strong enough. Ammonia lines are hard.",
+          "what a beautiful gesture",
+          "Meta question here: what important results have actually been obtained from decades of research on the ISS?Outside of the symbolic value, has it actually been good value for money?"
         ]
       }
     },
     {
-      "id": "51035762",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "id": "51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
       "source": "Hacker News",
-      "published_at": "2026-12-24T10:33:33+00:00",
-      "summary": "I built a live commentator for my kids' table hockey game",
-      "score": 138,
-      "comments": 23,
-      "discussion_url": "https://news.ycombinator.com/item?id=51035762",
+      "published_at": "2026-12-25T20:26:59+00:00",
+      "summary": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "score": 152,
+      "comments": 80,
+      "discussion_url": "https://news.ycombinator.com/item?id=51053511",
       "extra": {
         "top_comments": [
-          "But what will we do when AI– THIS. This right here.Thank you, super cool project. More of this please, universe!",
-          "I have a vintage air hockey table I revived with the oringal electronics that keep track of scores, and plays canned sounds. I’ve wanted to upgrade it and this could be the way. I already have some sound processing that fairly accurately identifies hit and bounce sounds and intensity, and I’m imagining the generated crowd and commentator tracks a light LLM could add. The score times, recent hits and bounces seem like the perfect fodder.Inspiring project!",
-          "Thanks for sharing, let me know if any questions!"
+          "Warning, the app seems to contain \"analytics\" crate [1] which does exactly what you might think: reports home what you were doing with your computer. Also note that there is no \"Caution contains telemetry\" label in the top of README or before download.I am surprised that enabling analytics by default and not including a label is still legal in some countries.Also if using AI your data may leak to AI providers.Also I think the agent should not add unnecessary comments like \"(owner, 2026-12-08)\" because this can be found using git. Why duplicate git metadata into the code? Makes no sense.Interesting that this app seems to use retained graphics (Qt) and the author had to write bridges to export Rust structs to allow QML code read them. The architecture seems to be reasonable, code split in multiple crates.[1] https://github.com/daedlock/hyperbox/tree/main/crates/analyt...",
+          "I think LLMs are a miracle for the Linux desktop. Just a year ago I was still using Thunderbird because it was pretty much the only thing that worked, but I hated how clunky it felt, how slow it got and how updates barely fixed anything (even though a lot needed to change...). Nowadays I have to decide between quite a few good email clients (Hylki, Flectar, Penguin, and now this one). Vibe-coded apps can be really great if someone is putting even just a little bit of effort.The best thing is that because the whole desktop is opensource, it's so easy to take whatever app that comes close and vibe-code whatever you want to change about it. It feels like the existing apps are merely your starting point, and you can take it anywhere you want with just a few prompts.",
+          "The client is visually appealing to me, the default \"phoning home\" behavior is a turn-off though. As others have said, that should be 100% opt-in.But the missing killer feature for me is PGP support. A large % of my incoming mail is either PGP-encrypted by my aliasing service (Addy.io) or by the mail service itself upon receipt (Mailbox and Posteo). I need the client to be able to decrypt mail when it comes across the wire from the IMAP server and encrypt outbound when keys are available. Thunderbird's built-in PGP key management and encryption/signing functionality made my life a lot easier. Hyperbox in its current form would be a step backwards."
         ]
       }
     }

@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-07-12
-last_seen: 2026-12-25
+last_seen: 2026-12-26
 language: TypeScript
 tags: [github, trending]
 ---
 
 # clash-verge-rev/clash-verge-rev
 
-> Clash Verge Rev 是基于 Tauri 的现代 GUI 客户端，可在 Windows、macOS 与 Linux 上运行，适合需要定制代理体验的桌面用户。
+> 基于 Tauri 的现代图形客户端，面向 Windows、macOS 与 Linux 提供代理使用体验，适合需要跨平台代理管理的用户。
 
 ## 基本信息
 
@@ -43,3 +43,4 @@ tags: [github, trending]
 | 2026-12-06 | #24 | 162,737 | +1,159⭐ | 爆火 |
 | 2026-12-07 | #23 | 162,865 | +128⭐ | 常驻 |
 | 2026-12-25 | #25 | 167,416 | +4,551⭐ | 爆火 |
+| 2026-12-26 | #25 | 167,664 | +248⭐ | 跃升 |
