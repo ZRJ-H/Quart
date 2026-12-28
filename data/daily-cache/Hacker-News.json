@@ -1,145 +1,147 @@
 {
-  "cached_at": "2026-12-27T14:15:09.384702+08:00",
+  "cached_at": "2026-12-28T15:10:09.105521+08:00",
   "articles": [
     {
-      "id": "51062875",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "id": "51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News",
-      "published_at": "2026-12-26T16:19:19+00:00",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 930,
-      "comments": 378,
-      "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+      "published_at": "2026-12-28T02:32:15+00:00",
+      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "score": 951,
+      "comments": 265,
+      "discussion_url": "https://news.ycombinator.com/item?id=51080837",
       "extra": {
         "top_comments": [
-          "The chart here suggests that GPT-5 and Qwen 3.8 27b are roughly equivalent, and that sort of comparison is what backs up the assertion in the title. That's just...not right. Qwen 3.8 27b isn't bad, but it's a long stretch from what GPT-5 gave us: smaller context window, more prone to context collapse, fiddly function calling, getting caught in loops, etc.This is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided: you're not combining sets of data that compare apples to apples. One benchmark might take the best out of N. One might retry up to N times until it gets a successful completion. But even if we could trust that they were evaluating \"capability\" in a comparable way, it requires us to trust that the benchmarks are a great way to compare models in the first place. I think many of us would agree that many models that score quite well are Bad. I'm unconvinced that combining pseudo-trustworthy benchmark scores into one meta score makes them more trustworthy, and IMO it seems like it would magnify the problems instead of minimizing them.[0] https://epoch.ai/eci?view=graph&tab=release-date",
-          "If the RAMpocalypse hadn't happened because of the frontiers, many of us would have 128GB laptops, and Mistral 5 Nano would fit comfortably. And, serious devs would have 512GB desktops and several flash models would come into play. Those are more realistic replacements for the frontiers, with a much smaller lag.The reason so many small open models are in that 30B range is because it's what fits in the GPUs and MacBooks that people actually have, and at a quantization that isn't catastrophically lossy. It didn't have to go this way, but even though it has, I don't think the frontiers are going to be able to corner the market for memory and compute forever.",
-          "Models are getting unnecessarily too smart when combined with a human, but still too dumb to work without one.You can automate almost anything as long as you check the result, tweak the prompts, the agents.md, which model you're using, and so on.This means looped transformers and local oss models will probably soon be enough for many of us to get most of our needs met without frontier labs(maybe difficult planning still via api cloud)Unless they start passing laws to block oss. I think a lot of independence will come from cheap local intelligence, and it will explode even more when paired with robots and cheap energy.Something like Qwen 4 35B on a Mac with 48GB, or DeepSeek Flash 1214 with a smart quant on a Mac with 256GB, paired with a local harness, can already offer crazy intelligence, today.Open source models will get smarter and new hardware will ship. It's hard to imagine we won't be able to avoid frontier labs and AI cloud providers very soon"
+          "For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key.If they enabled the gate server-side, it sent the decryption key in /device_check_token and... then sent another encrypted report back to Anthropic so that you couldn't inspect what it was sending even if you looked at network traffic.Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship something to users, irrespective of intent.As an end user, I would've had an uninspectable binary on my computer, readable only if they enabled it from their side, which would send arbitrary unknown content from my computer to them.",
+          "Claude Code, and any harness connected to a third party inference provider is a RAT. It has a full shell on your PC and any honest, or compromised inference provider can send tool calls down to your machine that execute and do whatever they want. And I know you guys are sandboxxing the way you say you are, I see it everyday.The \"great cyber attack\" related to AI won't be done by AI, but will likely be because a reputable inference provider gets compromised (I still think this unlikely) Imagine the damage you could do if you could intercept and replace every tool call sent down to CC/codex/Opencode for an hour, hell even 30 minutes.We're all installing benign RATs on our PC voluntarily, its very concerning.",
+          "Here is my problem with Anthropic: if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything.China bad, distillers bad, everyone stealing our IP bad, everything we do to slow them down good, we=good.Here, run this encrypted code. Trust us, we're the good guys."
         ]
       }
     },
     {
-      "id": "51063954",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "id": "51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
-      "published_at": "2026-12-26T17:35:31+00:00",
-      "summary": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 175,
-      "comments": 80,
-      "discussion_url": "https://news.ycombinator.com/item?id=51063954",
+      "published_at": "2026-12-27T16:51:00+00:00",
+      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 544,
+      "comments": 96,
+      "discussion_url": "https://news.ycombinator.com/item?id=51075712",
       "extra": {
         "top_comments": [
-          "I really wonder if we'll soon move away from using LXC/LXD containers as complete Linux environments. I feel like microVMs should replace containers for good, there's hardly any reason to use CTs anymore, especially with AI making it easier to exploit them.And please don't quote the recent KVM CVE... this is not the same size of attack surface.",
-          "This is actually quite interesting - I wonder what sort of malware behaviors could exploit this. I use Proxmox for hosting malware sandboxes, and in theory, it seems we could have a malware sample that infects the hypervisor itself. That being said, we use VMs, but I know sandboxing can be done with containers too - though that has always been risky and I wouldn't recommend it if you don't already know what you're detonating.",
-          "I have yet to see LXC containers in production. They are best suitable for homelabs or for regular labs testing stuff. Little resource use is great for limited setups."
+          "Hi, I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off `pleasant` a little.https://github.com/friendlymatthew/pleasantI've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes.My plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson.In the meantime, I'd love for you to give pleasant a spin and let me know what you think!",
+          "For anyone curious about the performance of GPU-based JSON parsing, I've actually had a use case for it for a while now, and the StringZilla v6 \"release candidate\" [0] on the main branch has had both SIMD CPU and GPU (NVIDIA, AMD, Apple) backends for the last few months.I mostly use it in my UStore DBMS engine [1] to bridge the gap between OLTP and OLAP. The idea is for data to live in row-like free-form JSON documents and, for analytics, be staged via io_uring/SPDK/cuFile into GPU-resident BLOBs, parsed into typed columns and exposed as Apache Arrow containers.Some numbers from StringWars [2] on GH Archive data, in GB/s: JSON Pointer JSONPath Intel Granite Rapids (1 core) 3.48 1.40 NVIDIA RTX PRO 6000 Blackwell (188 SMs) 131.00 16.00 Both benchmarks locate matching spans for 3 paths in a single pass, the latter involving wildcards, recursive descent and filters. That's excluding data transfers.[0] https://github.com/ashvardanian/StringZilla[1] https://github.com/unum-cloud/UStore[2] https://github.com/ashvardanian/StringWars/tree/main/subdocu...",
+          "For small documents, GPU is unlikely to help: the overhead costs will eat up all the gains. It’s more interesting to see where the threshold lies for large files and batches, especially if the result remains on the GPU. Without measurements that take data transfer into account, this is still a nice demonstration of parallel scan (and a great name)."
         ]
       }
     },
     {
-      "id": "51066416",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
+      "id": "51080048",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
       "source": "Hacker News",
-      "published_at": "2026-12-26T20:44:20+00:00",
-      "summary": "UK Pirate Radio – Archive of British pirate radio stations",
-      "score": 167,
-      "comments": 44,
-      "discussion_url": "https://news.ycombinator.com/item?id=51066416",
+      "published_at": "2026-12-28T00:56:44+00:00",
+      "summary": "M4 Max on Linux: up to 2.8× the battery life",
+      "score": 387,
+      "comments": 208,
+      "discussion_url": "https://news.ycombinator.com/item?id=51080048",
       "extra": {
         "top_comments": [
-          "I recommend the story of Caroline DJ Spangles Muldoon (Chris Cary) who started out as a TV repair man, became a famous-ish DJ, made a fortune from a semi-pirated design of an early microcomputer, became a media mogul, and ended up in prison (which he escaped from) because he made another fortune selling pirate satellite TV decoder cards.https://nostalgiacentral.com/pop-culture/radio/spangles-muld...",
-          "Back in the early 2000s I was a naive teenager living in Canada. But I did love drum and bass. I was on MSN with Cyndicut crew and at one point even helped them broadcast over the internet via my home cable connection. At that time I didn’t know much about pirate radio culture. Never been to the UK also. It was a really weird serendipity that early internet provided.",
-          "Fond memories of Caroline, and Veronica (the Dutch) as well, listening to them on my AM radio in the early 70's. Compared to the 'sanctioned' stations they were amazing with music from all over the globe. The offshore stations really worked well for me because of proximity and the crappy antenna I had (just a short piece of ferrite with a coil wound over it)."
+          "If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period. Apple already makes the best hardware, and combined with the configurability and power of Linux, this could be a new golden age for power users.Most of my coworkers and I have already switched to MacBooks, since PC laptops are miserable to use. But Apple's design decisions chafe every day. You have to install a plethora of background utilities to fix obvious issues: separate scroll directions for mouse and trackpad, key remapping, Apple Music randomly opening in response to media keys, and the list goes on.I built a new home server recently and would've loved to use a Mac Mini or Mac Studio, but running them headless is a pain and containers are kludgy. I ended up with a mini PC instead - which works well, but I could've used the extra memory bandwidth available on Apple platforms.I'm excited for what 2027 will bring.",
+          "Learned a similar lesson 30 years ago. I worked in support for a laptop company and we sold 'Winbook' laptops. They shipped with Windows 3.11 and I had just started messing around with Linux.The laptops had no active cooling, just a thin aluminum plate that spread the heat into the chassis. They would get so hot running Windows that we had customers calling with complaints that the chip cover was leaving scorch marks on their furniture.Running Linux, however, the laptop would be stone cold (until you did a kernel compile). Really made me appreciate how much OS design could impact power consumption. Interesting to see it in this context so many years later.",
+          "- linux idles at 2.56W vs 4.78W on macOS (46% less, 39h vs 21h of idle battery life)- Zero GPU wakeups for static desktop, background work running on efficiency coresCaveat: tests are run on low brightness, 12-second samples"
         ]
       }
     },
     {
-      "id": "51065904",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "id": "51079241",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "source": "Hacker News",
-      "published_at": "2026-12-26T20:01:22+00:00",
-      "summary": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "score": 155,
-      "comments": 8,
-      "discussion_url": "https://news.ycombinator.com/item?id=51065904",
+      "published_at": "2026-12-27T23:05:55+00:00",
+      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "score": 263,
+      "comments": 239,
+      "discussion_url": "https://news.ycombinator.com/item?id=51079241",
       "extra": {
         "top_comments": [
-          "The bad apple illustration at the end takes the cake. Really fun and unexpected.Shame the flowers are jittery when near an animated part.",
-          "It's been a while since I've seen his work, always a huge fan.Reminds me of one of his past projects: 3D rose ballhttps://fab.cba.mit.edu/classes/863.21/CBA/people/lingdong/s...",
-          "William Morris wallpaper and fabrics come to mind."
+          "There is no 'Claude'.It's just software.It just does things that we program it to do.In the same way we drive cars or guide rockets etc.There's nothing to argue here.If AI does what we want with sufficient alignment, we probably don't need to do anything other than hold the users of the software responsible; if it won't align we probably (aka doesn't stay on policy) need to be more careful.Edit: The moral and ethical arguments don't change because we are using LLMs somewhere in the stack. We already have to confront these issues with safety and military systems.",
+          "Killing people?! Like, society has pretty wide bounds on what’s acceptable, but letting developers make general purpose apps that decide to kill people has to be over the line.",
+          "AI should never be allowed to do anything important because it can’t be held accountable. That most definitely includes killing."
         ]
       }
     },
     {
-      "id": "51066798",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "id": "51074580",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "source": "Hacker News",
-      "published_at": "2026-12-26T21:18:28+00:00",
-      "summary": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "score": 145,
-      "comments": 35,
-      "discussion_url": "https://news.ycombinator.com/item?id=51066798",
+      "published_at": "2026-12-27T15:05:27+00:00",
+      "summary": "Model_Citizens: 40th Chaos Communication Congress",
+      "score": 253,
+      "comments": 117,
+      "discussion_url": "https://news.ycombinator.com/item?id=51074580",
       "extra": {
         "top_comments": [
-          "But, towards the end: \"On real-world samples we didn't see a signal in the model.\"That would mean this result is narrowly targeted to the test cases. It's disappointing that they stopped there, without exploring what it's really detecting.",
-          "I’ve had this pet theory that a model (and maybe even a human) behaves differently depending on whether it is creating code, or reviewing code. Now I see in this article that 2x-ing the perception of certain bugs also leads to more defensive programming, which I find very interesting, because it seems to kinda refute my hypothesis. But maybe it does mean that making a model good at reviewing code, will also make it anxious and maybe prone to over engineering (avoiding bugs at all cost) - exactly what people have been saying of the OAI models.",
-          ">Important limitations - all of this research was done on short, synthetic code samples, on one model (Qwen3-32B). On real-world samples we didn't see a signal in the model.Doesn't this make the results next to useless if you couldn't reproduce it outside of contrived scenarios?"
+          "If anyone from NewPipie development team is readings this:I love that your app supports CCC videos, but can you make discovery a little bit easier? Right now all we are given is a list of all CCC events in some random order.",
+          "Direct link to the livestreams https://streaming.media.ccc.de/40c3/",
+          "Pizlo's talk coming up at 19:55:https://events.ccc.de/congress/2026/hub/event/40c3-2821-how-..."
         ]
       }
     },
     {
-      "id": "51069669",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
+      "id": "51081074",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "source": "Hacker News",
-      "published_at": "2026-12-27T02:48:26+00:00",
-      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
-      "score": 53,
-      "comments": 53,
-      "discussion_url": "https://news.ycombinator.com/item?id=51069669",
+      "published_at": "2026-12-28T02:59:06+00:00",
+      "summary": "Writing Leads to Thinking",
+      "score": 197,
+      "comments": 43,
+      "discussion_url": "https://news.ycombinator.com/item?id=51081074",
       "extra": {
         "top_comments": [
-          "BLUF: Yes, AI can identify \"smells\" with ~ 50USD equipment.for those who are arguing that AI cannot be designed to smell, I have a \"smell\" detector that is not even AI, just a Bosch BME688 + ESP32 feeding Home Assistant to keep fan running in toilet/WC for just the right time. This is not simply a volatile organic compounds, but tuned to pleasant versus unpleasant odors. i.e. soap, air freshener versus feces, urine, flatulence.So, can it be designed to smell? Not like us, but I think we can build systems that approach it today. There are several established odor-classification systems. For example there is odor wheel and odor taxonomy. My solution is only one of the eight of the major categories, but that single device can be reprogrammed to do multiple tuned sensors for each category. Think SDR-for-smells.Look up `St. Croix Sensory Environmental Odor Descriptor Wheel` [0][0] https://stcroixsensory.blog/2020/03/09/exploring-characters-...",
-          "I think you could modify an open weight LLM to do this today by training a model to embed the output of a spectrometer. Similar to this:https://ruxytrace.com/research/thought-transfer/ / https://news.ycombinator.com/item?id=50745210Now would it be in a useful form factor or able to perform meaningful smell tasks, perhaps not. Would an MLP match or exceed the performance of the LLM, probably.",
-          "Sensors for particles in the environment, they don't have to 'smell' like humans, they just have to identify each particle, its composition, function, danger level, allowed quantities for a cyborg, actions to take if elevated levels are present (green:stay, orange:filterON, red:escape), etc"
+          "[delayed]",
+          "Writing is much like the Feynman technique, where explaining something to another person forces you to realize how poorly you actually understand it.\"But it was so obvious in my head!\"I also noticed, the better I understand something, the fewer words it takes to explain it.Woe unto the listener/reader if I've just recently figured something out, and am excited about it. They'll drown in an ocean of words, and it won't make any goddamn sense. But if I come back a year later, I can usually say it in one sentence.",
+          "I've developed a huge appreciation for writing over the past year, I think in part due to the amount of LLM text I'm consuming. It feels like such a relief to just sit down and write and let my own thoughts take shape.Three things I've done that I highly recommend:1. Write with a pen and paper. It's so much more expressive than a computer and it just feels better.2. (re)learn cursive. It makes writing feel easier and fluid. And it's fun to practice.3. Get a fountain pen. I always thought it was some kind of stodgy wealth-signalling thing, but now I get it; a fountain pen is the mechanical keyboard of pens. Once you start using one you'll never go back."
         ]
       }
     },
     {
-      "id": "51068052",
-      "title": "The Art of the Holzhausen",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "id": "51079983",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
       "source": "Hacker News",
-      "published_at": "2026-12-26T23:19:56+00:00",
-      "summary": "The Art of the Holzhausen",
-      "score": 52,
-      "comments": 10,
-      "discussion_url": "https://news.ycombinator.com/item?id=51068052",
+      "published_at": "2026-12-28T00:46:43+00:00",
+      "summary": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "score": 126,
+      "comments": 49,
+      "discussion_url": "https://news.ycombinator.com/item?id=51079983",
       "extra": {
         "top_comments": [
-          "Article made me go down to my basement and stack all the wood in an aesthetic way. Never unstacking them again.",
-          "Archive link: https://web.archive.org/web/20261226235347/https://slate.com...",
-          "Very tangentially, record of a modern carpentry skills exchange programme in Japanhttps://web.archive.org/web/20250911193931/http://nicolawood...https://www.robin-wood.co.uk/wood-craft-blog/2010/02/19/trad..."
+          "I was the tech lead for the Ansible Galaxy team at Red Hat until about 2023/2024. This kind of an outage is very weird to me. Back in my day we always had some one on call (often times me) over the holiday. Red Hat has a company wide shut down between Dec 23 and New Years, so this is just about the worst time for something like this to happen, but there should still be people on hand to handle this kind of outage.I left Red Hat in July 2025, so no idea if the policy has changed since then.",
+          "Maybe it’s just me, but I’d rather see a platform widely used for distributing remote automation scripts that get widely used and touch a huge number of systems go unavailable if they suspect problems.Would more communication be better? Absolutely. Is it possible that there’s a situation of “technical people taking immediate action for safety but not authorized to speak publicly and people authorized to speak publicly unavailable over the holiday weekend”? That wouldn’t surprise me at all.",
+          "Hey, I no longer feel silly for doing all my ansible content in-house"
         ]
       }
     },
     {
-      "id": "51069516",
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "id": "51080118",
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
       "source": "Hacker News",
-      "published_at": "2026-12-27T02:28:47+00:00",
-      "summary": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "score": 47,
-      "comments": 9,
-      "discussion_url": "https://news.ycombinator.com/item?id=51069516",
+      "published_at": "2026-12-28T01:08:01+00:00",
+      "summary": "Why people don't use RSS readers",
+      "score": 111,
+      "comments": 46,
+      "discussion_url": "https://news.ycombinator.com/item?id=51080118",
       "extra": {
         "top_comments": [
-          "Built this so sole proprietors can sort 12 months of bank CSVs into 2026 IRS Schedule C lines (including Line 10 platform fees, Line 16b vehicle loan interest, Line 16c, and Part V software/bank fees) offline with zero bank logins and zero dependencies, flagging mixed retailers like Costco/Amazon as Needs Review instead of guessing. There is also a client-side browser preview here: https://five-buck-shop.apps.grok.bot (nothing uploaded to any server). Feedback on bank CSV quirks or missing merchant rules is welcome."
+          "I'm currently working on the parameters for the app I've wished existed for a long time, and RSS feeds scored by a local MoE model against a detailed description of my interests by category is an integral part of it. I don't need the latest and greatest model for a ranking task like this. The top of the funnel can be very wide as long as the filter is good, and if I'm ranking things on a 0-10 scale, I can dial up the relevance or dial up the inflow as needed.(One of the other key factors for my use is to make everything consumable either in writing, which is my preference, or listening when my eyes need to be elsewhere, so there's an STT < > TTS component in there too, with priority given to the highest ranking articles/podcasts/videos/whatever, along with highlighting for both formats and automatic extraction of highlights to my note-taking system/digital athanor.)",
+          "Reading blogs and news using RSS readers since 2010 or so. Started with Google Reader, then Mippin, Taptu, Pulse, Feedly, Inoreader and currently using Miniflux with NetNewsWire. I use these rules to consume RSS:1. Use filters aggressively to reduce noise.2. Don’t oversubscribe. Stagger fetching busier feeds.3. You don’t have to read everything. Skim titles, read what’s interesting, bookmark something that’s interesting but you need to come back to it later, and mark rest as read.4. Use a ritual to consume RSS (I use it once in morning). It is not a social media that you need to scroll multiple times. You are in control and you’re not gonna miss anything regardless of how frequently you check your feed.",
+          "I love RSS so much that it stunted my ability to use the internet the way everyone else does. For basically 15 years I got all my news from reddit RSS feeds on Google Reader and later inoreader. Now that reddit rss is gone I am having trouble adjusting."
         ]
       }
     }

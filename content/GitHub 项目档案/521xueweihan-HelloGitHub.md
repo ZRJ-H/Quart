@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-06-29
-last_seen: 2026-11-28
+last_seen: 2026-12-28
 language: Python
 tags: [github, trending]
 ---
 
 # 521xueweihan/HelloGitHub
 
-> :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
+> 分享 GitHub 上有趣且适合入门的开源项目，帮助读者发现可学习的代码与实践案例，适合开源爱好者与编程初学者按兴趣探索项目。
 
 ## 基本信息
 
@@ -34,3 +34,4 @@ tags: [github, trending]
 | 2026-11-01 | #19 | 186,030 | +647⭐ | 爆火 |
 | 2026-11-27 | #17 | 191,539 | +5,509⭐ | 爆火 |
 | 2026-11-28 | #19 | 191,706 | +167⭐ | 常驻 |
+| 2026-12-28 | #17 | 198,917 | +7,211⭐ | 爆火 |
