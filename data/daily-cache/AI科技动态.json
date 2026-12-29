@@ -1,24 +1,12 @@
 {
-  "cached_at": "2026-12-28T15:10:09.105521+08:00",
+  "cached_at": "2026-12-29T15:31:20.224236+08:00",
   "articles": [
-    {
-      "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "summary": "",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
     {
       "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "source": "Google Research",
-      "published_at": "2026-12-23T15:21:10+00:00",
+      "published_at": "2026-12-23T15:21:00+00:00",
       "summary": "General Science",
       "score": 0,
       "comments": 0,
@@ -68,18 +56,6 @@
       "source": "Google Research",
       "published_at": "2026-12-22T15:57:40+00:00",
       "summary": "Machine Intelligence",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {}
-    },
-    {
-      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",

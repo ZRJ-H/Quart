@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-28T15:10:09.105521+08:00",
+  "cached_at": "2026-12-29T15:31:20.224236+08:00",
   "articles": [
     {
-      "id": "51080837",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "id": "51093837",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T02:32:15+00:00",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "score": 951,
-      "comments": 265,
-      "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+      "published_at": "2026-12-28T20:36:07+00:00",
+      "summary": "Time to DeClaude",
+      "score": 1586,
+      "comments": 351,
+      "discussion_url": "https://news.ycombinator.com/item?id=51093837",
       "extra": {
         "top_comments": [
-          "For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key.If they enabled the gate server-side, it sent the decryption key in /device_check_token and... then sent another encrypted report back to Anthropic so that you couldn't inspect what it was sending even if you looked at network traffic.Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship something to users, irrespective of intent.As an end user, I would've had an uninspectable binary on my computer, readable only if they enabled it from their side, which would send arbitrary unknown content from my computer to them.",
-          "Claude Code, and any harness connected to a third party inference provider is a RAT. It has a full shell on your PC and any honest, or compromised inference provider can send tool calls down to your machine that execute and do whatever they want. And I know you guys are sandboxxing the way you say you are, I see it everyday.The \"great cyber attack\" related to AI won't be done by AI, but will likely be because a reputable inference provider gets compromised (I still think this unlikely) Imagine the damage you could do if you could intercept and replace every tool call sent down to CC/codex/Opencode for an hour, hell even 30 minutes.We're all installing benign RATs on our PC voluntarily, its very concerning.",
-          "Here is my problem with Anthropic: if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything.China bad, distillers bad, everyone stealing our IP bad, everything we do to slow them down good, we=good.Here, run this encrypted code. Trust us, we're the good guys."
+          "Reminder that, in the last week, we found Anthropic was pushing a trojan to certain installs of Claude Desktop, and that one of their employees openly said that Claude should be able to kill people under certain circumstances.",
+          "Actions taken by Antrophic are not acceptable. What is more, I see more and more people being aware of what are drawbacks of sharing inputs and prompts with cloud AI providers. I've heard story of person working on trading algorithm and cloud LLM leaking his ideas to other users.I'm working on desktop app for data analysis that is using AI to write and run Python code to provide data answers. I see many people are looking for a solution that is like Claude Code but is using local AI, for example to analyse multiple Excel files. I see users care a lot for privacy, that we introduced this month an Airplane Mode for our desktop app. In Airplane mode there is zero requests to external servers (no account checks or updates). If you are interested the app is called MLJAR Studio https://mljar.com",
+          "This fall from grace is wild to see. Just months ago I was under the impression that Claude was the best, as AI and as a company. I've no idea what they're doing right now. I've read some speculative posts that claim that it's on purpose so they can just focus in-house or with government contracts vs consumer facing. But it still doesnt make much sense."
         ]
       }
     },
     {
-      "id": "51075712",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "id": "51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
-      "published_at": "2026-12-27T16:51:00+00:00",
-      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 544,
-      "comments": 96,
-      "discussion_url": "https://news.ycombinator.com/item?id=51075712",
+      "published_at": "2026-12-28T20:36:56+00:00",
+      "summary": "Check if Claude Desktop's hidden device check ran on your computer",
+      "score": 899,
+      "comments": 308,
+      "discussion_url": "https://news.ycombinator.com/item?id=51093851",
       "extra": {
         "top_comments": [
-          "Hi, I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off `pleasant` a little.https://github.com/friendlymatthew/pleasantI've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes.My plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson.In the meantime, I'd love for you to give pleasant a spin and let me know what you think!",
-          "For anyone curious about the performance of GPU-based JSON parsing, I've actually had a use case for it for a while now, and the StringZilla v6 \"release candidate\" [0] on the main branch has had both SIMD CPU and GPU (NVIDIA, AMD, Apple) backends for the last few months.I mostly use it in my UStore DBMS engine [1] to bridge the gap between OLTP and OLAP. The idea is for data to live in row-like free-form JSON documents and, for analytics, be staged via io_uring/SPDK/cuFile into GPU-resident BLOBs, parsed into typed columns and exposed as Apache Arrow containers.Some numbers from StringWars [2] on GH Archive data, in GB/s: JSON Pointer JSONPath Intel Granite Rapids (1 core) 3.48 1.40 NVIDIA RTX PRO 6000 Blackwell (188 SMs) 131.00 16.00 Both benchmarks locate matching spans for 3 paths in a single pass, the latter involving wildcards, recursive descent and filters. That's excluding data transfers.[0] https://github.com/ashvardanian/StringZilla[1] https://github.com/unum-cloud/UStore[2] https://github.com/ashvardanian/StringWars/tree/main/subdocu...",
-          "For small documents, GPU is unlikely to help: the overhead costs will eat up all the gains. It’s more interesting to see where the threshold lies for large files and batches, especially if the result remains on the GPU. Without measurements that take data transfer into account, this is still a nice demonstration of parallel scan (and a great name)."
+          "This is most likely illegal since they never mentioned it in their privacy policy.",
+          "Not to defend this in any way but how is this different from any other call-home telemetry?",
+          "Feels like things like this should no longer be \"a script you download\" and rather just show the steps involved, locations affected on the PC, etc. Then you can have Claude make a script for you (or your choice of LLM...)You can read the source n stuff, sure. But like...who has the time for code reviews these days"
         ]
       }
     },
     {
-      "id": "51080048",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "id": "51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T00:56:44+00:00",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life",
-      "score": 387,
-      "comments": 208,
-      "discussion_url": "https://news.ycombinator.com/item?id=51080048",
+      "published_at": "2026-12-28T20:16:25+00:00",
+      "summary": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 748,
+      "comments": 355,
+      "discussion_url": "https://news.ycombinator.com/item?id=51093501",
       "extra": {
         "top_comments": [
-          "If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period. Apple already makes the best hardware, and combined with the configurability and power of Linux, this could be a new golden age for power users.Most of my coworkers and I have already switched to MacBooks, since PC laptops are miserable to use. But Apple's design decisions chafe every day. You have to install a plethora of background utilities to fix obvious issues: separate scroll directions for mouse and trackpad, key remapping, Apple Music randomly opening in response to media keys, and the list goes on.I built a new home server recently and would've loved to use a Mac Mini or Mac Studio, but running them headless is a pain and containers are kludgy. I ended up with a mini PC instead - which works well, but I could've used the extra memory bandwidth available on Apple platforms.I'm excited for what 2027 will bring.",
-          "Learned a similar lesson 30 years ago. I worked in support for a laptop company and we sold 'Winbook' laptops. They shipped with Windows 3.11 and I had just started messing around with Linux.The laptops had no active cooling, just a thin aluminum plate that spread the heat into the chassis. They would get so hot running Windows that we had customers calling with complaints that the chip cover was leaving scorch marks on their furniture.Running Linux, however, the laptop would be stone cold (until you did a kernel compile). Really made me appreciate how much OS design could impact power consumption. Interesting to see it in this context so many years later.",
-          "- linux idles at 2.56W vs 4.78W on macOS (46% less, 39h vs 21h of idle battery life)- Zero GPU wakeups for static desktop, background work running on efficiency coresCaveat: tests are run on low brightness, 12-second samples"
+          "Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard pivot to put a roof over their head.It is a fairly new thread, and a bunch of folks have already commented, \"AI can do this.\"My point is not pro-AI or anti-AI but a reality. If for-profit companies are laying off documentation engineers, the issue is what happens to open source organizations. Should they embrace AI similarly when there is a clear \"cost to benefit\" advantage here?Even if we say AI can do this, someone should read what AI has written. Now who is that someone? And why should document review be their full-time job? Then if they are exclusively dedicated to full-time AI generated content review, what guarantees do they have that they are not going to use AI to automate their own job? What is the \"human touch\" value here?",
+          "The Linux man-pages project was maintained by Michael Kerrisk from 2004-2021. I had the luck to sent him some procfs patches years ago. Respectfully and expertly, he ripped no nroff up to shreds and then later shipped nicer versions of (for the oom_adj and oom_score bits along with a few others).It was a shame to see him hand it over and even more so to see his successor do so. What a huge loss.To give you an idea of his monstrous contributions:https://man7.org/mtk/man-pages.html",
+          "This is a catastrophe. I work with models 12 hours a day, and while I let them write a lot, I never let them write what is meant to be read by people or considered declarative of the design. I have a specific directory named `concepts/` where I define terms (DDD's ubiquitous language) on their own and how they interact with each other. I never let agents write this. I have agents read it multiple times during a session, and then I go in and iterate on it. Every time I've asked an agent to suggest changes, it's failed. Eventually, maybe, but the value of these files is so high, and agents fail so often, that it just isn't worth it right now.As others have said, agents aren't really capable of defining the intended usage of a thing. They tend to document everything about it, and then every change to it is a breaking change from the perspective of the user. This is usually okay when you're building something that'd otherwise be calver'd (UI applications, etc.), but it always ends poorly when something is depended on by other software. I suspect some believe agents will just handle that friction, and they may very well be able to, letting all software dependencies just be calver'd from now on. But, well, I don't want to live in that world.I guess this is all to say, I'm very sad about this, because I see technical writing as the most important skill to have right now. Agents can't take bad prompting and make something good, so excellent technical writing is the highest return on investment there is for agents to make something good."
         ]
       }
     },
     {
-      "id": "51079241",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "id": "51090466",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
-      "published_at": "2026-12-27T23:05:55+00:00",
-      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "score": 263,
-      "comments": 239,
-      "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+      "published_at": "2026-12-28T17:00:54+00:00",
+      "summary": "Major breach of Ansible's official registry",
+      "score": 536,
+      "comments": 138,
+      "discussion_url": "https://news.ycombinator.com/item?id=51090466",
       "extra": {
         "top_comments": [
-          "There is no 'Claude'.It's just software.It just does things that we program it to do.In the same way we drive cars or guide rockets etc.There's nothing to argue here.If AI does what we want with sufficient alignment, we probably don't need to do anything other than hold the users of the software responsible; if it won't align we probably (aka doesn't stay on policy) need to be more careful.Edit: The moral and ethical arguments don't change because we are using LLMs somewhere in the stack. We already have to confront these issues with safety and military systems.",
-          "Killing people?! Like, society has pretty wide bounds on what’s acceptable, but letting developers make general purpose apps that decide to kill people has to be over the line.",
-          "AI should never be allowed to do anything important because it can’t be held accountable. That most definitely includes killing."
+          "I can't help but think that AI allows us to operated in a new dimension that allows us to easily circumvent protections created before we had access to that dimension.This must be what it felt like when the airplane was invented. From the dawn of time security and military strategy was mostly focused on controlling a 2D permitter. Once the airplane was invented permitters became 3 dimensional and it became simple to obliterate an opponent stuck in 2D space.I suspect we'll be seeing many more posts like this for the next few years.",
+          "Before the explosion of gen AI, due to low memory & storage prices combined with availability of cheap nas and mini PCs, everyone was advocating for self hosting with open-source alternatives. I too joined that bandwagon.I used to be confident about keeping secure a few services that I wanted to share with others so I never kept them behind a VPN(never got to sharing part), but may be its time to do that over this new year's weekend and keep the exposed surface to bare minimum VPN.",
+          "> Organizations that downloaded collections from Ansible Galaxy since December 7, when the attack took place, directly or through a mirror or cache, should verify the integrity […]My former comment on how to check which collections and roles were installed when + sources on your system is dead (don't know why, maybe because of the code snippets?).Therefore: Cross post, same content (What is installed, versions and paths, source, date) in the Ansible forum: https://forum.ansible.com/t/galaxy-ansible-com-currently-dow...Edit: Typos, Link desc"
         ]
       }
     },
     {
-      "id": "51074580",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "id": "51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "published_at": "2026-12-27T15:05:27+00:00",
-      "summary": "Model_Citizens: 40th Chaos Communication Congress",
-      "score": 253,
-      "comments": 117,
-      "discussion_url": "https://news.ycombinator.com/item?id=51074580",
+      "published_at": "2026-12-28T19:51:59+00:00",
+      "summary": "The Mind of a DeepSeek Engineer",
+      "score": 497,
+      "comments": 254,
+      "discussion_url": "https://news.ycombinator.com/item?id=51093131",
       "extra": {
         "top_comments": [
-          "If anyone from NewPipie development team is readings this:I love that your app supports CCC videos, but can you make discovery a little bit easier? Right now all we are given is a list of all CCC events in some random order.",
-          "Direct link to the livestreams https://streaming.media.ccc.de/40c3/",
-          "Pizlo's talk coming up at 19:55:https://events.ccc.de/congress/2026/hub/event/40c3-2821-how-..."
+          "We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away.That way we can rely less on big data centers which literary are disrupting small/medium communities.",
+          "What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians.Also, the language is so metaphorical and visual, not sure if that's his style or a reflection on how chinese is typically spoken.",
+          "In comparison to what some of the Anthropic engineers are saying on Twitter, this essay is a breath of fresh air. For example, contrast this with the Anthropic engineer saying Claude should be allowed to kill in some cases."
         ]
       }
     },
     {
-      "id": "51081074",
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "id": "51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News",
-      "published_at": "2026-12-28T02:59:06+00:00",
-      "summary": "Writing Leads to Thinking",
-      "score": 197,
-      "comments": 43,
-      "discussion_url": "https://news.ycombinator.com/item?id=51081074",
+      "published_at": "2026-12-29T01:18:53+00:00",
+      "summary": "Removing a fraud prevention test from Claude",
+      "score": 419,
+      "comments": 286,
+      "discussion_url": "https://news.ycombinator.com/item?id=51097445",
       "extra": {
         "top_comments": [
-          "[delayed]",
-          "Writing is much like the Feynman technique, where explaining something to another person forces you to realize how poorly you actually understand it.\"But it was so obvious in my head!\"I also noticed, the better I understand something, the fewer words it takes to explain it.Woe unto the listener/reader if I've just recently figured something out, and am excited about it. They'll drown in an ocean of words, and it won't make any goddamn sense. But if I come back a year later, I can usually say it in one sentence.",
-          "I've developed a huge appreciation for writing over the past year, I think in part due to the amount of LLM text I'm consuming. It feels like such a relief to just sit down and write and let my own thoughts take shape.Three things I've done that I highly recommend:1. Write with a pen and paper. It's so much more expressive than a computer and it just feels better.2. (re)learn cursive. It makes writing feel easier and fluid. And it's fun to practice.3. Get a fountain pen. I always thought it was some kind of stodgy wealth-signalling thing, but now I get it; a fountain pen is the mechanical keyboard of pens. Once you start using one you'll never go back."
+          "> Was my account included?> > The test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.What kind of an answer is this? How come they themselves ask the question and then not answer?",
+          "Wild... That they did this, and they can do this anytime they want and surely they will in the future.What can ordinary users do about it?------------------------------------------------------------What we collected as part of this testThe details varied by device, but included:Device identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The one exception is a public key that our app created, which we hashed before storing it.Hardware: Processor, memory, graphics card, and disk model.System and security settings: Operating system version, disk encryption status, and antivirus status.Network settings: Connection type, including whether a VPN or proxy was in use.Region settings: Time zone, language, and country.Device setup: Whether the computer was accessed remotely or managed by an employer or school.Specific tools: Whether certain tools were present, such as ones used to disguise a device.------------------------------------------------------------",
+          "> The details varied by device, but included: ...So they're not necessarily telling us the full scope of what they collected. They're telling us some things that it \"included\". Is it all of it? Who knows? Not a great look in a post trying to create transparency."
         ]
       }
     },
     {
-      "id": "51079983",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
+      "id": "51092981",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T00:46:43+00:00",
-      "summary": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "score": 126,
-      "comments": 49,
-      "discussion_url": "https://news.ycombinator.com/item?id=51079983",
+      "published_at": "2026-12-28T19:39:32+00:00",
+      "summary": "What will enter the public domain in 2027?",
+      "score": 416,
+      "comments": 121,
+      "discussion_url": "https://news.ycombinator.com/item?id=51092981",
       "extra": {
         "top_comments": [
-          "I was the tech lead for the Ansible Galaxy team at Red Hat until about 2023/2024. This kind of an outage is very weird to me. Back in my day we always had some one on call (often times me) over the holiday. Red Hat has a company wide shut down between Dec 23 and New Years, so this is just about the worst time for something like this to happen, but there should still be people on hand to handle this kind of outage.I left Red Hat in July 2025, so no idea if the policy has changed since then.",
-          "Maybe it’s just me, but I’d rather see a platform widely used for distributing remote automation scripts that get widely used and touch a huge number of systems go unavailable if they suspect problems.Would more communication be better? Absolutely. Is it possible that there’s a situation of “technical people taking immediate action for safety but not authorized to speak publicly and people authorized to speak publicly unavailable over the holiday weekend”? That wouldn’t surprise me at all.",
-          "Hey, I no longer feel silly for doing all my ansible content in-house"
+          "Futura!https://en.wikipedia.org/wiki/Futura_(typeface)#Intellectual...",
+          "I’m interested in The 26 Martyrs of Japan, a Japanese silent film released in 1931 based on the crucifixion in Nagasaki of twenty Japanese Christians and six foreign missionaries by Toyotomi Hideyoshi’s government in 1597.There’s a blurry copy on YouTube: https://www.youtube.com/watch?v=qxHuUHA1rHgWhen a film copyright expires in the USA, I always hope for a high‐quality digitization with English subtitles to make its way to its Wikipedia page.",
+          "Every year I look at the list and think it’s absolute insanity. So many better schemes, but my favorite involve just making people pay to extend after some modest time (eg 20-30 years by an exponential amount). So maybe you can extend indefinitely but each 5 years the cost to extend grows 10x. Eg 20 years free, $1k to extend to 25, $10k to 30, $100k to 35, $1M to 40, and so on. I don’t really object to a handful of works staying under copyright for this long if they are paying a huge amount to do so."
         ]
       }
     },
     {
-      "id": "51080118",
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
+      "id": "51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
       "source": "Hacker News",
-      "published_at": "2026-12-28T01:08:01+00:00",
-      "summary": "Why people don't use RSS readers",
-      "score": 111,
-      "comments": 46,
-      "discussion_url": "https://news.ycombinator.com/item?id=51080118",
+      "published_at": "2026-12-28T22:13:22+00:00",
+      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
+      "score": 191,
+      "comments": 39,
+      "discussion_url": "https://news.ycombinator.com/item?id=51095312",
       "extra": {
         "top_comments": [
-          "I'm currently working on the parameters for the app I've wished existed for a long time, and RSS feeds scored by a local MoE model against a detailed description of my interests by category is an integral part of it. I don't need the latest and greatest model for a ranking task like this. The top of the funnel can be very wide as long as the filter is good, and if I'm ranking things on a 0-10 scale, I can dial up the relevance or dial up the inflow as needed.(One of the other key factors for my use is to make everything consumable either in writing, which is my preference, or listening when my eyes need to be elsewhere, so there's an STT < > TTS component in there too, with priority given to the highest ranking articles/podcasts/videos/whatever, along with highlighting for both formats and automatic extraction of highlights to my note-taking system/digital athanor.)",
-          "Reading blogs and news using RSS readers since 2010 or so. Started with Google Reader, then Mippin, Taptu, Pulse, Feedly, Inoreader and currently using Miniflux with NetNewsWire. I use these rules to consume RSS:1. Use filters aggressively to reduce noise.2. Don’t oversubscribe. Stagger fetching busier feeds.3. You don’t have to read everything. Skim titles, read what’s interesting, bookmark something that’s interesting but you need to come back to it later, and mark rest as read.4. Use a ritual to consume RSS (I use it once in morning). It is not a social media that you need to scroll multiple times. You are in control and you’re not gonna miss anything regardless of how frequently you check your feed.",
-          "I love RSS so much that it stunted my ability to use the internet the way everyone else does. For basically 15 years I got all my news from reddit RSS feeds on Google Reader and later inoreader. Now that reddit rss is gone I am having trouble adjusting."
+          "Robert T. Morris (whom the Morris worm is named after) was a cofounder of ViaWeb and Y Combinator with Paul Graham in case anyone did not know.",
+          "The actual source code:https://archive.org/details/morris_worm_source_code_release",
+          "> I started by imagining that someone, somewhere, still had it. The question was who. Who in the world could still have the source code of the worm?> Having read all the original reports and papers back from ‘88, I made a list of more than 30 people who were involved in any way with the analysis of the worm. I wrote to all of them…One name is conspicuously missing: Robert Morris. Did the author reach out to him?The (unfortunately AI‐bloated) article dedicates time to the subject of a potential second author, and mentions that previous decompilations have been concerned about copyright. Who better to resolve those questions than Morris himself?"
         ]
       }
     }
