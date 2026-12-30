@@ -1,112 +1,119 @@
 {
-  "cached_at": "2026-12-29T15:31:20.224236+08:00",
+  "cached_at": "2026-12-30T14:58:08.167694+08:00",
   "articles": [
     {
-      "id": "2612.44163",
-      "title": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget",
-      "url": "https://arxiv.org/abs/2612.44163v1",
+      "id": "2612.47187",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1",
       "source": "arXiv",
-      "published_at": "2026-12-28T03:08:23+00:00",
-      "summary": "In bfloat16 training, FlashAttention processes more tokens per second than PyTorch's Math backend, but Math's gradients can align more closely with a full-precision (FP32) reference. Even when FlashAttention yields lower validation loss than Math in a fixed time, it need not be the best choice for every layer. On Pythia-410M, using Math in just the final three layers beat both uniform backends in the same time. On SmolLM2-360M, the same switch cost nearly as many updates but raised loss relative to FlashAttention. Local gradient errors inside attention were a poor guide to which checkpoints would benefit. Across twelve checkpoints, the five with the highest absolute attention scores before softmax showed the largest loss increases under FlashAttention at equal update counts. Lowering those scores in Pythia-410M's final three layers nearly closed the gap between backends in full-model gradient alignment with FP32. We use gradient alignment to identify the layers on Pythia-410M and to set a peak-score cutoff for reusing that placement on new checkpoints. With the Phi family excluded from calibration, a single forward scan recommended switching Phi-2's final three layers. At matched time, even the worst mixed run on Phi-2 beat the best with either backend alone, both in full-model training and in low-rank adaptation.",
+      "published_at": "2026-12-29T18:59:37+00:00",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Chongyi Wang",
-          "Jiarui Zhu",
-          "Changyu Liu",
-          "Hao Zhou",
-          "Jianshan Yang",
-          "Jian Huang"
+          "Yuxuan Wu",
+          "Gus Xia"
         ],
         "categories": [
-          "cs.CL",
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "2612.47176",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "https://arxiv.org/abs/2612.47176v1",
+      "source": "arXiv",
+      "published_at": "2026-12-29T18:55:38+00:00",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, paired with weight decay shaped by the outer factor. Although the coordinate derivation uses equal exponents on both sides, the inner and outer factors play distinct roles: the inner factor primarily reorients the update, while the outer factor rescales output changes along each input direction. Decoupling the two exponents to use stronger inner than outer preconditioning works markedly better in practice. The same preconditioning rule extends to AdamW (AdamT) with equal exponents. Across Marin and modded-nanoGPT pretraining, MuonT (up to 1.2B parameters) and AdamT (up to 520M) match or improve on their base optimizers, with larger gains at larger batch sizes. At 1.2B, MuonT saves an estimated 13.0% of tokens at a 4M-token batch while adding under 2% to training time, and 22.5% at an 8M-token batch; at 130M, it beats Muon using one-third fewer updates at the same token budget.",
+      "score": 0,
+      "comments": 0,
+      "discussion_url": "",
+      "extra": {
+        "authors": [
+          "Mohamad Amin Mohamadi",
+          "Kaiyue Wen",
+          "Tianhao Wang",
+          "Zhiyuan Li"
+        ],
+        "categories": [
           "cs.LG"
         ]
       }
     },
     {
-      "id": "2612.44162",
-      "title": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandits",
-      "url": "https://arxiv.org/abs/2612.44162v1",
+      "id": "2612.47173",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.47173v1",
       "source": "arXiv",
-      "published_at": "2026-12-28T03:08:11+00:00",
-      "summary": "We resolve the COLT 2017 open problem of Agarwal et al. 2017 on oracle-efficient first-order regret bounds for i.i.d. agnostic contextual bandits with $K \\ge 2$ actions and a finite policy class $Π$. Without knowing the horizon $T$ or the optimal policy's cumulative expected loss $L^*$, our algorithm achieves expected regret $O((\\ln(KT))^{3/2}\\sqrt{K(\\ln|Π| + \\ln T)\\, L^*} + K(\\ln|Π| + \\ln(KT))(\\ln(KT))^2)$ using a sublinear expected number of purely nonnegative weighted calls to an offline cost-sensitive classification oracle $O_{\\mathrm{CSC}}$. First, we prove an unconditional lower bound showing that every proper contextual bandit algorithm, even with unlimited computation, suffers $Ω(\\min\\{|Π|, \\sqrt{T}\\})$ regret when $L^* = 0$, establishing that an improper post-context playing rule downweighting small-probability actions is strictly necessary and ruling out standard inverse-propensity weighting for the expected loss. To overcome this obstruction, we minimize a convex potential defined directly in terms of the unobserved conditional expected losses. Pairing this loss-weighted potential with a smooth improper playing rule cancels unobservable losses in its gradient, yielding a bounded, nonnegative importance-weighted gradient estimator that we optimize via online Frank--Wolfe.",
+      "published_at": "2026-12-29T18:54:34+00:00",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less under them, the endpoint law of the exact flow does not account for it. Leaving the training set at constant coefficients then takes three or more fields, some subtracted. The conjunction of two conditions averages their fields and subtracts the unconditional one. If they favour one example each with log-odds $2B$, and no third example is as near to the midpoint of the two, it ends at this midpoint, a blend, with positive probability exactly when the guidance weight exceeds $1/\\sinh^2B$. Without label noise, two classes that share no example can blend at every nonnegative weight; for guidance at one class this is open. Our standard velocity networks trained in at most two dimensions with label noise do not reproduce the threshold, and whether deployed compositional samplers reach blends is open.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Teodor V. Marinov"
+          "Khoi Tran",
+          "Minh-Khang Tran",
+          "Minh-Hieu Duong"
         ],
         "categories": [
-          "cs.LG"
+          "cs.LG",
+          "math.DS"
         ]
       }
     },
     {
-      "id": "2612.44159",
-      "title": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
-      "url": "https://arxiv.org/abs/2612.44159v1",
+      "id": "2612.47170",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47170v1",
       "source": "arXiv",
-      "published_at": "2026-12-28T03:05:28+00:00",
-      "summary": "Standard automation models compare machine prices with posted wages, yet certified human output also incurs undetected adversarial losses and ongoing verification overhead. We formalize the Malice Floor ($M_{\\min} > 0$), a strictly positive lower bound on effective human unit cost caused by self-interested worker gaming and persistent checking bills. At a fixed positive wage, those non-wage costs add a fraction $τ$ to payroll and advance replacement parity by $\\log_2(1+τ)$ halvings under exponential machine decline. When wages and monitoring designs adjust jointly, the Malice Floor is the infimum across all admissible contracts, below which even unpaid labor costs more than automation. We characterize when this floor remains strictly positive and show that a recurring human-review bill ($M_R = q_R u_R$ for review share $q_R$ and unit review cost $u_R$) stalls replacement once $M_R \\ge M_{\\min}$. Under independent majority voting near random guessing, how accuracy responds to pay determines whether total voting cost vanishes at zero wage. We calibrate this wedge across nine work categories; in our anonymous micro-task benchmark (USD 2/hr at 200 tasks/hr), one-second screening at USD 8/hr exceeds the wage once usable share drops below 22.22%. Because these thresholds price output under specified protocols, realized adoption also depends on task substitutability and rival employers' choices.",
+      "published_at": "2026-12-29T18:53:44+00:00",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Of 36 published evaluator-reality correlations over four or more policies, 25 cannot rule out zero. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory. We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Yixi Liu",
-          "Haoyu Gao"
+          "Dongda Li",
+          "Senem Velipasalar"
         ],
         "categories": [
+          "cs.RO",
           "cs.AI",
-          "cs.CY",
-          "cs.GT"
-        ]
-      }
-    },
-    {
-      "id": "2612.44156",
-      "title": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Evaluation",
-      "url": "https://arxiv.org/abs/2612.44156v1",
-      "source": "arXiv",
-      "published_at": "2026-12-28T03:02:59+00:00",
-      "summary": "Text benchmarks often compare encoders by fitting a classifier to each encoder's output. On a task about proposed bills, 19 of 24 encoders tie at 70.4% accuracy because the classifier always predicts the more frequent answer. We derive a sufficient condition under which the vectors vary too little to overcome the score advantage of a more frequent class. Across 16 datasets the classifier omits the class given two examples in 2,599 of 2,600 fits. The bound explains 1,900 omissions without test labels. After standardizing the vectors and balancing class weights, we correct for uncertainty in class centers by changing only the intercepts. Mean accuracy rises from 46.32% to 50.79%, while mean recall for the classes with the most examples falls by 10.99 percentage points.",
-      "score": 0,
-      "comments": 0,
-      "discussion_url": "",
-      "extra": {
-        "authors": [
-          "Xinyi Shi"
-        ],
-        "categories": [
           "cs.LG"
         ]
       }
     },
     {
-      "id": "2612.44155",
-      "title": "Unifying seismic measurements reveals computational plasticity in a large language model",
-      "url": "https://arxiv.org/abs/2612.44155v1",
+      "id": "2612.47169",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "https://arxiv.org/abs/2612.47169v1",
       "source": "arXiv",
-      "published_at": "2026-12-28T03:02:40+00:00",
-      "summary": "A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features with contextual representations learned by a pretrained large language model. Across seven core measurements on five datasets, SeisAct achieves state-of-the-art performance overall, ranking first or second on 14 of 17 metrics and on 15 with token-guided correction. Its frozen representations further enable generalization beyond the original supervision. Surprisingly, increasing backbone size from 0.6 to 4 billion parameters yields no consistent improvement in measurement accuracy. This finding motivates mechanistic experiments that reveal pronounced computational plasticity, whereby models sustain similar accuracy despite substantial changes in component importance with initialization, network topology and training history. SeisAct responds rapidly to natural-language requests, enabling the integration of learned scientific perception with general-purpose reasoning. Together, these findings suggest a division of labor in scientific machine learning between Science System 1 models that make verifiable measurements directly from observations and Science System 2 models that select and interpret them.",
+      "published_at": "2026-12-29T18:53:31+00:00",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL methods alongside two types of non-pretrained baselines, using one multi-objective hyperparameter search per SSL method and dataset. This comprehensive evaluation enables a detailed analysis of how learned representations transfer across tasks and how SSL models can be selected. We find that neither the SSL loss nor the evaluated label-free metrics enable reliable selection of the best checkpoint along the pretraining trajectory. An encoder selected for one downstream task does not consistently perform best on others. We therefore investigate whether combining representations selected for different tasks can improve their cross-task utility. For some encoder pairs, a single fusion procedure yields higher mean scores than both encoders on all four tasks without exceeding the dimensionality of the larger input embedding.",
       "score": 0,
       "comments": 0,
       "discussion_url": "",
       "extra": {
         "authors": [
-          "Zicheng Gai",
-          "Jiahao Zhao",
-          "Jingyi Wang",
-          "Jiale Tang",
-          "Nan Xu",
-          "Daniel Dajun Zeng"
+          "Egor Surkov",
+          "Andrey Savochkin",
+          "Grigorii Gulii",
+          "Konstantin Sozykin",
+          "Dmitry Osin",
+          "Albert Bogdanov",
+          "Aleksei Shestov",
+          "Artem Sakhno",
+          "Maksim Makarenko",
+          "Andrey Savchenko",
+          "Evgeny Burnaev",
+          "Egor Shvetsov"
         ],
         "categories": [
-          "cs.AI",
           "cs.LG"
         ]
       }

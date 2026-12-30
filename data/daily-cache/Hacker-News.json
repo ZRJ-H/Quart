@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-29T15:31:20.224236+08:00",
+  "cached_at": "2026-12-30T14:58:08.167694+08:00",
   "articles": [
     {
-      "id": "51093837",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
+      "id": "51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News",
-      "published_at": "2026-12-28T20:36:07+00:00",
-      "summary": "Time to DeClaude",
-      "score": 1586,
-      "comments": 351,
-      "discussion_url": "https://news.ycombinator.com/item?id=51093837",
+      "published_at": "2026-12-29T20:01:30+00:00",
+      "summary": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 990,
+      "comments": 405,
+      "discussion_url": "https://news.ycombinator.com/item?id=51109070",
       "extra": {
         "top_comments": [
-          "Reminder that, in the last week, we found Anthropic was pushing a trojan to certain installs of Claude Desktop, and that one of their employees openly said that Claude should be able to kill people under certain circumstances.",
-          "Actions taken by Antrophic are not acceptable. What is more, I see more and more people being aware of what are drawbacks of sharing inputs and prompts with cloud AI providers. I've heard story of person working on trading algorithm and cloud LLM leaking his ideas to other users.I'm working on desktop app for data analysis that is using AI to write and run Python code to provide data answers. I see many people are looking for a solution that is like Claude Code but is using local AI, for example to analyse multiple Excel files. I see users care a lot for privacy, that we introduced this month an Airplane Mode for our desktop app. In Airplane mode there is zero requests to external servers (no account checks or updates). If you are interested the app is called MLJAR Studio https://mljar.com",
-          "This fall from grace is wild to see. Just months ago I was under the impression that Claude was the best, as AI and as a company. I've no idea what they're doing right now. I've read some speculative posts that claim that it's on purpose so they can just focus in-house or with government contracts vs consumer facing. But it still doesnt make much sense."
+          "I'll say this every time: String Operations are Evil [1]. And there are so many unnecessary string operations at play here:1. Blacklist of privileged env var names (glibc missed `OUTPUT_CHARSET`).2. The charset \"name\" actually accepts programmable substitution rules.3. Charset ignores unknown options, which is where the attacker smuggled the bytes.4. Lists packed into strings with NUL separators.5. NUL becoming `+AA` when UTF-7 encoded, changing the length computed by strlen and others.6. gettext throws away the length it found, forcing callers to recalculate by looking for the NUL byte.7. getopt passes the translated text to fprintf in the format string slot, which has another mini language, this time capable of writing to memory.There are probably more that the AI and I missed. Because they all look like readable strings, the real complexity lies hidden and compounds with every workaround.[1] https://boppreh.com/strings",
+          "I've been using Linux and open source for decades now, and it's hard to even grasp how big a change we're in for.We should expect glibc, GCC, LLVM, Linux, Firefox/Chromium, and every other codebase we previously considered impossibly complex to be completely replaced by superior alternatives in the near future.Within ~2 years, we should have a fully compatible Linux alternative so secure, fast, and featureful it'll blow our minds.CPU microcode can be refactored/rewritten, and chips will be optimized. We'll end up with secure virtualization, incredible performance gains, and vastly improved reliability.Computer hardware and software are going to start looking alien.",
+          "AI vulnerability discovery has demonstrated GrapheneOS's criticisms of the desktop Linux stack to be accurate.edited to be: \"the desktop Linux stack\", although they also want to move away from relying on the Linux kernel in the longterm: https://grapheneos.org/faq#roadmap"
         ]
       }
     },
     {
-      "id": "51093851",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "id": "51106419",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T20:36:56+00:00",
-      "summary": "Check if Claude Desktop's hidden device check ran on your computer",
-      "score": 899,
-      "comments": 308,
-      "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+      "published_at": "2026-12-29T16:56:17+00:00",
+      "summary": "Europe's Electricity, Live",
+      "score": 667,
+      "comments": 276,
+      "discussion_url": "https://news.ycombinator.com/item?id=51106419",
       "extra": {
         "top_comments": [
-          "This is most likely illegal since they never mentioned it in their privacy policy.",
-          "Not to defend this in any way but how is this different from any other call-home telemetry?",
-          "Feels like things like this should no longer be \"a script you download\" and rather just show the steps involved, locations affected on the PC, etc. Then you can have Claude make a script for you (or your choice of LLM...)You can read the source n stuff, sure. But like...who has the time for code reviews these days"
+          "Im gonna be honest i read the post title and immediately wanted to shoot my head off from the claudism (\"X, Y\", \"Noun, Adjective\"/\"Noun: Adjective\"). Its crazy how this small writing pattern managed to get to my head.In any case, interesting data. Is this 380kv website the same as 50hertz, since a bunch of countries link to that other website? The visualizations are nice though i wish it would show what \"Imports\" were made out of in the exporting countries.",
+          "Neighbors can thank France. France's nuclear is the least dangerous (historically) energy, the best for our climate and biodiversity, and we're sending GW all around at the moment.If only nuclear wasn't severely hindered by the greens, and renewables by the French right, we would be in a very strong position.",
+          "Pretty interesting how different the mixes are per country.France 65% nuclear, 14% wind, 10% hydro, 0% biomassGermany 65% wind, 8% gas, 7% biomass, 2% hydroItaly 70% gas, 10% hydro, 4% wind, 2% biomassNorway 68% hydro, 20% windTogether they have a nice mix"
         ]
       }
     },
     {
-      "id": "51093501",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "id": "51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
-      "published_at": "2026-12-28T20:16:25+00:00",
-      "summary": "Linux man-pages are no longer maintained due to lack of funding",
-      "score": 748,
-      "comments": 355,
-      "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+      "published_at": "2026-12-29T20:50:58+00:00",
+      "summary": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”",
+      "score": 483,
+      "comments": 348,
+      "discussion_url": "https://news.ycombinator.com/item?id=51109767",
       "extra": {
         "top_comments": [
-          "Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard pivot to put a roof over their head.It is a fairly new thread, and a bunch of folks have already commented, \"AI can do this.\"My point is not pro-AI or anti-AI but a reality. If for-profit companies are laying off documentation engineers, the issue is what happens to open source organizations. Should they embrace AI similarly when there is a clear \"cost to benefit\" advantage here?Even if we say AI can do this, someone should read what AI has written. Now who is that someone? And why should document review be their full-time job? Then if they are exclusively dedicated to full-time AI generated content review, what guarantees do they have that they are not going to use AI to automate their own job? What is the \"human touch\" value here?",
-          "The Linux man-pages project was maintained by Michael Kerrisk from 2004-2021. I had the luck to sent him some procfs patches years ago. Respectfully and expertly, he ripped no nroff up to shreds and then later shipped nicer versions of (for the oom_adj and oom_score bits along with a few others).It was a shame to see him hand it over and even more so to see his successor do so. What a huge loss.To give you an idea of his monstrous contributions:https://man7.org/mtk/man-pages.html",
-          "This is a catastrophe. I work with models 12 hours a day, and while I let them write a lot, I never let them write what is meant to be read by people or considered declarative of the design. I have a specific directory named `concepts/` where I define terms (DDD's ubiquitous language) on their own and how they interact with each other. I never let agents write this. I have agents read it multiple times during a session, and then I go in and iterate on it. Every time I've asked an agent to suggest changes, it's failed. Eventually, maybe, but the value of these files is so high, and agents fail so often, that it just isn't worth it right now.As others have said, agents aren't really capable of defining the intended usage of a thing. They tend to document everything about it, and then every change to it is a breaking change from the perspective of the user. This is usually okay when you're building something that'd otherwise be calver'd (UI applications, etc.), but it always ends poorly when something is depended on by other software. I suspect some believe agents will just handle that friction, and they may very well be able to, letting all software dependencies just be calver'd from now on. But, well, I don't want to live in that world.I guess this is all to say, I'm very sad about this, because I see technical writing as the most important skill to have right now. Agents can't take bad prompting and make something good, so excellent technical writing is the highest return on investment there is for agents to make something good."
+          "The Feynman Lectures on Computation https://amzn.to/2UikFFFThe best Feynman book you never heard of. Just over 300 pages, it starts with defining logical functions and ends building a computer using billiard balls. In the mean time it covers information theory, quantum computing,",
+          "“A Million Random Digits” ;-)https://www.rand.org/pubs/monograph_reports/MR1418.html",
+          "\"Symbolic Logic\" (1896) by Charles Dodgson - though people generally know him better as Lewis Carroll.Symbolic Logic is a textbook he wrote, in a manner so accessible that anybody could learn what it has to teach, yet so insightfully thorough that even seasoned math majors will enjoy the problems in it.It basically lays out the foundations of object oriented programming, while teaching proper english grammar as a framework to challenge readers with thoughtfully difficult but always fair logic problems ordered with absolute purpose.By the guy who wrote Alice in wonderland.In 1896.https://books.google.ca/books?id=gSbmEAAAQBAJ&printsec=front...this is 3 of his books in a compilation but to be clear I am only referring to the first as you wanted short reads with mad gainz but the other two are fantastic, obviously, as well.Pt. 1 is a masterwork, though."
         ]
       }
     },
     {
-      "id": "51090466",
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "id": "51110905",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T17:00:54+00:00",
-      "summary": "Major breach of Ansible's official registry",
-      "score": 536,
-      "comments": 138,
-      "discussion_url": "https://news.ycombinator.com/item?id=51090466",
+      "published_at": "2026-12-29T22:09:08+00:00",
+      "summary": "Why is everyone making the same game?",
+      "score": 469,
+      "comments": 332,
+      "discussion_url": "https://news.ycombinator.com/item?id=51110905",
       "extra": {
         "top_comments": [
-          "I can't help but think that AI allows us to operated in a new dimension that allows us to easily circumvent protections created before we had access to that dimension.This must be what it felt like when the airplane was invented. From the dawn of time security and military strategy was mostly focused on controlling a 2D permitter. Once the airplane was invented permitters became 3 dimensional and it became simple to obliterate an opponent stuck in 2D space.I suspect we'll be seeing many more posts like this for the next few years.",
-          "Before the explosion of gen AI, due to low memory & storage prices combined with availability of cheap nas and mini PCs, everyone was advocating for self hosting with open-source alternatives. I too joined that bandwagon.I used to be confident about keeping secure a few services that I wanted to share with others so I never kept them behind a VPN(never got to sharing part), but may be its time to do that over this new year's weekend and keep the exposed surface to bare minimum VPN.",
-          "> Organizations that downloaded collections from Ansible Galaxy since December 7, when the attack took place, directly or through a mirror or cache, should verify the integrity […]My former comment on how to check which collections and roles were installed when + sources on your system is dead (don't know why, maybe because of the code snippets?).Therefore: Cross post, same content (What is installed, versions and paths, source, date) in the Ansible forum: https://forum.ansible.com/t/galaxy-ansible-com-currently-dow...Edit: Typos, Link desc"
+          "I was in a RPG Maker developer community when I was a teenager over 20 years ago and most every game there was also kind of the same Final Fantasy ripoff, and 90% of them were limited to the creator posting a few demo screenshots and then never updating ever again.Then maybe 9% had a buggy, limited demo. And maybe 1% of them actually went through and released a mostly full-featured, actually interesting game.So those proportions haven't changed much. I think it's inherent to the act of creation, regardless of the tools used. Coming up with a cool proof of concept that excites you is very easy; seeing it through to something worthwhile is extremely hard and time-consuming.",
+          "Do you remember the Flash-based browser games? I do. It was an era when people made cool games and shared them with others for free. There were platform sites exactly like the ones in the article. Flash even had GPU-accelerated 3D rendering in the browser as early as 2011. Flash was actually a design tool, so most game makers were hobbyists that didn’t know how to code. Then Steve Jobs killed Flash, and we entered a new era. It was the age of app stores and distribution platforms. We haven't seen many free in-browser games made by the amateurs since then. Until this month.I find all of this extremely exciting. These games are actually fun to play, or at least to try out. They load in seconds. They're free. Both the maker and the players are happy. I don't see any problem here.I guess the real problem is that all of this is insane. This is alien technology, and people who make games professionally don't know how to respond. They have every right to hate this. Last month it was the mathematicians who were very angry (They wanted to see Levent Alpoge in prison). This month it's game designers and developers' turn. Who knows what will happen next in 2027.",
+          "We have the games now we need the players... I think most people are not really willing to engage with this type of content. People assume now that they can create something that was previously hard that it will be valuable / priced at the previous value. But no its just that the goalpost for a good game will move further...I think eventually some platforms where everyone can create their own games will emerge - something like 2nd life or roblox. Eg I want to make my own 3d games that have largely the same properties as most of the other 3d games - same physics etc. If i can have the specific assets generated eg for Fallout in Soviet czechoslovakia I would like people to join using their existing client that handles the graphics etc.."
         ]
       }
     },
     {
-      "id": "51093131",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "id": "51106581",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "source": "Hacker News",
-      "published_at": "2026-12-28T19:51:59+00:00",
-      "summary": "The Mind of a DeepSeek Engineer",
-      "score": 497,
-      "comments": 254,
-      "discussion_url": "https://news.ycombinator.com/item?id=51093131",
+      "published_at": "2026-12-29T17:06:32+00:00",
+      "summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "score": 270,
+      "comments": 33,
+      "discussion_url": "https://news.ycombinator.com/item?id=51106581",
       "extra": {
         "top_comments": [
-          "We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away.That way we can rely less on big data centers which literary are disrupting small/medium communities.",
-          "What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians.Also, the language is so metaphorical and visual, not sure if that's his style or a reflection on how chinese is typically spoken.",
-          "In comparison to what some of the Anthropic engineers are saying on Twitter, this essay is a breath of fresh air. For example, contrast this with the Anthropic engineer saying Claude should be allowed to kill in some cases."
+          "I like that he asked for 2 years, got 2 years, and delivered in 2 years.In some of the orgs I've worked in, you'd ask for a year, get 6 months, and the project would indeed take 2 years.",
+          "There is a great video from Veritasium about all the history behind QR codes, including the interview with that engineer: https://www.youtube.com/watch?v=w5ebcowAJD8",
+          "> Together with colleagues, Hara gathered large quantities of printed materials and examined them one by one, checking the ratios. After three months of examining about 6,000 pages, they identified a black-white-black-white-black width ratio rarely found in print: 1:1:3:1:1.Hmm; I don't understand what this ratio represents."
         ]
       }
     },
     {
-      "id": "51097445",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "id": "51106023",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "source": "Hacker News",
-      "published_at": "2026-12-29T01:18:53+00:00",
-      "summary": "Removing a fraud prevention test from Claude",
-      "score": 419,
-      "comments": 286,
-      "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+      "published_at": "2026-12-29T16:30:26+00:00",
+      "summary": "Small, quirky, needy: building language models from scratch [video]",
+      "score": 258,
+      "comments": 33,
+      "discussion_url": "https://news.ycombinator.com/item?id=51106023",
       "extra": {
         "top_comments": [
-          "> Was my account included?> > The test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.What kind of an answer is this? How come they themselves ask the question and then not answer?",
-          "Wild... That they did this, and they can do this anytime they want and surely they will in the future.What can ordinary users do about it?------------------------------------------------------------What we collected as part of this testThe details varied by device, but included:Device identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The one exception is a public key that our app created, which we hashed before storing it.Hardware: Processor, memory, graphics card, and disk model.System and security settings: Operating system version, disk encryption status, and antivirus status.Network settings: Connection type, including whether a VPN or proxy was in use.Region settings: Time zone, language, and country.Device setup: Whether the computer was accessed remotely or managed by an employer or school.Specific tools: Whether certain tools were present, such as ones used to disguise a device.------------------------------------------------------------",
-          "> The details varied by device, but included: ...So they're not necessarily telling us the full scope of what they collected. They're telling us some things that it \"included\". Is it all of it? Who knows? Not a great look in a post trying to create transparency."
+          "tl;dw This is a 38 minute video of Aurelie Herbelot's [0] 2026 talk during the fortieth Chaos Communication Conference. She and her team have created a flask app [1] to train a 10 M parameter llm by conducting a conversation. They used this or prior tools to train a chatbot they call Botchen [2] on 3e5 words to guide its character to be interested in small animals and environmentalism. They have done so somewhat as an art project to democratize LLM capabilities and highlight deficiencies with the state of the art models.[0] https://aurelieherbelot.net/[1] https://code.retronlp.org/minimalparts/littlebot[2] https://www.botchen.org/This sounds a little bit like it could enable gwern's Guardian Angels [3], albeit with fewer parameters and no agentic capability. Namely, a person could train it on their own writing to have a LLM similar to themselves for, say, replying to emails. I can't quibble about the model size, as that is an overt trade off to enable many more people to run one on typical hardware, rather than gaming PCs or gpu servers. On the more fantastic side, it could enable something like Winston Rowntree's just A minute comic [4] of imitating a (desceased) loved one in a limited capacity.[3] https://gwern.net/guardian-angel[4] https://www.viruscomix.com/page599.html I bet you could think of a black mirror / outer limits episode about the same idea, but Winston Rowntree needs the publicitity much more, and I bet you would come away feeling better, not least because his work is closer to what Herbelot's team advocates for in terms of human communication",
+          "This post was flagged by our guardrail system.",
+          "In one of the slides they discussed some aspects of language that models were not expressing (or not expressing well) and i wish they had dove into that aspect. Here's the slide:> Omits: anything that is not expressed in the surface form of language, E.g. negation, quantification, genericity, possible worlds, intension, modality, abduction, etc.... Also: idolectsI'd be curious how well-defined these omissions are and what causing them to be omitted."
         ]
       }
     },
     {
-      "id": "51092981",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "id": "51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T19:39:32+00:00",
-      "summary": "What will enter the public domain in 2027?",
-      "score": 416,
-      "comments": 121,
-      "discussion_url": "https://news.ycombinator.com/item?id=51092981",
+      "published_at": "2026-12-29T23:33:38+00:00",
+      "summary": "Happy 17th Birthday to Krebsonsecurity.com",
+      "score": 236,
+      "comments": 22,
+      "discussion_url": "https://news.ycombinator.com/item?id=51111927",
       "extra": {
         "top_comments": [
-          "Futura!https://en.wikipedia.org/wiki/Futura_(typeface)#Intellectual...",
-          "I’m interested in The 26 Martyrs of Japan, a Japanese silent film released in 1931 based on the crucifixion in Nagasaki of twenty Japanese Christians and six foreign missionaries by Toyotomi Hideyoshi’s government in 1597.There’s a blurry copy on YouTube: https://www.youtube.com/watch?v=qxHuUHA1rHgWhen a film copyright expires in the USA, I always hope for a high‐quality digitization with English subtitles to make its way to its Wikipedia page.",
-          "Every year I look at the list and think it’s absolute insanity. So many better schemes, but my favorite involve just making people pay to extend after some modest time (eg 20-30 years by an exponential amount). So maybe you can extend indefinitely but each 5 years the cost to extend grows 10x. Eg 20 years free, $1k to extend to 25, $10k to 30, $100k to 35, $1M to 40, and so on. I don’t really object to a handful of works staying under copyright for this long if they are paying a huge amount to do so."
+          "Krebs is an old school journalist - the sort we need.He worries about the basics that should always direct journalism, such as honesty, decency and accuracy and he has a very well informed handle on IT and related issues.",
+          "I enjoyed reading Krebs’ book Spam Nation years ago. Thought it was ironic that overseas pharmaceutical sites selling RX drugs into the US had great customer service, as to reduce chargebacks so they could continue to operate.",
+          "Happy 17th, always loved reading Mr Krebs. :)"
         ]
       }
     },
     {
-      "id": "51095312",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "id": "51109304",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "source": "Hacker News",
-      "published_at": "2026-12-28T22:13:22+00:00",
-      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
-      "score": 191,
-      "comments": 39,
-      "discussion_url": "https://news.ycombinator.com/item?id=51095312",
+      "published_at": "2026-12-29T20:17:47+00:00",
+      "summary": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "score": 216,
+      "comments": 35,
+      "discussion_url": "https://news.ycombinator.com/item?id=51109304",
       "extra": {
         "top_comments": [
-          "Robert T. Morris (whom the Morris worm is named after) was a cofounder of ViaWeb and Y Combinator with Paul Graham in case anyone did not know.",
-          "The actual source code:https://archive.org/details/morris_worm_source_code_release",
-          "> I started by imagining that someone, somewhere, still had it. The question was who. Who in the world could still have the source code of the worm?> Having read all the original reports and papers back from ‘88, I made a list of more than 30 people who were involved in any way with the analysis of the worm. I wrote to all of them…One name is conspicuously missing: Robert Morris. Did the author reach out to him?The (unfortunately AI‐bloated) article dedicates time to the subject of a potential second author, and mentions that previous decompilations have been concerned about copyright. Who better to resolve those questions than Morris himself?"
+          "OpenBSD removed the ability to use IPv4 from IPv6 sockets. I don't remember if there were any specific vulnerabilities at the time. It's typical of OpenBSD to preemptively remove features like that when they conclude they're misguided crutches that promote poor patterns (or steer people away from better patterns) and otherwise make for unnecessary complexity in the kernel or component implementing the feature.",
+          "I have a feeling that projects which exceed a certain threshold in terms of lines of code, are never going to be secure.Beyond a certain line count, it becomes impossible to patch a bug without creating new ones.I've encountered situations like this before where you patch something and the patch itself leaves a gap, and the second patch required to fix that gap is bigger than the original patch itself and leaves behind a smaller gap... And then the patch of the patch of the patch is bigger yet... You can never close all the gaps; they just get smaller and harder to exploit but they remain.In this case, the solution is to find a way to avoid the first problem entirely at the root. Sometimes that involves telling the user \"No, this cannot be done!\"Providing flexibility to he user/client is extremely expensive. Much more so than it appears at first glance.",
+          "Beware the iptables command is mangled in the mailing list archive (because part of it looked like an e-mail address). The correct command is: sudo iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 \"0>>22&0x3C@20=0x7f000006\" -j DROP"
         ]
       }
     }
