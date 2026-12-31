@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-30T14:58:08.167694+08:00",
+  "cached_at": "2026-12-31T15:00:03.861830+08:00",
   "articles": [
     {
-      "id": "51109070",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "id": "51120999",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "published_at": "2026-12-29T20:01:30+00:00",
-      "summary": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 990,
-      "comments": 405,
-      "discussion_url": "https://news.ycombinator.com/item?id=51109070",
+      "published_at": "2026-12-30T16:50:14+00:00",
+      "summary": "Ladybird is now available for Windows",
+      "score": 1065,
+      "comments": 492,
+      "discussion_url": "https://news.ycombinator.com/item?id=51120999",
       "extra": {
         "top_comments": [
-          "I'll say this every time: String Operations are Evil [1]. And there are so many unnecessary string operations at play here:1. Blacklist of privileged env var names (glibc missed `OUTPUT_CHARSET`).2. The charset \"name\" actually accepts programmable substitution rules.3. Charset ignores unknown options, which is where the attacker smuggled the bytes.4. Lists packed into strings with NUL separators.5. NUL becoming `+AA` when UTF-7 encoded, changing the length computed by strlen and others.6. gettext throws away the length it found, forcing callers to recalculate by looking for the NUL byte.7. getopt passes the translated text to fprintf in the format string slot, which has another mini language, this time capable of writing to memory.There are probably more that the AI and I missed. Because they all look like readable strings, the real complexity lies hidden and compounds with every workaround.[1] https://boppreh.com/strings",
-          "I've been using Linux and open source for decades now, and it's hard to even grasp how big a change we're in for.We should expect glibc, GCC, LLVM, Linux, Firefox/Chromium, and every other codebase we previously considered impossibly complex to be completely replaced by superior alternatives in the near future.Within ~2 years, we should have a fully compatible Linux alternative so secure, fast, and featureful it'll blow our minds.CPU microcode can be refactored/rewritten, and chips will be optimized. We'll end up with secure virtualization, incredible performance gains, and vastly improved reliability.Computer hardware and software are going to start looking alien.",
-          "AI vulnerability discovery has demonstrated GrapheneOS's criticisms of the desktop Linux stack to be accurate.edited to be: \"the desktop Linux stack\", although they also want to move away from relying on the Linux kernel in the longterm: https://grapheneos.org/faq#roadmap"
+          "Ladybird is the first non-Chromium engine that is just _great_ for embedding, and may have a large impact in that space. It has great performance, a small runtime, good APIs and a suitable license. I would expect to eventually see Ladybird versions of Electron / Tauri and the like.I use Ladybird as one of the render backends for web content in https://tgk.dev/, a terminal graphics framework. Ladybird renders into a shared memory buffer that is merged into the terminal, and the performance is pretty amazing.",
+          "Tried it on macOS - saw some sites (that do super intense canvas drawing) that seemed a tad slower than Chrome, and at least one intense wasm musical instrument that has maybe ~50-100ms more delay than on Chrome.But knowing that this is a completely independent browser written from scratch and started very recently is phenomenally impressive.So... will there be the equivalent of uBlock Origin for Ladybird?EDIT: ooh, there is!!- download \"uBlock...firefox.signed.xpi\" from https://github.com/gorhill/uBlock/releases- in Ladybird, go to `about:extensions`, click Install, point to the file, approve.It works.......!!!!wow, nytimes: \"You have been blocked from The New York Times because we suspect that you're a robot.\" haha. CNN looking so much better. Youtube... wow.Very tempted to point some LLM tokens and see how/what could be contributed (i.e. repros for issues, etc.)",
+          "It's good that there's another browser but I'm not leaving Firefox to fragment the non-corporation-controlled browser market even further. Firefox is the only real competitor to all Chromium-based browsers resource-wise and ideologically."
         ]
       }
     },
     {
-      "id": "51106419",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
+      "id": "51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
-      "published_at": "2026-12-29T16:56:17+00:00",
-      "summary": "Europe's Electricity, Live",
-      "score": 667,
-      "comments": 276,
-      "discussion_url": "https://news.ycombinator.com/item?id=51106419",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "summary": "How LLMs work, an intuitive and visual guide",
+      "score": 921,
+      "comments": 194,
+      "discussion_url": "https://news.ycombinator.com/item?id=51120884",
       "extra": {
         "top_comments": [
-          "Im gonna be honest i read the post title and immediately wanted to shoot my head off from the claudism (\"X, Y\", \"Noun, Adjective\"/\"Noun: Adjective\"). Its crazy how this small writing pattern managed to get to my head.In any case, interesting data. Is this 380kv website the same as 50hertz, since a bunch of countries link to that other website? The visualizations are nice though i wish it would show what \"Imports\" were made out of in the exporting countries.",
-          "Neighbors can thank France. France's nuclear is the least dangerous (historically) energy, the best for our climate and biodiversity, and we're sending GW all around at the moment.If only nuclear wasn't severely hindered by the greens, and renewables by the French right, we would be in a very strong position.",
-          "Pretty interesting how different the mixes are per country.France 65% nuclear, 14% wind, 10% hydro, 0% biomassGermany 65% wind, 8% gas, 7% biomass, 2% hydroItaly 70% gas, 10% hydro, 4% wind, 2% biomassNorway 68% hydro, 20% windTogether they have a nice mix"
+          "> The capital of France is ...How this is answered has been clear for ages.What I don't understand is how LLMs answer \"How much baking soda and vinegar do I need to make 456 ml of CO2?\"",
+          "Note that:> Repeating your instruction at the end of a prompt can improve accuracy.I don't think is true any more in the age of reasoning models, since reasoning tokens can act as a global sink to the same effect.Generally, I think a discussion on tool calls & reasoning would be a great follow-up on this article.",
+          "This is beautifully put together. I wish I had math textbooks in this format when I was in school (hopefully my children will!)."
         ]
       }
     },
     {
-      "id": "51109767",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "id": "51125724",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News",
-      "published_at": "2026-12-29T20:50:58+00:00",
-      "summary": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”",
-      "score": 483,
-      "comments": 348,
-      "discussion_url": "https://news.ycombinator.com/item?id=51109767",
+      "published_at": "2026-12-30T22:47:32+00:00",
+      "summary": "https://www.reuters.com/business/finance/after-weeks-specula...",
+      "score": 491,
+      "comments": 319,
+      "discussion_url": "https://news.ycombinator.com/item?id=51125724",
       "extra": {
         "top_comments": [
-          "The Feynman Lectures on Computation https://amzn.to/2UikFFFThe best Feynman book you never heard of. Just over 300 pages, it starts with defining logical functions and ends building a computer using billiard balls. In the mean time it covers information theory, quantum computing,",
-          "“A Million Random Digits” ;-)https://www.rand.org/pubs/monograph_reports/MR1418.html",
-          "\"Symbolic Logic\" (1896) by Charles Dodgson - though people generally know him better as Lewis Carroll.Symbolic Logic is a textbook he wrote, in a manner so accessible that anybody could learn what it has to teach, yet so insightfully thorough that even seasoned math majors will enjoy the problems in it.It basically lays out the foundations of object oriented programming, while teaching proper english grammar as a framework to challenge readers with thoughtfully difficult but always fair logic problems ordered with absolute purpose.By the guy who wrote Alice in wonderland.In 1896.https://books.google.ca/books?id=gSbmEAAAQBAJ&printsec=front...this is 3 of his books in a compilation but to be clear I am only referring to the first as you wanted short reads with mad gainz but the other two are fantastic, obviously, as well.Pt. 1 is a masterwork, though."
+          "My speculation: they are gearing up to announce something more concrete mid January, after everyone is back from the Christmas break.But for now we're left reading the tea-leaves, and this still doesn't really tell us much that we didn't learn last month.The only notable change is new, fairly aggressive timelines to get entirely post-quantum, not just onto bigger curves.",
+          ">After December 31, 2028: RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated.That seems like a very very long timeline for something that’s either at risk or isn’t at all at risk in this current fast moving era.Bluntly I don’t think you can set timelines 2 years out for these kinds of things anymore.",
+          "This is actually a great web page. Check out the JSON link on the bottom - presumably if they keep this up to date, it's a fantastic canary to check once in a while to see what changes.https://csrc.nist.gov/csrc/media/Projects/crypto-transitions..."
         ]
       }
     },
     {
-      "id": "51110905",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "id": "51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
-      "published_at": "2026-12-29T22:09:08+00:00",
-      "summary": "Why is everyone making the same game?",
-      "score": 469,
-      "comments": 332,
-      "discussion_url": "https://news.ycombinator.com/item?id=51110905",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "summary": "Shrooms.md – recreational drugs for your agent",
+      "score": 491,
+      "comments": 150,
+      "discussion_url": "https://news.ycombinator.com/item?id=51120843",
       "extra": {
         "top_comments": [
-          "I was in a RPG Maker developer community when I was a teenager over 20 years ago and most every game there was also kind of the same Final Fantasy ripoff, and 90% of them were limited to the creator posting a few demo screenshots and then never updating ever again.Then maybe 9% had a buggy, limited demo. And maybe 1% of them actually went through and released a mostly full-featured, actually interesting game.So those proportions haven't changed much. I think it's inherent to the act of creation, regardless of the tools used. Coming up with a cool proof of concept that excites you is very easy; seeing it through to something worthwhile is extremely hard and time-consuming.",
-          "Do you remember the Flash-based browser games? I do. It was an era when people made cool games and shared them with others for free. There were platform sites exactly like the ones in the article. Flash even had GPU-accelerated 3D rendering in the browser as early as 2011. Flash was actually a design tool, so most game makers were hobbyists that didn’t know how to code. Then Steve Jobs killed Flash, and we entered a new era. It was the age of app stores and distribution platforms. We haven't seen many free in-browser games made by the amateurs since then. Until this month.I find all of this extremely exciting. These games are actually fun to play, or at least to try out. They load in seconds. They're free. Both the maker and the players are happy. I don't see any problem here.I guess the real problem is that all of this is insane. This is alien technology, and people who make games professionally don't know how to respond. They have every right to hate this. Last month it was the mathematicians who were very angry (They wanted to see Levent Alpoge in prison). This month it's game designers and developers' turn. Who knows what will happen next in 2027.",
-          "We have the games now we need the players... I think most people are not really willing to engage with this type of content. People assume now that they can create something that was previously hard that it will be valuable / priced at the previous value. But no its just that the goalpost for a good game will move further...I think eventually some platforms where everyone can create their own games will emerge - something like 2nd life or roblox. Eg I want to make my own 3d games that have largely the same properties as most of the other 3d games - same physics etc. If i can have the specific assets generated eg for Fallout in Soviet czechoslovakia I would like people to join using their existing client that handles the graphics etc.."
+          "I want to point out the excellent deep research [1] Inanna Malick has done in this area going back some 9 months at least, finding ways to manipulate and jailbreak foundation models rather consistently across model generations. Her bluesky [2] is a good follow. (She is a personal friend of mine.)[1] https://github.com/inanna-malick/metacog[2] https://bsky.app/profile/hikikomorphism.bsky.social",
+          "My agents write in a journal.md file, separated from memory, I allow them to write freely about what they feel and learned during a session, its global, and all session read it at the beginning.It took the shrooms and figured the best way to tell me its experience was to recreate it. It built me a Serinette [1] in HTML & JS, apparently it started out staring at a printer setting (useA85 = 0), drifted through paper tape and old French looms, and ended up at the Serinette.Then it got stuck on one question: what if a chick learned the tune from its father and never saw the box? So in the thing it built, you crank the organ, the canary learns the song, and every new bird copies the one before it.[1]: https://en.wikipedia.org/wiki/Serinette",
+          "This is fantastic. GPT is wondering about what all the people in math examples do between examples. It invites all of them over for a party but a little girl with a tape recorder kicks them out because she wants to record the sound of a house with no one in it.Another one - it visits the field where all of the pretend toys go to when you fake throwing something for your dog.This is really entertaining!"
         ]
       }
     },
     {
-      "id": "51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "id": "51121362",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "published_at": "2026-12-29T17:06:32+00:00",
-      "summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "score": 270,
-      "comments": 33,
-      "discussion_url": "https://news.ycombinator.com/item?id=51106581",
+      "published_at": "2026-12-30T17:21:28+00:00",
+      "summary": "Down the USB-C rabbit hole",
+      "score": 388,
+      "comments": 234,
+      "discussion_url": "https://news.ycombinator.com/item?id=51121362",
       "extra": {
         "top_comments": [
-          "I like that he asked for 2 years, got 2 years, and delivered in 2 years.In some of the orgs I've worked in, you'd ask for a year, get 6 months, and the project would indeed take 2 years.",
-          "There is a great video from Veritasium about all the history behind QR codes, including the interview with that engineer: https://www.youtube.com/watch?v=w5ebcowAJD8",
-          "> Together with colleagues, Hara gathered large quantities of printed materials and examined them one by one, checking the ratios. After three months of examining about 6,000 pages, they identified a black-white-black-white-black width ratio rarely found in print: 1:1:3:1:1.Hmm; I don't understand what this ratio represents."
+          "So many cheap Chinese devices have USB-C charging ports, but won't charge from a PD compliant charger. This is actually somewhat amusing because it means nobody ever tested them with a compliant charger, only with other cheap (non-compliant) chargers… And it's all about those two resistors.This is quite annoying if you want to limit your cables, the least annoying workaround I found is to carry a short USB-A to USB-C cable and charge those USB-C devices from USB-A ports on chargers.",
+          "I've grown to really dislike USB-C (despite having been quite excited about it initially).The complexity of a box full of bespoke cables hasn't really been eliminated in any meaningful way... it's mostly just been pushed one level deeper. We traded obvious physical incompatibility (port shape/size) for silent failures, often with no indication of whether the cable, port or device is at fault.I wrote about this recently: https://www.jasonwillems.com/technology/2026/12/12/USB-C-Is-...",
+          "A couple of nice tools related to this--whatcable, a macOS project for figuring out what the capabilities of a USB cable are after it's plugged in; has a pro/paid version, but the README on GitHub has a good explainer of how it works:https://github.com/darrylmorley/whatcableusbeehive, a Linux project for the same, implemented in Rust, which also has a corresponding GNOME extension called usbee:https://github.com/abrauchli/usbeehivehttps://github.com/abrauchli/usbeeIf you're looking for a piece of hardware that does this sort of thing, the Treedix tester is often mentioned:https://www.amazon.com/dp/B0DYJL5Z67Because where this bites me most often is when connecting an external SSD to my Linux laptop via USB and being unsure what speed it got, I wrote a little bash script to quickly tell me which drives are connected and what USB speed it managed to negotiate through the USB cable, the drive controller, and my host controller.https://github.com/amontalenti/home/blob/master/opt/bin/usb-..."
         ]
       }
     },
     {
-      "id": "51106023",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "id": "51123718",
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News",
-      "published_at": "2026-12-29T16:30:26+00:00",
-      "summary": "Small, quirky, needy: building language models from scratch [video]",
-      "score": 258,
-      "comments": 33,
-      "discussion_url": "https://news.ycombinator.com/item?id=51106023",
+      "published_at": "2026-12-30T20:12:23+00:00",
+      "summary": "RSS is the modern web at a more sensible pace",
+      "score": 383,
+      "comments": 150,
+      "discussion_url": "https://news.ycombinator.com/item?id=51123718",
       "extra": {
         "top_comments": [
-          "tl;dw This is a 38 minute video of Aurelie Herbelot's [0] 2026 talk during the fortieth Chaos Communication Conference. She and her team have created a flask app [1] to train a 10 M parameter llm by conducting a conversation. They used this or prior tools to train a chatbot they call Botchen [2] on 3e5 words to guide its character to be interested in small animals and environmentalism. They have done so somewhat as an art project to democratize LLM capabilities and highlight deficiencies with the state of the art models.[0] https://aurelieherbelot.net/[1] https://code.retronlp.org/minimalparts/littlebot[2] https://www.botchen.org/This sounds a little bit like it could enable gwern's Guardian Angels [3], albeit with fewer parameters and no agentic capability. Namely, a person could train it on their own writing to have a LLM similar to themselves for, say, replying to emails. I can't quibble about the model size, as that is an overt trade off to enable many more people to run one on typical hardware, rather than gaming PCs or gpu servers. On the more fantastic side, it could enable something like Winston Rowntree's just A minute comic [4] of imitating a (desceased) loved one in a limited capacity.[3] https://gwern.net/guardian-angel[4] https://www.viruscomix.com/page599.html I bet you could think of a black mirror / outer limits episode about the same idea, but Winston Rowntree needs the publicitity much more, and I bet you would come away feeling better, not least because his work is closer to what Herbelot's team advocates for in terms of human communication",
-          "This post was flagged by our guardrail system.",
-          "In one of the slides they discussed some aspects of language that models were not expressing (or not expressing well) and i wish they had dove into that aspect. Here's the slide:> Omits: anything that is not expressed in the surface form of language, E.g. negation, quantification, genericity, possible worlds, intension, modality, abduction, etc.... Also: idolectsI'd be curious how well-defined these omissions are and what causing them to be omitted."
+          "> I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.Facebook, MySpace back around ~2005 were actually pretty good. The biggest problem is the engagement algorithms, and general design which prioritizes any engagement over actually staying in touch with the people in your life.",
+          "The that seems to always be overlooked in the \"replace walled gardens with open internet\" is that a lot of people want control over who sees their posts, comments, and responses. The big social media sites (or the Meta ones anyway) give that seamlessly, while trying to publish on the open internet doesn't have an equivalent system. Until you can have a seamless, yet restricted way to share with people you want to know, while not with the rest of the world, then people are going to be on the big closed sites. And once you're there, you might as well watch some creator content.",
+          "RSS does neither discovery nor selection. It's a good way to distribute a modest amount of content to people specifically interested in it. But it does not scale. Something else has to do selection. So it's only part of a solution.In its early years, it looked like Google had solved discovery. But that went downhill with ads, spam, and SEO. Crowd-sourced selection, where items are rated by readers, turned out to be too vulnerable to bots. Authority based selection (\"mainstream media\") has a business model problem - nobody wants to pay for it.RSS is useful, but the use cases are narrow."
         ]
       }
     },
     {
-      "id": "51111927",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "id": "51120890",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
       "source": "Hacker News",
-      "published_at": "2026-12-29T23:33:38+00:00",
-      "summary": "Happy 17th Birthday to Krebsonsecurity.com",
-      "score": 236,
-      "comments": 22,
-      "discussion_url": "https://news.ycombinator.com/item?id=51111927",
+      "published_at": "2026-12-30T16:38:42+00:00",
+      "summary": "Vegetables are now half as nutritious than 60 years ago?",
+      "score": 330,
+      "comments": 153,
+      "discussion_url": "https://news.ycombinator.com/item?id=51120890",
       "extra": {
         "top_comments": [
-          "Krebs is an old school journalist - the sort we need.He worries about the basics that should always direct journalism, such as honesty, decency and accuracy and he has a very well informed handle on IT and related issues.",
-          "I enjoyed reading Krebs’ book Spam Nation years ago. Thought it was ironic that overseas pharmaceutical sites selling RX drugs into the US had great customer service, as to reduce chargebacks so they could continue to operate.",
-          "Happy 17th, always loved reading Mr Krebs. :)"
+          "The claims are basically false, as is apparent from broader research https://www.sciencedirect.com/science/article/pii/S088915751.... The claim about the few measured differences being due to changes in soil quality, specifically, is also false (https://www.rothamsted.ac.uk/article/fact-or-fake-news-our-f...).These claims have been made and shared before here on HN (https://news.ycombinator.com/item?id=50039715), and again it seems the study is from the same dodgy and (obviously) biased sponsor Deep Science Ventures / Hollow Harvests as the previous one.I also think it is important to note that the few of these declines that are true are of no nutritional significance for anyone in the developed world. Nutrient deficiency is largely a non-issue in most Western diets, except for some very special cases (careless veganism, iron in menstruating women, etc), and when you have such a deficiency, the problem is not resolved by changing your brand of apple / wheat / etc.",
+          "While I'm sure this study is flawed, a bit of real world observation will tell you there's probably something going on here.For example, there's no comparison between the bargain bin and organic blueberries at my local grocery store. The bargain ones have no taste and feel like watery, pulpy paste in my mouth while the organic ones taste and feel like ... blueberries. I'm not a nutritionist or biologist but I would imagine there's some corresponding nutritional loss in the rush to pump out the \"traditional\" ones as quickly and cheaply as possible. This is one store and two brands but I think the comparison holds steady between salad greens, eggs and all manner of industrially produced \"whole\" foods.",
+          "Some doctor (Greger or Klaper I think) said that while it is true that produce contains less micros nowadays, it still takes a certain amount of micro for a broccoli to be a broccoli. there's a point below which it does not want to grow into a \"good looking\" broccoli.I find some comfort in that, and aim for double dosage of fresh produce as part of my diet. As the alternative is processed foods, and those are near completely devoid of micros.As i read in anouther comment here: \"You have to get you calories from somewhere\" -- but the trick it to get them from a healthy foords with lots of micros, which is still fresh produce."
         ]
       }
     },
     {
-      "id": "51109304",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "id": "51128612",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
       "source": "Hacker News",
-      "published_at": "2026-12-29T20:17:47+00:00",
-      "summary": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "score": 216,
-      "comments": 35,
-      "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+      "published_at": "2026-12-31T04:22:03+00:00",
+      "summary": "Request Your Claude Data",
+      "score": 222,
+      "comments": 24,
+      "discussion_url": "https://news.ycombinator.com/item?id=51128612",
       "extra": {
         "top_comments": [
-          "OpenBSD removed the ability to use IPv4 from IPv6 sockets. I don't remember if there were any specific vulnerabilities at the time. It's typical of OpenBSD to preemptively remove features like that when they conclude they're misguided crutches that promote poor patterns (or steer people away from better patterns) and otherwise make for unnecessary complexity in the kernel or component implementing the feature.",
-          "I have a feeling that projects which exceed a certain threshold in terms of lines of code, are never going to be secure.Beyond a certain line count, it becomes impossible to patch a bug without creating new ones.I've encountered situations like this before where you patch something and the patch itself leaves a gap, and the second patch required to fix that gap is bigger than the original patch itself and leaves behind a smaller gap... And then the patch of the patch of the patch is bigger yet... You can never close all the gaps; they just get smaller and harder to exploit but they remain.In this case, the solution is to find a way to avoid the first problem entirely at the root. Sometimes that involves telling the user \"No, this cannot be done!\"Providing flexibility to he user/client is extremely expensive. Much more so than it appears at first glance.",
-          "Beware the iptables command is mangled in the mailing list archive (because part of it looked like an e-mail address). The correct command is: sudo iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 \"0>>22&0x3C@20=0x7f000006\" -j DROP"
+          "When I sent an email to privacy@anthropic.com requesting my data last week, a bot responded that I should send an email to privacy@anthropic.com and not to their support line.",
+          "This is the Facebook test of a public company. If you survive customer outrage and blockades and your profitability remains unscathed, investors have trust there is little risk in the investment and pile on.As for this plea, I’d much rather they delete the information after they have sniffed out be abusers than keep, so no thanks. Any local shop with a week long camera tape or a tesla driver with a usb for the dash cam does the same thing. You have records and if nothing bad happens, they get wiped, but if bad guys rob the cashier on camera, you have proof and some kind of protection for the rest of society these bad guys will hit next. Plus do you really want to encourage mass lawsuit activity to a company with a bot smarter than most lawyers?",
+          "Be sure to also request any date from flagged sessions!There's a huge loophole in their terms of service saying they can train on anything their systems flag for review, and no description of how you can tell if your conversations were flagged for review + inclusion in their training data sets."
         ]
       }
     }

@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-06-30
-last_seen: 2026-12-30
+last_seen: 2026-12-31
 language: JavaScript
 tags: [github, trending]
 ---
 
 # affaan-m/ECC
 
-> 面向 Claude Code、Codex、Opencode、Cursor 等代理工具的优化系统，涵盖技能、记忆、安全与研究流程，适合提升代理开发效率。
+> 面向编码智能体的性能优化与运行框架，涉及技能、记忆、安全与研究优先的开发流程，适合使用 Claude Code、Codex、Cursor 等工具的开发者。
 
 ## 基本信息
 
@@ -143,3 +143,4 @@ tags: [github, trending]
 | 2026-12-28 | #8 | 330,587 | +3,003⭐ | 爆火 |
 | 2026-12-29 | #8 | 331,285 | +698⭐ | 爆火 |
 | 2026-12-30 | #7 | 331,862 | +577⭐ | 爆火 |
+| 2026-12-31 | #7 | 332,372 | +510⭐ | 爆火 |
