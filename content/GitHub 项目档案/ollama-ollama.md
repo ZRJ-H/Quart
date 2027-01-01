@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-06-28
-last_seen: 2026-12-31
+last_seen: 2027-01-01
 language: Go
 tags: [github, trending]
 ---
 
 # ollama/ollama
 
-> 本地运行与管理多种大语言模型的工具，支持 Kimi、GLM、DeepSeek、Qwen、Gemma 等模型，适合在个人电脑或服务器上部署模型推理。
+> 用于本地运行 Inkling、Kimi、GLM、DeepSeek、Qwen、Gemma 等多种模型的工具，适合希望在本机快速启动和试验大语言模型的开发者。
 
 ## 基本信息
 
@@ -194,3 +194,4 @@ tags: [github, trending]
 | 2026-12-29 | #23 | 191,781 | +118⭐ | 常驻 |
 | 2026-12-30 | #19 | 191,899 | +118⭐ | 常驻 |
 | 2026-12-31 | #19 | 192,007 | +108⭐ | 常驻 |
+| 2027-01-01 | #17 | 192,083 | +76⭐ | 常驻 |

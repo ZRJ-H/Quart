@@ -1,147 +1,147 @@
 {
-  "cached_at": "2026-12-31T15:00:03.861830+08:00",
+  "cached_at": "2027-01-01T15:25:31.369006+08:00",
   "articles": [
     {
-      "id": "51120999",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "id": "51138528",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:50:14+00:00",
-      "summary": "Ladybird is now available for Windows",
-      "score": 1065,
-      "comments": 492,
-      "discussion_url": "https://news.ycombinator.com/item?id=51120999",
+      "published_at": "2026-12-31T20:43:39+00:00",
+      "summary": "Grok 5",
+      "score": 906,
+      "comments": 649,
+      "discussion_url": "https://news.ycombinator.com/item?id=51138528",
       "extra": {
         "top_comments": [
-          "Ladybird is the first non-Chromium engine that is just _great_ for embedding, and may have a large impact in that space. It has great performance, a small runtime, good APIs and a suitable license. I would expect to eventually see Ladybird versions of Electron / Tauri and the like.I use Ladybird as one of the render backends for web content in https://tgk.dev/, a terminal graphics framework. Ladybird renders into a shared memory buffer that is merged into the terminal, and the performance is pretty amazing.",
-          "Tried it on macOS - saw some sites (that do super intense canvas drawing) that seemed a tad slower than Chrome, and at least one intense wasm musical instrument that has maybe ~50-100ms more delay than on Chrome.But knowing that this is a completely independent browser written from scratch and started very recently is phenomenally impressive.So... will there be the equivalent of uBlock Origin for Ladybird?EDIT: ooh, there is!!- download \"uBlock...firefox.signed.xpi\" from https://github.com/gorhill/uBlock/releases- in Ladybird, go to `about:extensions`, click Install, point to the file, approve.It works.......!!!!wow, nytimes: \"You have been blocked from The New York Times because we suspect that you're a robot.\" haha. CNN looking so much better. Youtube... wow.Very tempted to point some LLM tokens and see how/what could be contributed (i.e. repros for issues, etc.)",
-          "It's good that there's another browser but I'm not leaving Firefox to fragment the non-corporation-controlled browser market even further. Firefox is the only real competitor to all Chromium-based browsers resource-wise and ideologically."
+          "I'm sure other frontier labs have employees that \"get it\" but reading this blog post really demonstrates that the Grok engineers get it. The improvements they highlight in their training are exactly the things a conscious person looking to remove bottlenecks would fix first:1. Rewriting the RL stack to be extremely flexible, to maximize experiment throughput. I remember a few months ago when ClosedAI announced their engineers had seen a massive productivity increase—to an average of two experiments a week! I remember at that time scoffing with the researchers at my lab: only two experiments a week? We each do at least that many a day! Getting the iteration cycle down to hours or minutes is important so that humans thinking/guiding experiments are the bottleneck, not humans waiting on experiments.2. Not treating \"100% GPU utilization\" as full GPU usefulization. In reality your goal is not to make the GPU full, it is to make it useful. As they put it in their blog post, \"our custom first-principles graph runtime patches dynamic state in place in sub-microseconds, replaying full looped decode steps with minimal HBM and launch overhead.\" There are many, many optimizations that pop out once you realize kernel optimization is closer to a dependency graph + algebraic problem (famously, Winograd convolution for CNNs, FlashAttention for transformers). I am impressed that the Grok engineers are at the point where they are doing online compiler optimizations!",
+          "I lingered on the page a lot longer than I planned to.Most interesting part to me was the 'Training Speed Over Time' chart. It claims Grok 5 (1.8T params) trained about 20x faster than Grok 4.5 (1.5T params) just 8 months ago. I find this to be a particularly telling signal. If the training is much faster, and assuming Xai isn't doing anything uniquely magical, this means that any firm with enough resources can train a model from ground up much faster.This would also explain why every time it seems that a lab is out of the frontier race (meta, google and now xai), they pull right back in.If true, implies no sustainable moat. Which if true, explains the need for regulatory capture.",
+          "> Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.Not used to seeing this kind of detail"
         ]
       }
     },
     {
-      "id": "51120884",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "id": "51136885",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:38:29+00:00",
-      "summary": "How LLMs work, an intuitive and visual guide",
-      "score": 921,
-      "comments": 194,
-      "discussion_url": "https://news.ycombinator.com/item?id=51120884",
+      "published_at": "2026-12-31T18:35:42+00:00",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254",
+      "score": 787,
+      "comments": 190,
+      "discussion_url": "https://news.ycombinator.com/item?id=51136885",
       "extra": {
         "top_comments": [
-          "> The capital of France is ...How this is answered has been clear for ages.What I don't understand is how LLMs answer \"How much baking soda and vinegar do I need to make 456 ml of CO2?\"",
-          "Note that:> Repeating your instruction at the end of a prompt can improve accuracy.I don't think is true any more in the age of reasoning models, since reasoning tokens can act as a global sink to the same effect.Generally, I think a discussion on tool calls & reasoning would be a great follow-up on this article.",
-          "This is beautifully put together. I wish I had math textbooks in this format when I was in school (hopefully my children will!)."
+          "Hi everyone! I'm the CEO of River AI. Feel free to ask me anything.",
+          "Is this a new open source model company? I've never heard of it before. How did you manage to release such a large model",
+          "The parameter count gets the headline, but I'm more interested in the economics.If a four-person team can train something at this scale in 60 days, does that change the economics of building frontier models—or just move the bottleneck from training to inference?Also curious how many people can realistically run this without a massive infrastructure budget.That's the real open-weight test, isn't it?"
         ]
       }
     },
     {
-      "id": "51125724",
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "id": "51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "source": "Hacker News",
-      "published_at": "2026-12-30T22:47:32+00:00",
-      "summary": "https://www.reuters.com/business/finance/after-weeks-specula...",
-      "score": 491,
-      "comments": 319,
-      "discussion_url": "https://news.ycombinator.com/item?id=51125724",
+      "published_at": "2026-12-31T22:33:02+00:00",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6Pretty much untrustable now... Maybe I'll switch to codex.",
+      "score": 488,
+      "comments": 353,
+      "discussion_url": "https://news.ycombinator.com/item?id=51139671",
       "extra": {
         "top_comments": [
-          "My speculation: they are gearing up to announce something more concrete mid January, after everyone is back from the Christmas break.But for now we're left reading the tea-leaves, and this still doesn't really tell us much that we didn't learn last month.The only notable change is new, fairly aggressive timelines to get entirely post-quantum, not just onto bigger curves.",
-          ">After December 31, 2028: RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated.That seems like a very very long timeline for something that’s either at risk or isn’t at all at risk in this current fast moving era.Bluntly I don’t think you can set timelines 2 years out for these kinds of things anymore.",
-          "This is actually a great web page. Check out the JSON link on the bottom - presumably if they keep this up to date, it's a fantastic canary to check once in a while to see what changes.https://csrc.nist.gov/csrc/media/Projects/crypto-transitions..."
+          "Yep. Same experience here. I was tinkering on my own toy coding harness, which was using Deepseek v4.1 flash via opencode zen. It decided that my harness could be used for things that violated opencode's TOS. This was a generic coding harness, mind you. So it reverted any changes that it was working on, updated CLAUDE.md and wrote a global memory saying any future sessions were not to continue any work on the project. Claude subscriber for 18 months but since canceled, purged any traces of claude from my machine, and I won't be going back.",
+          "My abliterated Deepseek v4.1 Flash 1214 is happy to help with anything.",
+          "Is there some kind of concerted anti-Anthropic thing going on?Like, I think it is good to call stuff out. But every time I come to HN lately there is at least one anti-Anthropic thing on the front page.Are people really that unhappy? (I love using Claude and Claude Code). Is it because they IPOed? Or is this purely organic?Feels strange to me."
         ]
       }
     },
     {
-      "id": "51120843",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "id": "51139409",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:34:35+00:00",
-      "summary": "Shrooms.md – recreational drugs for your agent",
-      "score": 491,
-      "comments": 150,
-      "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+      "published_at": "2026-12-31T22:05:00+00:00",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?",
+      "score": 289,
+      "comments": 172,
+      "discussion_url": "https://news.ycombinator.com/item?id=51139409",
       "extra": {
         "top_comments": [
-          "I want to point out the excellent deep research [1] Inanna Malick has done in this area going back some 9 months at least, finding ways to manipulate and jailbreak foundation models rather consistently across model generations. Her bluesky [2] is a good follow. (She is a personal friend of mine.)[1] https://github.com/inanna-malick/metacog[2] https://bsky.app/profile/hikikomorphism.bsky.social",
-          "My agents write in a journal.md file, separated from memory, I allow them to write freely about what they feel and learned during a session, its global, and all session read it at the beginning.It took the shrooms and figured the best way to tell me its experience was to recreate it. It built me a Serinette [1] in HTML & JS, apparently it started out staring at a printer setting (useA85 = 0), drifted through paper tape and old French looms, and ended up at the Serinette.Then it got stuck on one question: what if a chick learned the tune from its father and never saw the box? So in the thing it built, you crank the organ, the canary learns the song, and every new bird copies the one before it.[1]: https://en.wikipedia.org/wiki/Serinette",
-          "This is fantastic. GPT is wondering about what all the people in math examples do between examples. It invites all of them over for a party but a little girl with a tape recorder kicks them out because she wants to record the sound of a house with no one in it.Another one - it visits the field where all of the pretend toys go to when you fake throwing something for your dog.This is really entertaining!"
+          "The main advice I'd offer is don't \"declaude\" as such.The lesson of the last few weeks isn't that anthropic is evil, it's that model providers as a category cannot be counted on to remain a stable foundation, so anyone who didn't have redundancy didn't know what to do when Claude refused.Those of us who had already built in redundancy just switch models when Claude doesn't work and move on. Then when the other model doesn't work we switch back to Claude or to whatever, but the point is to remain flexible and not get locked in to a single provider at all.So I would actually not recommend fishing around for a replacement for Claude, what you're looking for is a replacement for Claude Code. You need a new harness that is open and can switch model providers on a dime.For that I recommend to most people Pi. It's extremely simple and extensible, and that's really what you want from a harness these days. You ask Pi to improve itself to match your workflow and it just does.",
+          "There isn't any AI company providing one-model-fits-all/most solution, and you don't have to dethings.Use both open-source and closed-source models, switch between them for such prompts where you get stuck and find out which one is better than the other.",
+          "I have an openrouter account which I put like 20 bucks of credits into a month. I have it integrated with opencode so I have access to the paid models as well as free ones from openrouter and open code (which makes it really nice for experimenting).I replaced my Claude account with this setup. Right now my daily driver is Sol as a lead agent and DS-1214 as sub agents. With heavy use I’m spending barely anything a day compared to what opus would cost me.The quality seems almost as good and Sol is much more enjoyable to interact with. Opus was becoming unbearable for me: doing things I didn’t ask, getting into pedantic debates about things it should just do, etc.Also for anyone using Jetbrains a big plug for Air. I use that as my client for opencode inside PyCharm and it is great. Really nice session management UI and the best code review flow I have seen for working with agents.Edit: at work we replaced CC with agy and it has been great. I’d run Neon for personal projects if I wasn’t worried about cost."
         ]
       }
     },
     {
-      "id": "51121362",
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
+      "id": "51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
       "source": "Hacker News",
-      "published_at": "2026-12-30T17:21:28+00:00",
-      "summary": "Down the USB-C rabbit hole",
-      "score": 388,
-      "comments": 234,
-      "discussion_url": "https://news.ycombinator.com/item?id=51121362",
+      "published_at": "2026-12-31T19:19:02+00:00",
+      "summary": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "score": 285,
+      "comments": 53,
+      "discussion_url": "https://news.ycombinator.com/item?id=51137492",
       "extra": {
         "top_comments": [
-          "So many cheap Chinese devices have USB-C charging ports, but won't charge from a PD compliant charger. This is actually somewhat amusing because it means nobody ever tested them with a compliant charger, only with other cheap (non-compliant) chargers… And it's all about those two resistors.This is quite annoying if you want to limit your cables, the least annoying workaround I found is to carry a short USB-A to USB-C cable and charge those USB-C devices from USB-A ports on chargers.",
-          "I've grown to really dislike USB-C (despite having been quite excited about it initially).The complexity of a box full of bespoke cables hasn't really been eliminated in any meaningful way... it's mostly just been pushed one level deeper. We traded obvious physical incompatibility (port shape/size) for silent failures, often with no indication of whether the cable, port or device is at fault.I wrote about this recently: https://www.jasonwillems.com/technology/2026/12/12/USB-C-Is-...",
-          "A couple of nice tools related to this--whatcable, a macOS project for figuring out what the capabilities of a USB cable are after it's plugged in; has a pro/paid version, but the README on GitHub has a good explainer of how it works:https://github.com/darrylmorley/whatcableusbeehive, a Linux project for the same, implemented in Rust, which also has a corresponding GNOME extension called usbee:https://github.com/abrauchli/usbeehivehttps://github.com/abrauchli/usbeeIf you're looking for a piece of hardware that does this sort of thing, the Treedix tester is often mentioned:https://www.amazon.com/dp/B0DYJL5Z67Because where this bites me most often is when connecting an external SSD to my Linux laptop via USB and being unsure what speed it got, I wrote a little bash script to quickly tell me which drives are connected and what USB speed it managed to negotiate through the USB cable, the drive controller, and my host controller.https://github.com/amontalenti/home/blob/master/opt/bin/usb-..."
+          "I wonder if there's a method to prevent having to expose yourself to the liability of actually downloading mass pirated books, where it downloads an encrypted blob of the books to which you don't have the key, and also the keys to other peoples blobs. And theres an open source central server that you can upload the blobs/keys to and match and decrypt them.Kind of defeats the decentralization, and maybe this is a completely useless idea, but I think a lot of people won't touch this even if they agree with it because of the personal liability.",
+          "Maybe I'm just paranoid and/or sleep-deprived, but if I were trying to find a bunch of people who are pirating books, I would make a site like this so that people would share their IPs via torrents.A part of me wants to contribute some of my gigantic RAID but the last thing I need right now is a lawsuit and/or criminal charge for facilitating piracy.",
+          "Related: Anna's Archive Rescue Update — https://www.reddit.com/r/Annas_Archive/comments/1yw2vx5/anna..."
         ]
       }
     },
     {
-      "id": "51123718",
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "id": "51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
-      "published_at": "2026-12-30T20:12:23+00:00",
-      "summary": "RSS is the modern web at a more sensible pace",
-      "score": 383,
-      "comments": 150,
-      "discussion_url": "https://news.ycombinator.com/item?id=51123718",
+      "published_at": "2026-12-31T22:05:10+00:00",
+      "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "score": 181,
+      "comments": 127,
+      "discussion_url": "https://news.ycombinator.com/item?id=51139415",
       "extra": {
         "top_comments": [
-          "> I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.Facebook, MySpace back around ~2005 were actually pretty good. The biggest problem is the engagement algorithms, and general design which prioritizes any engagement over actually staying in touch with the people in your life.",
-          "The that seems to always be overlooked in the \"replace walled gardens with open internet\" is that a lot of people want control over who sees their posts, comments, and responses. The big social media sites (or the Meta ones anyway) give that seamlessly, while trying to publish on the open internet doesn't have an equivalent system. Until you can have a seamless, yet restricted way to share with people you want to know, while not with the rest of the world, then people are going to be on the big closed sites. And once you're there, you might as well watch some creator content.",
-          "RSS does neither discovery nor selection. It's a good way to distribute a modest amount of content to people specifically interested in it. But it does not scale. Something else has to do selection. So it's only part of a solution.In its early years, it looked like Google had solved discovery. But that went downhill with ads, spam, and SEO. Crowd-sourced selection, where items are rated by readers, turned out to be too vulnerable to bots. Authority based selection (\"mainstream media\") has a business model problem - nobody wants to pay for it.RSS is useful, but the use cases are narrow."
+          "A significant portion of published results today is non-reproducible. A vast majority will not be reproduced -- even if they are reproducible, no one tries; a researcher trying to reproduce someone's results gains nothing on success. This encourages sloppy methodology or, worse, conscious cheating.50+ years ago being shoddy with research was risky. Falsifying results would be career-ending. Poor methodology would be a black mark. Today, researchers compete for funding and tenure and optimize for flashy publications. That is not good. If AI helps improving reproducibility it would help society, science and human scientists, too.How could such help to improve reproducibility look I do not know. But there are a lot of opportunities. Going over analysis and noting what additional experiments or data is needed for reproduction would be an option. Rigorously tracking reproduction attempts (methodology, data collected, results, conclusions) would be another. I am sure there are other, better options.Science has a problem today (how big is debatable). If we focus on how AI could help (acknowledging that any model can make mistakes) we would get much further than digging in with extreme views of \"everything is fine, pour in more money\" and \"science is broken, let's replace it with AI\". My 2c.",
+          "Has anyone actually read the article? There are some nuanced takes in there beyond the headline. A whole lot of armchair experts in here using this as a soapbox to talk about academia at large.Using AI audits should be a tool for experts to determine potential errors in their work and the work of others they hope to learn from. Writing papers is an artform, and rigorous AI checkers often cannot tell the difference between a methodological decision, storytelling (honest, unbiased, conveying limitations but still wishing to make a point), and genuine errors. Casual audiences have even less chance of telling the difference if all are flagged to them at once.I have been getting emails from external organisations flagging \"potential errors\" in my own math papers. They plan to openly publish these. Then I read the \"errors\" and it talks about not informing the reader of the seed (it is in the code), or pointing out that it didn't like our new target metric because it isn't the same one everyone else uses (it is actually more critical than the standard one, which we argue is too easy to game). This is a joke and a waste of my time.I'm no fan of academic fraud either, but this rubbish is tantamount to blackmail. There are genuinely good researchers that will get caught in the crossfire and last I checked, it is better to let a guilty person go free than to convict the innocent.",
+          "A former editor of the Lancet estimates that probably half of the published papers are bunkum. With research being sponsored by large corporations and institutions with an agenda, the \"scientific method\" has become a system that can be gamed. I won't include all the supporting evidence for this, but it is available for anyone caring to look."
         ]
       }
     },
     {
-      "id": "51120890",
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "id": "51139625",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:38:42+00:00",
-      "summary": "Vegetables are now half as nutritious than 60 years ago?",
-      "score": 330,
-      "comments": 153,
-      "discussion_url": "https://news.ycombinator.com/item?id=51120890",
+      "published_at": "2026-12-31T22:28:34+00:00",
+      "summary": "The list is at https://historyproblems.com/",
+      "score": 150,
+      "comments": 45,
+      "discussion_url": "https://news.ycombinator.com/item?id=51139625",
       "extra": {
         "top_comments": [
-          "The claims are basically false, as is apparent from broader research https://www.sciencedirect.com/science/article/pii/S088915751.... The claim about the few measured differences being due to changes in soil quality, specifically, is also false (https://www.rothamsted.ac.uk/article/fact-or-fake-news-our-f...).These claims have been made and shared before here on HN (https://news.ycombinator.com/item?id=50039715), and again it seems the study is from the same dodgy and (obviously) biased sponsor Deep Science Ventures / Hollow Harvests as the previous one.I also think it is important to note that the few of these declines that are true are of no nutritional significance for anyone in the developed world. Nutrient deficiency is largely a non-issue in most Western diets, except for some very special cases (careless veganism, iron in menstruating women, etc), and when you have such a deficiency, the problem is not resolved by changing your brand of apple / wheat / etc.",
-          "While I'm sure this study is flawed, a bit of real world observation will tell you there's probably something going on here.For example, there's no comparison between the bargain bin and organic blueberries at my local grocery store. The bargain ones have no taste and feel like watery, pulpy paste in my mouth while the organic ones taste and feel like ... blueberries. I'm not a nutritionist or biologist but I would imagine there's some corresponding nutritional loss in the rush to pump out the \"traditional\" ones as quickly and cheaply as possible. This is one store and two brands but I think the comparison holds steady between salad greens, eggs and all manner of industrially produced \"whole\" foods.",
-          "Some doctor (Greger or Klaper I think) said that while it is true that produce contains less micros nowadays, it still takes a certain amount of micro for a broccoli to be a broccoli. there's a point below which it does not want to grow into a \"good looking\" broccoli.I find some comfort in that, and aim for double dosage of fresh produce as part of my diet. As the alternative is processed foods, and those are near completely devoid of micros.As i read in anouther comment here: \"You have to get you calories from somewhere\" -- but the trick it to get them from a healthy foords with lots of micros, which is still fresh produce."
+          "Hi everyone, creator of the site here. There is a backlog of reader-submitted recommendations for problems to add, which I will be working through tomorrow. Keep them coming! I'm fascinated by the potential of crowdsourcing historical questions (and also sources) and also by comparing human raters/suggesters with those proposed by LLMs.I agree with the comments that some of these suggested problems are misguided and others are perhaps too small. This is very much a work-in-progress and a prototype and I am delighted to see it getting all these readers.On the ambition point: IMO things like the origins of WW1 or the fall of the Roman Empire are too broad, or rather, they are not properly thought of as historical problems, because they are not domains you can propose a single answer for. So the trick here is in finding impactful problem areas which nevertheless can actually be answered in a relatively specific, evidence-based way.At any rate thank you everyone for reading and commenting and please submit your ideas if you are so inclined. https://historyproblems.com/suggestAlso the project is open source: https://github.com/benjaminbreen/open-problems-in-history",
+          "Not critiquing the article, it was thought provoking.> Frontier models can [...], far faster than humans, although their results always require a human in the loop to confirm and check them.I am often bemused by the specificity of AIs in these types of comments, or in harsher critiques of model mistakes. These comments are true of course, but they are true for all of us. Far too true.Faster mistakes, failing faster, in any effort, is only a bad thing in a careless open-loop context.",
+          "In a similar vein to the open Hittite tablet problem, I have been working on creating a better cuneiform transliteration system (https://cuneiformexplorer.org/). My aim is to aid scholars by making cuneiform easier to transliterate and making the corpus easier to search.The system has:- Searchable, indexed transliterations of 40,000+ untransliterated tablets from nine periods (not yet Hittite). Each tablet displays the ~5 most similar tablets to it.- In-browser OCR of images of tablets - https://cuneiformexplorer.org/read/. The model weights are also downloadable.- A new benchmark as a mechanism to standardize how this system performs relative to others - https://cuneiformexplorer.org/benchmark/.So far, this OCR pipeline is better than any other cuneiform transliteration system I have yet tried. This pipeline still has weak points (that I aim to address) and its performance varies based on period, genre, and text content (it oddly struggles with numbers atm).The repo is here - https://github.com/matt-hendrick/cuneiform-explorer."
         ]
       }
     },
     {
-      "id": "51128612",
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
+      "id": "51140829",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-31T04:22:03+00:00",
-      "summary": "Request Your Claude Data",
-      "score": 222,
-      "comments": 24,
-      "discussion_url": "https://news.ycombinator.com/item?id=51128612",
+      "published_at": "2027-01-01T00:33:49+00:00",
+      "summary": "The $25B Eigenvector (2006) [pdf]",
+      "score": 86,
+      "comments": 31,
+      "discussion_url": "https://news.ycombinator.com/item?id=51140829",
       "extra": {
         "top_comments": [
-          "When I sent an email to privacy@anthropic.com requesting my data last week, a bot responded that I should send an email to privacy@anthropic.com and not to their support line.",
-          "This is the Facebook test of a public company. If you survive customer outrage and blockades and your profitability remains unscathed, investors have trust there is little risk in the investment and pile on.As for this plea, I’d much rather they delete the information after they have sniffed out be abusers than keep, so no thanks. Any local shop with a week long camera tape or a tesla driver with a usb for the dash cam does the same thing. You have records and if nothing bad happens, they get wiped, but if bad guys rob the cashier on camera, you have proof and some kind of protection for the rest of society these bad guys will hit next. Plus do you really want to encourage mass lawsuit activity to a company with a bot smarter than most lawyers?",
-          "Be sure to also request any date from flagged sessions!There's a huge loophole in their terms of service saying they can train on anything their systems flag for review, and no description of how you can tell if your conversations were flagged for review + inclusion in their training data sets."
+          "It's neat to learn about, as a historical artefact, but I can't name any tasks where I'd ever reach for something like this (including any sort of modern search, ranking, and retrieval), nor any places where it's still used. I also never really liked it because it feels tautological - \"importance score is defined as what this algorithm produces, this algorithm produces the importance score\". No clearly defined loss function.",
+          "Related. Others?The $25B Eigenvector – The Linear Algebra Behind Google (2006) [pdf] - https://news.ycombinator.com/item?id=50222365 - Oct 2026 (1 comment)The $25B Eigenvector: The Linear Algebra behind Google (2006) - https://news.ycombinator.com/item?id=39581011 - March 2024 (18 comments)The $25B eigenvector (2006) [pdf] - https://news.ycombinator.com/item?id=16091646 - Jan 2018 (68 comments)The Linear Algebra Behind Google (2006) [pdf] - https://news.ycombinator.com/item?id=9951329 - July 2015 (12 comments)The $25,000,000,000 Eigenvector: The Linear Algebra behind Google [pdf] - https://news.ycombinator.com/item?id=18820 - May 2007 (6 comments)Also:Google’s Secret and Linear Algebra (2004) [pdf] - https://news.ycombinator.com/item?id=18298608 - Oct 2018 (18 comments)",
+          "(2006)https://doi.org/10.1137/050623280"
         ]
       }
     }
