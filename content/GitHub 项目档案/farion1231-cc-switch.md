@@ -1,13 +1,13 @@
 ---
 first_seen: 2026-11-16
-last_seen: 2027-01-01
+last_seen: 2027-01-02
 language: Rust
 tags: [github, trending]
 ---
 
 # farion1231/cc-switch
 
-> 跨平台桌面一体化助手，面向 Claude Code、Codex、OpenCode、DeepSeek Harness 等工具，适合希望集中管理与切换多种 AI 编码工具的用户。
+> 跨平台桌面一体化助手，面向 Claude Code、Codex、OpenCode、DeepSeek Harness 等工具，适合在多个编码代理之间切换与统一管理的用户。
 
 ## 基本信息
 
@@ -24,3 +24,4 @@ tags: [github, trending]
 | 2026-11-30 | #25 | 158,130 | +293⭐ | 跃升 |
 | 2026-12-27 | #23 | 164,303 | +6,173⭐ | 爆火 |
 | 2027-01-01 | #25 | 165,580 | +1,277⭐ | 爆火 |
+| 2027-01-02 | #24 | 165,730 | +150⭐ | 常驻 |
